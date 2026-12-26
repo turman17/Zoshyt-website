@@ -763,11 +763,8 @@ main:has(.film[data-stopped]) :is(.draw, .pop, .flip > *, .cursor) {
     font-size: 18px;
   }
   .film {
-    width: 136vw;
-    margin-left: -18vw;
-  }
-  .film button {
-    right: 16%;
+    width: 100%;
+    margin-left: 0;
   }
   .why,
   .row,
