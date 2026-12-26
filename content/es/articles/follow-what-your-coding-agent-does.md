@@ -59,7 +59,7 @@ zoshyt test pytest -q
 
 Una tarjeta muestra `✓ passed` o `✗ failed`. Una nueva ejecución del mismo comando la sustituye. Dale a tu agente el [texto de instrucciones](/docs/tell-your-agent/) para que publique notas y envuelva las pruebas.
 
-Conoce lo que no hace. Muestra lo que el agente publica y guarda, no cada acción. No es un visor de diffs ni un registro. Las notas las escribe el agente, así que contrasta las afirmaciones importantes con git y las pruebas. Funciona en macOS y Linux, no en Windows. Las imágenes necesitan el protocolo de Kitty graphics, y en Linux nadie las ha mirado todavía en una terminal.
+Conoce lo que no hace. Muestra lo que el agente publica y guarda, no cada acción. No es un visor de diffs ni un registro. Las notas las escribe el agente, así que contrasta las afirmaciones importantes con git y las pruebas. Funciona en macOS y Linux, no en Windows. Las imágenes necesitan el protocolo de Kitty graphics, y en Linux todavía no hemos comprobado cómo se ven en una terminal.
 
 ## Diagramas para el diseño
 
@@ -84,7 +84,7 @@ La lista es corta a propósito. Cada punto es fácil de comprobar con `git diff`
 | ¿Qué va a hacer? | modo plan |
 | ¿Qué acaba de ejecutar? | transcripción |
 | ¿Qué cambió? | `git status`, `git diff` |
-| ¿Sigue funcionando? | pruebas, en un observador o una tarjeta |
+| ¿Sigue funcionando? | pruebas, en modo watch o en una tarjeta |
 | ¿Por qué eligió esto? | notas y diagramas |
 | ¿Me está esperando? | hooks |
 
@@ -94,7 +94,7 @@ No necesitas todas. Para un arreglo pequeño bastan un diff y una ejecución de 
 
 ### ¿Funciona con otros agentes además de Claude Code?
 
-git y los observadores de pruebas funcionan con cualquier agente. `zoshyt` funciona junto a cualquier agente de terminal que pueda ejecutar comandos de shell. El modo plan, el visor de la transcripción y los hooks, tal como se describen aquí, son funciones de Claude Code.
+git y los monitores de pruebas funcionan con cualquier agente. `zoshyt` funciona junto a cualquier agente de terminal que pueda ejecutar comandos de shell. El modo plan, el visor de la transcripción y los hooks, tal como se describen aquí, son funciones de Claude Code.
 
 ### ¿Puedo parar al agente cuando veo un error?
 

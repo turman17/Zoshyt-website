@@ -63,7 +63,7 @@ Si les images disparaissent dans un multiplexeur, testez une fois en dehors.
 
 Claude Code a ajouté des vignettes d'images en mode plein écran dans Ghostty, kitty et iTerm2, d'après son [changelog](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md). Les limites sont détaillées dans [voir des images dans Claude Code](/guides/images-in-claude-code/).
 
-[Zoshyt](/docs/install/), un volet latéral pour les agents, a besoin du protocole Kitty graphics pour dessiner les graphiques. Nous citons pour lui Ghostty, kitty et WezTerm. D'autres terminaux de la colonne Kitty peuvent fonctionner, mais nous ne l'avons pas confirmé. Sans le protocole, un graphique est un simple repère d'une ligne. Zoshyt fonctionne sous macOS et Linux, et sous Linux les images n'ont pas encore été regardées dans un terminal.
+[Zoshyt](/docs/install/), un volet latéral pour les agents, a besoin du protocole Kitty graphics pour dessiner les graphiques. Nous citons pour lui Ghostty, kitty et WezTerm. D'autres terminaux de la colonne Kitty peuvent fonctionner, mais nous ne l'avons pas confirmé. Sans le protocole, un graphique est un simple repère d'une ligne. Zoshyt fonctionne sous macOS et Linux, et sous Linux l'affichage des images dans un terminal n'a pas encore été vérifié.
 
 ## Comment choisir un terminal
 

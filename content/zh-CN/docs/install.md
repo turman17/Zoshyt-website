@@ -1,11 +1,11 @@
 ---
 title: "在 macOS 或 Linux 上安装 Zoshyt"
-description: "用 Homebrew 或 uv 安装 Zoshyt，在编程代理旁边打开窗格。更新和卸载也各只需一条命令。"
+description: "用 Homebrew 或 uv 安装 Zoshyt，在编程智能体旁边打开窗格。更新和卸载也各只需一条命令。"
 h1: "安装 Zoshyt"
 updated: 2026-12-26
 ---
 
-在 macOS 或 Linux 上用 Homebrew 或 uv 安装 Zoshyt。然后在代理旁边打开一个窗格，进入项目并运行 `zoshyt watch`。查看绘图需要支持 Kitty graphics 协议的终端，运行笔记本则需在项目中安装 `ipykernel`。
+在 macOS 或 Linux 上用 Homebrew 或 uv 安装 Zoshyt。然后在智能体旁边打开一个窗格，进入项目并运行 `zoshyt watch`。查看绘图需要支持 Kitty graphics 协议的终端，运行笔记本则需在项目中安装 `ipykernel`。
 
 ## 安装条件
 
@@ -49,18 +49,18 @@ uv pip install ipykernel
 拆分终端，在新窗格中进入项目，然后任选一条命令运行。
 
 ```sh
-zoshyt watch               # 显示代理在此项目中创建的内容
+zoshyt watch               # 显示智能体在此项目中创建的内容
 zoshyt open notes.ipynb    # 也可以打开笔记本，文件可以尚未创建
 ```
 
-如果你想先不启动代理就试一下，请在另一个窗格运行以下命令。
+如果你想先不启动智能体就试一下，请在另一个窗格运行以下命令。
 
 ```sh
 echo 'Trying a **smaller** step: the loss jumps.' | zoshyt post
 echo 'print("hello")' | zoshyt add notes.ipynb --run
 ```
 
-然后[告诉你的代理](/docs/tell-your-agent/)有这个窗格。每个项目配置一次即可。
+然后[让你的智能体知道](/docs/tell-your-agent/)旁边有这个窗格。每个项目配置一次即可。
 
 ## 在 Herdr 中使用
 

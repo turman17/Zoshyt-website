@@ -1,0 +1,188 @@
+{
+  "nav": {
+    "label": "Menú principal",
+    "skip": "Saltar al contenido",
+    "menu": "Menú",
+    "how": "Cómo funciona",
+    "guides": "Guías",
+    "docs": "Docs",
+    "star": "Estrella en GitHub",
+    "install": "Instalar",
+    "language": "Idioma"
+  },
+  "labels": {
+    "": "Inicio",
+    "docs/install/": "Instalación",
+    "docs/watch/": "Vigilar un proyecto",
+    "docs/notebook/": "Notebook",
+    "docs/tell-your-agent/": "Explícaselo a tu agente",
+    "articles/": "Guías y artículos",
+    "guides/images-in-claude-code/": "Imágenes en Claude Code",
+    "guides/jupyter-in-the-terminal/": "Jupyter en la terminal",
+    "guides/mermaid-in-the-terminal/": "Mermaid en la terminal",
+    "guides/test-results-beside-your-agent/": "Resultados de pruebas",
+    "articles/terminals-that-show-images/": "Terminales con imágenes",
+    "articles/data-analysis-with-claude-code/": "Análisis de datos con Claude Code",
+    "articles/follow-what-your-coding-agent-does/": "Sigue a tu agente de código"
+  },
+  "footer": {
+    "word": "Зошит [zoˈʃɪt]",
+    "meaning": "Significa «cuaderno» en ucraniano.",
+    "product": "Producto",
+    "guides": "Guías",
+    "project": "Proyecto",
+    "github": "GitHub",
+    "releases": "Versiones",
+    "film": "Vídeo"
+  },
+  "common": {
+    "copy": "Copiar",
+    "copied": "Copiado",
+    "copyFallback": "Pulsa Ctrl+C o ⌘C",
+    "updated": "Actualizado",
+    "contents": "En esta página",
+    "breadcrumbs": "Ruta de navegación",
+    "table": "Tabla",
+    "code": "Código"
+  },
+  "list": {
+    "guides": "Guías",
+    "articles": "Artículos"
+  },
+  "notFound": {
+    "title": "Esta página no existe",
+    "text": "Puede que la dirección sea antigua o esté mal escrita.",
+    "back": "Ir al inicio"
+  },
+  "home": {
+    "title": "Zoshyt: mira lo que crea tu agente de código",
+    "description": "Un panel junto a Claude Code o cualquier agente de terminal. Gráficos, diagramas, fórmulas y resultados de pruebas aparecen mientras trabaja.",
+    "updated": "2026-12-26",
+    "hero": {
+      "title": "Mira lo que crea tu agente de código",
+      "text": "Zoshyt es un panel junto a Claude Code o cualquier agente de tu terminal. Los gráficos, diagramas, fórmulas y resultados de pruebas aparecen ahí mientras trabaja.",
+      "install": "Instalar Zoshyt",
+      "film": "Sesiones reales de Claude Code con un panel de Zoshyt",
+      "play": "Reproducir",
+      "pause": "Pausar"
+    },
+    "facts": [
+      "Funciona junto a **Claude Code, Codex, Gemini CLI** y cualquier otro agente de terminal",
+      "Dibuja en **Ghostty, kitty, WezTerm**",
+      "**macOS y Linux**",
+      "**Gratis, licencia MIT**"
+    ],
+    "why": {
+      "label": "Por qué existe",
+      "title": "Los agentes trabajan en texto. Lo que crean, a menudo, no lo es.",
+      "text": "Un gráfico es un archivo que tienes que ir a abrir. Un diagrama es un bloque de código. Una prueba fallida está cuarenta líneas más arriba. Zoshyt te pone cada cosa delante, en la terminal que ya tienes abierta."
+    },
+    "watch": {
+      "title": "Cada diagrama y cada nota, al momento",
+      "text": "Deja abierto `zoshyt watch`. Las imágenes nuevas, los diagramas Mermaid, los archivos Markdown y las fórmulas se dibujan en cuanto el agente los guarda.",
+      "pane": {
+        "todo": "Pendiente: algunos días nos quedamos **sin leche**. Averiguar por qué.",
+        "title": "Cómo se hace un pedido",
+        "flow": [
+          "Contar vasos",
+          "Calcular la leche",
+          "Restar las existencias"
+        ],
+        "text": "Número de cartones necesarios, con h vasos de bebida caliente, i de bebida fría y f cartones en la nevera:",
+        "result": "cartones"
+      }
+    },
+    "tests": {
+      "title": "En rojo hasta que pase a verde",
+      "text": "Pon `zoshyt test` delante de cualquier comando. Ves qué pruebas fallaron y por qué, en una tarjeta que la siguiente ejecución sustituye.",
+      "pane": {
+        "fixed": "**Corregido `cartons` en `orders.py`**: ahora redondea hacia arriba y no baja de cero.",
+        "why": "`round` convertía 1,2 cartones en 1, y con la nevera llena daba -4. Las 6 pruebas pasan."
+      }
+    },
+    "notebook": {
+      "title": "Un notebook en el que escribís los dos",
+      "text": "`zoshyt open notes.ipynb` es un notebook de Jupyter en vivo. Tú y el agente compartís un kernel de Python, y el archivo sigue siendo un `.ipynb` normal.",
+      "plot": "Al subir la temperatura, se venden menos bebidas calientes y más bebidas frías"
+    },
+    "steps": {
+      "title": "Empieza en tres pasos",
+      "items": [
+        {
+          "title": "Instálalo",
+          "text": "En macOS o Linux."
+        },
+        {
+          "title": "Abre un panel junto a tu agente",
+          "text": "Ejecútalo en la carpeta de tu proyecto."
+        },
+        {
+          "title": "Explícaselo a tu agente",
+          "text": "Pega este texto en el AGENTS.md o CLAUDE.md del proyecto, una sola vez."
+        }
+      ]
+    },
+    "privacy": {
+      "title": "Tu trabajo se queda en tu ordenador",
+      "items": [
+        {
+          "name": "Vigilancia",
+          "text": "No usa IA ni envía nada de tu proyecto."
+        },
+        {
+          "name": "Actualizaciones",
+          "text": "Pregunta a GitHub cuál es la última versión. Puedes desactivarlo."
+        },
+        {
+          "name": "Explicaciones",
+          "text": "Solo al pulsar c: el código de esas celdas va a Claude. --no-ai lo desactiva."
+        },
+        {
+          "name": "Código fuente",
+          "text": "Abierto, con licencia MIT."
+        }
+      ]
+    },
+    "questions": {
+      "title": "Preguntas",
+      "items": [
+        {
+          "q": "¿Puede Claude Code mostrar imágenes en la terminal?",
+          "a": "En algunas terminales. Desde la versión 2.1.353 muestra vistas previas pequeñas en el [modo de pantalla completa](https://code.claude.com/docs/en/fullscreen) en Ghostty y kitty, y desde la 2.1.354 en iTerm2, pero no con proveedores de terceros. Zoshyt dibuja cada imagen, diagrama y fórmula nuevos de tu proyecto en un panel propio, al lado de cualquier agente. [Más sobre imágenes en Claude Code](/guides/images-in-claude-code/)"
+        },
+        {
+          "q": "¿Qué terminales funcionan?",
+          "a": "Para ver imágenes hace falta una terminal con el protocolo de Kitty graphics, como Ghostty, kitty o WezTerm. En otras terminales, un gráfico es un marcador de una línea y un diagrama se queda como código, mientras que las notas y los resultados de pruebas funcionan como siempre. [Terminales que muestran imágenes](/articles/terminals-that-show-images/)"
+        },
+        {
+          "q": "¿Sustituye a Jupyter?",
+          "a": "No en todo. Zoshyt abre archivos `.ipynb` estándar y ejecuta celdas de Python en un kernel activo que compartes con tu agente. No puedes editar dentro del panel, y los widgets y la salida HTML no funcionan, así que para eso conserva JupyterLab. [Compara las herramientas](/guides/jupyter-in-the-terminal/)"
+        },
+        {
+          "q": "¿Funciona con Codex y otros agentes?",
+          "a": "Sí. Zoshyt vigila los archivos de tu proyecto, así que da igual qué agente los cree. Para las notas, los resultados de pruebas y las celdas del notebook, el agente solo tiene que ejecutar comandos de shell y leer un texto corto en tu proyecto. [El texto para tu agente](/docs/tell-your-agent/)"
+        },
+        {
+          "q": "¿Sale algo de mi ordenador?",
+          "a": "La vigilancia no usa IA ni envía nada de tu proyecto. Cuando se abre un panel, pregunta a GitHub cuál es el número de la versión más reciente, y `ZOSHYT_NO_UPDATE_CHECK=1` lo desactiva. Si pulsas `c` en un notebook, el código de sus celdas va a Anthropic o al proveedor que hayas configurado para `claude`; las salidas nunca se envían, y `--no-ai` lo desactiva."
+        },
+        {
+          "q": "¿Es gratis?",
+          "a": "Sí. Zoshyt es de código abierto con licencia MIT, sin cuenta y sin versión de pago. Las explicaciones opcionales usan tu propio comando `claude` y cuentan como uso de este."
+        },
+        {
+          "q": "¿Funciona en Windows?",
+          "a": "No, solo en macOS y Linux. En Linux las pruebas se ejecutaron en Debian 12, pero todavía no hemos comprobado cómo se ven las imágenes en una terminal allí. Si lo pruebas, [un informe en GitHub](https://github.com/turman17/zoshyt/issues) ayuda."
+        },
+        {
+          "q": "¿Cómo lo actualizo o lo elimino?",
+          "a": "Con Homebrew, ejecuta `brew upgrade zoshyt` o `brew uninstall zoshyt`. Con uv, ejecuta `uv tool upgrade zoshyt` o `uv tool uninstall zoshyt`. El panel te avisa cuando sale una versión más nueva."
+        }
+      ]
+    },
+    "end": {
+      "title": "Abre un panel.\nQuédate en tu terminal.",
+      "install": "Instalar Zoshyt"
+    }
+  }
+}

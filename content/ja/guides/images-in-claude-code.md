@@ -28,15 +28,15 @@ updated: 2026-12-26
 | [`kitten icat`](https://sw.kovidgoyal.net/kitty/kittens/icat/) | kitty で画像を表示し、tmux を経由した表示も可能 |
 | [`wezterm imgcat`](https://wezterm.org/imgcat.html) | WezTerm と iTerm2 で画像を表示 |
 | [`chafa`](https://github.com/hpjansson/chafa) | ターミナル用グラフィックスまたは文字で画像を表示 |
-| [`timg`](https://github.com/hzeller/timg) | Sixel、Kitty、iTerm2 に対応。無理ならブロック文字で表示 |
-| [`viu`](https://github.com/atanunq/viu) | Sixel、iTerm2、Kitty に対応。無理ならブロック文字で表示 |
+| [`timg`](https://github.com/hzeller/timg) | Sixel、Kitty、iTerm2 に対応。利用できない場合はブロック文字で表示 |
+| [`viu`](https://github.com/atanunq/viu) | Sixel、iTerm2、Kitty に対応。利用できない場合はブロック文字で表示 |
 
 ```sh
 wezterm imgcat plot.png
 timg plot.png
 ```
 
-一つのファイルをさっと見たいときや、SSH でプロジェクトを監視するプログラムを増やしたくないときに向いています。
+一つのファイルをさっと見たいときや、SSH で作業中に、プロジェクトの監視ツールを増やしたくないときに向いています。
 
 ## 方法 2：新しい画像を自動表示するペインを使う
 

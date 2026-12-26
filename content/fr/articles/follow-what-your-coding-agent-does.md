@@ -59,7 +59,7 @@ zoshyt test pytest -q
 
 Une carte affiche `✓ passed` ou `✗ failed`. Une nouvelle exécution de la même commande la remplace. Donnez à votre agent le [texte d'instructions](/docs/tell-your-agent/) pour qu'il publie des notes et enveloppe les tests.
 
-Sachez ce qu'il ne fait pas. Il montre ce que l'agent publie et enregistre, pas chaque action. Ce n'est ni une visionneuse de diff ni un journal. Les notes sont écrites par l'agent, vérifiez donc les affirmations importantes avec git et les tests. Il fonctionne sous macOS et Linux, pas Windows. Les images demandent le protocole Kitty graphics, et sous Linux personne ne les a encore regardées dans un terminal.
+Sachez ce qu'il ne fait pas. Il montre ce que l'agent publie et enregistre, pas chaque action. Ce n'est ni une visionneuse de diff ni un journal. Les notes sont écrites par l'agent, vérifiez donc les affirmations importantes avec git et les tests. Il fonctionne sous macOS et Linux, pas Windows. Les images demandent le protocole Kitty graphics, et sous Linux leur affichage dans un terminal n'a pas encore été vérifié.
 
 ## Des diagrammes pour la conception
 
@@ -84,7 +84,7 @@ La liste est courte exprès. Chaque point se vérifie facilement avec `git diff`
 | Que va-t-il faire ? | mode plan |
 | Qu'a-t-il exécuté à l'instant ? | transcription |
 | Qu'est-ce qui a changé ? | `git status`, `git diff` |
-| Est-ce que ça marche encore ? | tests, dans un observateur ou une carte |
+| Est-ce que ça marche encore ? | tests, en mode watch ou dans une carte |
 | Pourquoi ce choix ? | notes et diagrammes |
 | M'attend-il ? | hooks |
 
@@ -94,7 +94,7 @@ Vous n'avez pas besoin de tout. Pour une petite correction, un diff et une exéc
 
 ### Cela fonctionne-t-il avec d'autres agents que Claude Code ?
 
-git et les observateurs de tests fonctionnent avec n'importe quel agent. `zoshyt` fonctionne à côté de tout agent de terminal capable d'exécuter des commandes shell. Le mode plan, la visionneuse de transcription et les hooks, tels que décrits ici, sont des fonctions de Claude Code.
+git et les outils de surveillance des tests fonctionnent avec n'importe quel agent. `zoshyt` fonctionne à côté de tout agent de terminal capable d'exécuter des commandes shell. Le mode plan, la visionneuse de transcription et les hooks, tels que décrits ici, sont des fonctions de Claude Code.
 
 ### Puis-je arrêter l'agent quand je vois une erreur ?
 

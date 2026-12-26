@@ -59,7 +59,7 @@ zoshyt test pytest -q
 
 Um cartão mostra `✓ passed` ou `✗ failed`. Uma nova execução do mesmo comando o substitui. Dê ao seu agente o [texto de instruções](/docs/tell-your-agent/) para ele publicar notas e envolver os testes.
 
-Saiba o que ele não faz. Ele mostra o que o agente publica e salva, não cada ação. Não é um visualizador de diff nem um log. As notas são escritas pelo agente, então confira afirmações importantes com git e testes. Roda no macOS e no Linux, não no Windows. Imagens precisam do protocolo Kitty graphics, e no Linux ninguém ainda as olhou em um terminal.
+Saiba o que ele não faz. Ele mostra o que o agente publica e salva, não cada ação. Não é um visualizador de diff nem um log. As notas são escritas pelo agente, então confira afirmações importantes com git e testes. Roda no macOS e no Linux, não no Windows. Imagens precisam do protocolo Kitty graphics, e no Linux ainda não conferimos como elas aparecem no terminal.
 
 ## Diagramas para o design
 
@@ -84,7 +84,7 @@ A lista é curta de propósito. Cada item é fácil de conferir com `git diff` o
 | O que ele vai fazer? | modo plano |
 | O que ele acabou de executar? | transcrição |
 | O que mudou? | `git status`, `git diff` |
-| Ainda funciona? | testes, em um observador ou um cartão |
+| Ainda funciona? | testes, no modo watch ou em um cartão |
 | Por que escolheu isso? | notas e diagramas |
 | Está esperando por mim? | hooks |
 
@@ -94,7 +94,7 @@ Você não precisa de tudo. Para uma correção pequena, um diff e uma rodada de
 
 ### Isso funciona com outros agentes além do Claude Code?
 
-git e observadores de testes funcionam com qualquer agente. O `zoshyt` funciona ao lado de qualquer agente de terminal que execute comandos de shell. O modo plano, o visualizador da transcrição e os hooks, como descritos aqui, são recursos do Claude Code.
+git e monitores de testes funcionam com qualquer agente. O `zoshyt` funciona ao lado de qualquer agente de terminal que execute comandos de shell. O modo plano, o visualizador da transcrição e os hooks, como descritos aqui, são recursos do Claude Code.
 
 ### Posso parar o agente quando vejo um erro?
 

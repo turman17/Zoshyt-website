@@ -1,0 +1,188 @@
+{
+  "nav": {
+    "label": "メインメニュー",
+    "skip": "コンテンツへ移動",
+    "menu": "メニュー",
+    "how": "仕組み",
+    "guides": "ガイド",
+    "docs": "ドキュメント",
+    "star": "GitHub でスター",
+    "install": "インストール",
+    "language": "言語"
+  },
+  "labels": {
+    "": "ホーム",
+    "docs/install/": "インストール",
+    "docs/watch/": "プロジェクトを監視する",
+    "docs/notebook/": "ノートブック",
+    "docs/tell-your-agent/": "エージェントへの指示",
+    "articles/": "ガイドと記事",
+    "guides/images-in-claude-code/": "Claude Code で画像を見る",
+    "guides/jupyter-in-the-terminal/": "ターミナルで Jupyter",
+    "guides/mermaid-in-the-terminal/": "ターミナルで Mermaid",
+    "guides/test-results-beside-your-agent/": "テスト結果",
+    "articles/terminals-that-show-images/": "画像を表示できるターミナル",
+    "articles/data-analysis-with-claude-code/": "Claude Code でデータ分析",
+    "articles/follow-what-your-coding-agent-does/": "エージェントの作業を追う"
+  },
+  "footer": {
+    "word": "Зошит [zoˈʃɪt]",
+    "meaning": "ウクライナ語で「ノート」という意味です。",
+    "product": "製品",
+    "guides": "ガイド",
+    "project": "プロジェクト",
+    "github": "GitHub",
+    "releases": "リリース",
+    "film": "動画"
+  },
+  "common": {
+    "copy": "コピー",
+    "copied": "コピーしました",
+    "copyFallback": "Ctrl+C または ⌘C を押してください",
+    "updated": "更新日",
+    "contents": "このページの目次",
+    "breadcrumbs": "パンくずリスト",
+    "table": "表",
+    "code": "コード"
+  },
+  "list": {
+    "guides": "ガイド",
+    "articles": "記事"
+  },
+  "notFound": {
+    "title": "ページが見つかりません",
+    "text": "URL が古いか、入力に間違いがある可能性があります。",
+    "back": "ホームに戻る"
+  },
+  "home": {
+    "title": "Zoshyt：エージェントの成果をターミナルで確認",
+    "description": "Claude Code などのターミナルエージェントの横にペインを開き、作業中に作られたグラフ、図、数式、テスト結果を確認できます。",
+    "updated": "2026-12-26",
+    "hero": {
+      "title": "エージェントの成果を、その場で見る",
+      "text": "Zoshyt は Claude Code などのターミナルエージェントの横に開くペインです。エージェントの作業中に、グラフ、図、数式、テスト結果が表示されます。",
+      "install": "Zoshyt をインストール",
+      "film": "Zoshyt のペインを開いた Claude Code の実際のセッション",
+      "play": "再生",
+      "pause": "一時停止"
+    },
+    "facts": [
+      "**Claude Code、Codex、Gemini CLI** など、あらゆるターミナルエージェントと併用できます",
+      "**Ghostty、kitty、WezTerm** で画像を表示",
+      "**macOS と Linux**",
+      "**無料、MIT ライセンス**"
+    ],
+    "why": {
+      "label": "開発の背景",
+      "title": "エージェントの作業はテキスト。成果は別の形になることも多い。",
+      "text": "グラフを見るにはファイルを開きます。図はコードブロックに埋もれ、失敗したテストは 40 行も上に流れます。Zoshyt なら、今開いているターミナルですぐに確認できます。"
+    },
+    "watch": {
+      "title": "図もメモも、できたそばから",
+      "text": "`zoshyt watch` を開いておきます。エージェントが保存した新しい画像、Mermaid の図、Markdown ファイル、数式がすぐに表示されます。",
+      "pane": {
+        "todo": "調査すること：日によって**牛乳が足りなくなります**。原因を調べます。",
+        "title": "注文の処理手順",
+        "flow": [
+          "杯数を数える",
+          "必要な牛乳を計算",
+          "冷蔵庫の在庫を引く"
+        ],
+        "text": "温かい飲み物が h 杯、冷たい飲み物が i 杯、冷蔵庫の在庫が f パックの場合の必要な牛乳パック数",
+        "result": "パック"
+      }
+    },
+    "tests": {
+      "title": "テストの失敗を見つけ、通るまで追う",
+      "text": "任意のコマンドの前に `zoshyt test` を付けます。失敗したテストと理由を一枚のカードで確認できます。次の実行でカードが更新されます。",
+      "pane": {
+        "fixed": "**`orders.py` の `cartons` を修正しました**。切り上げて、結果が 0 を下回らないようにしました。",
+        "why": "`round` では 1.2 パックが 1 になり、冷蔵庫が満杯だと -4 になっていました。6 件のテストがすべて通りました。"
+      }
+    },
+    "notebook": {
+      "title": "エージェントと一緒に書けるノートブック",
+      "text": "`zoshyt open notes.ipynb` で実行中の Jupyter ノートブックを開きます。あなたとエージェントは一つの Python カーネルを共有し、ファイルは通常の `.ipynb` のままです。",
+      "plot": "気温が上がると温かい飲み物の売上が減り、冷たい飲み物の売上が増えます"
+    },
+    "steps": {
+      "title": "三つの手順で始める",
+      "items": [
+        {
+          "title": "インストールする",
+          "text": "macOS または Linux にインストールします。"
+        },
+        {
+          "title": "エージェントの横にペインを開く",
+          "text": "プロジェクトのディレクトリで実行します。"
+        },
+        {
+          "title": "エージェントに使い方を伝える",
+          "text": "プロジェクトの AGENTS.md または CLAUDE.md にこの指示文を一度貼り付けます。"
+        }
+      ]
+    },
+    "privacy": {
+      "title": "作業データは手元のコンピューターに",
+      "items": [
+        {
+          "name": "監視",
+          "text": "AI を使わず、プロジェクトのデータも送信しません。"
+        },
+        {
+          "name": "更新",
+          "text": "GitHub に最新バージョンを問い合わせます。無効にすることもできます。"
+        },
+        {
+          "name": "説明",
+          "text": "c を押したときに、該当するセルのコードが Claude に送信されます。--no-ai で無効にできます。"
+        },
+        {
+          "name": "ソースコード",
+          "text": "MIT ライセンスで公開しています。"
+        }
+      ]
+    },
+    "questions": {
+      "title": "よくある質問",
+      "items": [
+        {
+          "q": "Claude Code はターミナルに画像を表示できますか？",
+          "a": "一部のターミナルで表示できます。Ghostty と kitty ではバージョン 2.1.353 から、iTerm2 では 2.1.354 から、[全画面モード](https://code.claude.com/docs/en/fullscreen)に小さなプレビューが表示されます。サードパーティーのプロバイダーでは使えません。Zoshyt は、どのエージェントの横でも、プロジェクト内の新しい画像、図、数式を専用のペインに表示します。[Claude Code での画像表示について](/guides/images-in-claude-code/)"
+        },
+        {
+          "q": "どのターミナルで使えますか？",
+          "a": "画像には Ghostty、kitty、WezTerm など、Kitty graphics プロトコルに対応するターミナルが必要です。ほかのターミナルでは、グラフは一行のプレースホルダーになり、図はコードのままです。メモとテスト結果は通常どおり表示されます。[画像を表示できるターミナル](/articles/terminals-that-show-images/)"
+        },
+        {
+          "q": "Jupyter の代わりになりますか？",
+          "a": "一部の用途に使えます。Zoshyt は標準の `.ipynb` を開き、エージェントと共有する稼働中のカーネルで Python のセルを実行します。ペイン内での編集や、ウィジェット、HTML 出力には対応していません。これらの機能には JupyterLab を使ってください。[ツールの比較](/guides/jupyter-in-the-terminal/)"
+        },
+        {
+          "q": "Codex やほかのエージェントでも使えますか？",
+          "a": "はい。Zoshyt が監視するのはプロジェクトのファイルなので、どのエージェントが作成しても同じです。メモ、テスト結果、ノートブックのセルを扱うには、エージェントがシェルコマンドを実行し、プロジェクト内の短い指示を読めれば十分です。[エージェント向けの指示](/docs/tell-your-agent/)"
+        },
+        {
+          "q": "パソコンの外部にデータは送信されますか？",
+          "a": "監視機能は AI を使わず、プロジェクトのデータを送信しません。ペインを開くと、GitHub に最新バージョン番号を問い合わせます。`ZOSHYT_NO_UPDATE_CHECK=1` で無効にできます。ノートブックで `c` を押すと、セルのコードが Anthropic または `claude` に設定したプロバイダーに送信されます。出力は送られません。この機能は `--no-ai` で無効にできます。"
+        },
+        {
+          "q": "無料ですか？",
+          "a": "はい。Zoshyt は MIT ライセンスのオープンソースで、アカウントも有料版もありません。任意で使える説明機能は、手元の `claude` コマンドを使い、その利用量として計上されます。"
+        },
+        {
+          "q": "Windows で動作しますか？",
+          "a": "対応しているのは macOS と Linux です。Linux では Debian 12 でテストを実行しましたが、ターミナルでの画像表示は未確認です。試した結果は [GitHub に報告](https://github.com/turman17/zoshyt/issues)してもらえると助かります。"
+        },
+        {
+          "q": "更新やアンインストールはどうしますか？",
+          "a": "Homebrew では `brew upgrade zoshyt` または `brew uninstall zoshyt` を実行します。uv では `uv tool upgrade zoshyt` または `uv tool uninstall zoshyt` を実行します。新しいバージョンが出るとペインに表示されます。"
+        }
+      ]
+    },
+    "end": {
+      "title": "ペインを一つ開くだけ。\nいつものターミナルで。",
+      "install": "Zoshyt をインストール"
+    }
+  }
+}

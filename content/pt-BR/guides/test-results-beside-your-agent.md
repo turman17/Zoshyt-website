@@ -1,11 +1,11 @@
 ---
 title: "Resultados de testes ao lado do agente de código"
-description: "Mantenha à vista os testes que falham enquanto o agente trabalha, com observadores, modo watch ou um cartão."
+description: "Mantenha à vista os testes que falham enquanto o agente trabalha, com monitores de arquivos, modo watch ou um cartão."
 h1: "Resultados de testes ao lado do agente"
 updated: 2026-12-26
 ---
 
-Para manter os resultados de testes ao lado do agente de código, execute-os em um segundo painel. Um modo watch ou um observador de arquivos roda os testes de novo quando os arquivos mudam. Já o `zoshyt test` mostra cada execução do agente como um cartão, para você ver quais testes falharam e por quê sem rolar o chat para cima.
+Para manter os resultados de testes ao lado do agente de código, execute-os em um segundo painel. O modo watch da ferramenta de testes ou um monitor de arquivos roda os testes de novo quando os arquivos mudam. Já o `zoshyt test` mostra cada execução do agente como um cartão, para você ver quais testes falharam e por quê sem rolar o chat para cima.
 
 ## O problema
 
@@ -55,7 +55,7 @@ zoshyt test pytest -q       # o que o agente executa
 
 O cartão diz `✓ passed` quando o código de saída é 0 e `✗ failed` quando não é. Então serve para testes, linters e builds. Depois de `Ctrl+C` ele diz `interrupted`. A próxima execução do mesmo comando na mesma pasta substitui o cartão, no fim do feed.
 
-Para pytest, cargo test, go test, vitest e jest, um cartão com falha mostra os nomes de até 10 testes que falharam e até 60 linhas sobre a primeira falha. Ele também conta os testes, a menos que a saída deixe dúvida. O `go test` só diz quantos passaram com `-v`. Para outros comandos, o cartão mostra até 60 linhas.
+Para pytest, cargo test, go test, vitest e jest, o cartão de uma execução que falhou mostra os nomes de até 10 testes que falharam e até 60 linhas sobre a primeira falha. Ele também conta os testes, a menos que a saída deixe dúvida. O `go test` só diz quantos passaram com `-v`. Para outros comandos, o cartão mostra até 60 linhas.
 
 Aperte `z` para abrir a saída inteira. Se uma saída passar de 1 MB, só o começo e o fim são guardados, e o cartão não tem contagens.
 
@@ -94,7 +94,7 @@ Um agente pode esquecer uma regra. Se nenhum cartão aparecer, lembre-o.
 | o resultado do que o agente executou | `zoshyt test` |
 | um relatório que outra ferramenta leia | o relatório do seu executor, como o [JUnit XML do pytest](https://docs.pytest.org/en/stable/how-to/output.html#creating-junitxml-format-files) |
 
-Um cartão guarda só a última execução de um comando. Para comparar várias execuções, salve relatórios. Dá para combinar esses caminhos: um observador para as suas edições, cartões para o agente.
+Um cartão guarda só a última execução de um comando. Para comparar várias execuções, salve relatórios. Dá para combinar esses caminhos: um monitor de arquivos para as suas edições, cartões para o agente.
 
 ## Perguntas
 

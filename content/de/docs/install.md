@@ -9,7 +9,7 @@ Installiere Zoshyt unter macOS oder Linux mit Homebrew oder uv. Führe dann `zos
 
 ## Was du brauchst
 
-- macOS oder Linux. Eine Windows-Version gibt es nicht. Unter Linux liefen die Tests auf Debian 12, aber die Bilder hat dort noch niemand in einem Terminal angesehen. Berichte sind willkommen.
+- macOS oder Linux. Eine Windows-Version gibt es nicht. Unter Linux liefen die Tests auf Debian 12, aber wie die Bilder dort in einem Terminal aussehen, wurde noch nicht geprüft. Berichte sind willkommen.
 - Ein Terminal mit dem [Protokoll Kitty graphics](https://sw.kovidgoyal.net/kitty/graphics-protocol/), um Plots zu sehen, etwa Ghostty, kitty oder WezTerm. In anderen Terminals ist ein Plot nur ein einzeiliger Platzhalter.
 - Für Notebooks Python mit `ipykernel` in deinem Projekt.
 

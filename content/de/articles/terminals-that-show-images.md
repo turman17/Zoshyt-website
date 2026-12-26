@@ -63,7 +63,7 @@ Wenn Bilder in einem Multiplexer verschwinden, teste einmal außerhalb.
 
 Claude Code hat laut seinem [Changelog](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md) Bildvorschauen im Vollbildmodus in Ghostty, kitty und iTerm2 ergänzt. Die Grenzen stehen unter [Bilder in Claude Code ansehen](/guides/images-in-claude-code/).
 
-[Zoshyt](/docs/install/), ein Seiten-Pane für Agenten, braucht das Protokoll Kitty graphics, um Plots zu zeichnen. Wir nennen dafür Ghostty, kitty und WezTerm. Andere Terminals aus der Kitty-Spalte funktionieren vielleicht, aber wir haben es nicht bestätigt. Ohne das Protokoll ist ein Plot nur ein einzeiliger Platzhalter. Zoshyt läuft unter macOS und Linux, und unter Linux hat noch niemand die Bilder in einem Terminal angesehen.
+[Zoshyt](/docs/install/), ein Seiten-Pane für Agenten, braucht das Protokoll Kitty graphics, um Plots zu zeichnen. Wir nennen dafür Ghostty, kitty und WezTerm. Andere Terminals aus der Kitty-Spalte funktionieren vielleicht, aber wir haben es nicht bestätigt. Ohne das Protokoll ist ein Plot nur ein einzeiliger Platzhalter. Zoshyt läuft unter macOS und Linux, und unter Linux wurde noch nicht geprüft, wie die Bilder in einem Terminal aussehen.
 
 ## Wie du ein Terminal wählst
 

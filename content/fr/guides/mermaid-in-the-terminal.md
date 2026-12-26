@@ -67,7 +67,7 @@ EOF
 
 Appuyez sur `z` pour voir le texte et son diagramme sur tout le volet. Un diagramme cassé reste du code, avec une ligne qui dit pourquoi.
 
-Les types vérifiés sont organigramme, séquence, classes, états, ER, Gantt et carte mentale. Il faut un terminal avec le protocole Kitty graphics, comme Ghostty, kitty ou WezTerm. Sans images, les diagrammes restent du code. Sous Linux, il faut aussi une police courante comme DejaVu Sans, et les images n'y ont pas encore été regardées dans un terminal. Il n'y a pas de version Windows.
+Les types vérifiés sont organigramme, séquence, classes, états, ER, Gantt et carte mentale. Il faut un terminal avec le protocole Kitty graphics, comme Ghostty, kitty ou WezTerm. Sans images, les diagrammes restent du code. Sous Linux, il faut aussi une police courante comme DejaVu Sans, et l'affichage des images dans un terminal n'y a pas encore été vérifié. Il n'y a pas de version Windows.
 
 ## Quelle taille de diagramme fonctionne
 

@@ -52,7 +52,7 @@ Uma célula com erro faz o comando sair com status 1; uma interrompida, com 130.
 | `↑` `↓` `PgUp` `PgDn` | rolar |
 | `g` / `G` | topo ou fim |
 | `r` | executar a célula selecionada |
-| `i` | cancelar o seu primeiro `r` na fila; se não houver, interromper a célula em execução |
+| `i` | cancelar a primeira execução enfileirada com `r`; se a fila estiver vazia, interromper a célula em execução |
 | `enter` | mostrar a explicação da célula selecionada, ou o código de novo |
 | `c` | mostrar explicações no lugar de todo o código, e voltar |
 | `z` | abrir um gráfico, diagrama, tabela longa ou texto longo no painel inteiro |

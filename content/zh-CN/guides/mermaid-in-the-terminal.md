@@ -54,7 +54,7 @@ timg flow.png
 zoshyt watch
 ```
 
-把窗格开在编辑器或代理旁边。你也可以在笔记中发布图表。
+把窗格开在编辑器或智能体旁边。你也可以在笔记中发布图表。
 
 ````sh
 zoshyt post <<'EOF'
@@ -86,9 +86,9 @@ EOF
 | zoshyt watch | 是 | 是 | 窗格中的图片 |
 | GitHub | 否，使用浏览器 | 推送时 | 网页 |
 
-## 查看编程代理生成的图表
+## 查看编程智能体生成的图表
 
-Claude Code 等代理常用 Mermaid 代码块解释设计。要查看渲染结果，可以让代理将代码保存为 `.mmd` 文件，或者通过 `zoshyt post` 发布。[给代理的说明](/docs/tell-your-agent/)要求它在图片比文字更容易说清楚时，在笔记中加入图表。
+Claude Code 等智能体常用 Mermaid 代码块解释设计。要查看渲染结果，可以让智能体将代码保存为 `.mmd` 文件，或者通过 `zoshyt post` 发布。[给智能体的说明](/docs/tell-your-agent/)要求它在图片比文字更容易说清楚时，在笔记中加入图表。
 
 ## 常见问题
 

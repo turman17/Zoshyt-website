@@ -5,7 +5,7 @@ h1: "에이전트 옆의 테스트 결과"
 updated: 2026-12-26
 ---
 
-코딩 에이전트 옆에서 테스트 결과를 보려면 두 번째 패널에서 실행합니다. 감시 모드나 파일 감시 도구는 파일이 바뀌면 테스트를 다시 실행합니다. `zoshyt test`는 에이전트의 실행 결과를 매번 카드 하나로 표시하므로 채팅을 거슬러 올라가지 않고도 어떤 테스트가 왜 실패했는지 알 수 있습니다.
+코딩 에이전트 옆에서 테스트 결과를 보려면 두 번째 패널에서 테스트를 실행하세요. 감시 모드나 파일 감시 도구는 파일이 바뀌면 테스트를 다시 실행합니다. `zoshyt test`는 에이전트의 실행 결과를 매번 카드 하나로 표시하므로 채팅을 거슬러 올라가지 않고도 어떤 테스트가 왜 실패했는지 알 수 있습니다.
 
 ## 테스트 결과를 놓치는 이유
 
@@ -22,7 +22,7 @@ vitest          # 개발용 터미널에서 변경 사항 감시
 jest --watch    # 변경된 파일의 테스트 다시 실행
 ```
 
-[Vitest](https://vitest.dev/guide/cli.html)와 [Jest](https://jestjs.io/docs/cli)의 명령줄 문서를 참고합니다.
+[Vitest](https://vitest.dev/guide/cli.html)와 [Jest](https://jestjs.io/docs/cli)의 명령줄 문서를 참고하세요.
 
 Python에서는 코드가 바뀌면 [pytest-watcher](https://github.com/olzhasar/pytest-watcher)가 pytest를 다시 실행합니다.
 
@@ -61,22 +61,22 @@ pytest, cargo test, go test, vitest, jest의 실패 카드에는 실패한 테�
 
 ## 에이전트가 사용하도록 설정하기
 
-`AGENTS.md`나 `CLAUDE.md`에 규칙을 하나 추가합니다.
+`AGENTS.md`나 `CLAUDE.md`에 규칙을 하나 추가하세요.
 
 ```markdown
 Put `zoshyt test` in front of every command that runs tests, a linter or a build,
 such as `zoshyt test pytest -q`.
 ```
 
-`&&`나 파이프가 있는 명령줄은 다음처럼 작성합니다.
+`&&`나 파이프가 있는 명령줄은 다음처럼 작성하세요.
 
 ```sh
 zoshyt test bash -c 'ruff check . && pytest -q'
 ```
 
-[에이전트에 줄 전체 지침](/docs/tell-your-agent/)을 쓰면 카드를 가리켜 “이 실패”라고 말할 수 있습니다.
+[에이전트에게 줄 전체 지침](/docs/tell-your-agent/)을 쓰면 카드를 가리켜 “이 실패”라고 말할 수 있습니다.
 
-에이전트가 규칙을 잊을 수 있습니다. 카드가 나오지 않으면 지침을 다시 알려 줍니다.
+에이전트가 규칙을 잊을 수 있습니다. 카드가 나오지 않으면 지침을 다시 알려 주세요.
 
 ## 사용 시 알아둘 점
 
@@ -94,13 +94,13 @@ zoshyt test bash -c 'ruff check . && pytest -q'
 | 에이전트가 실행한 결과 확인 | `zoshyt test` |
 | 다른 도구가 읽을 수 있는 보고서 저장 | 테스트 러너의 보고서. 예를 들어 [pytest의 JUnit XML](https://docs.pytest.org/en/stable/how-to/output.html#creating-junitxml-format-files) |
 
-카드에는 해당 명령의 최신 실행 결과만 남습니다. 여러 실행을 비교하려면 보고서를 저장합니다. 직접 편집할 때는 감시 도구, 에이전트에는 결과 카드를 함께 사용할 수 있습니다.
+카드에는 해당 명령의 최신 실행 결과만 남습니다. 여러 실행을 비교하려면 보고서를 저장하세요. 직접 편집할 때는 감시 도구, 에이전트에게는 결과 카드를 함께 사용할 수 있습니다.
 
 ## 자주 묻는 질문
 
 ### zoshyt test가 테스트 실행 방식을 바꾸나요?
 
-출력과 종료 코드는 그대로 유지되고 결과가 기록됩니다. 한 명령을 받습니다. 셸 명령줄 전체를 넘기려면 셸을 명시적으로 실행합니다.
+출력과 종료 코드는 그대로 유지되고 결과가 기록됩니다. 명령 하나를 받습니다. 셸 구문이 포함된 명령줄을 전달하려면 위 예시처럼 셸을 명시적으로 실행하세요.
 
 ### 패널을 열어 둬야 하나요?
 

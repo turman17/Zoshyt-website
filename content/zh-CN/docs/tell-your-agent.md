@@ -1,23 +1,23 @@
 ---
 title: "在 AGENTS.md 中添加 Zoshyt 说明"
-description: "将说明复制到 AGENTS.md 或 CLAUDE.md，让代理把笔记、测试结果和笔记本单元格发布到 Zoshyt。"
-h1: "告诉代理如何使用 Zoshyt"
+description: "将说明复制到 AGENTS.md 或 CLAUDE.md，让智能体把笔记、测试结果和笔记本单元格发布到 Zoshyt。"
+h1: "告诉智能体如何使用 Zoshyt"
 updated: 2026-12-26
 ---
 
-把一段简短的说明粘贴到项目的 `AGENTS.md` 或 `CLAUDE.md`，一次即可。说明会告诉编程代理该用哪些 Zoshyt 命令，让你在窗格里看到笔记、测试结果和笔记本单元格。git 未忽略的图片和 Markdown 文件会自动显示。
+把一段简短的说明粘贴到项目的 `AGENTS.md` 或 `CLAUDE.md`，一次即可。说明会告诉编程智能体该用哪些 Zoshyt 命令，让你在窗格里看到笔记、测试结果和笔记本单元格。git 未忽略的图片和 Markdown 文件会自动显示。
 
-根据代理选择文件。
+根据智能体选择文件。
 
 - **Codex** 读取 [`AGENTS.md`](https://learn.chatgpt.com/docs/agent-configuration/agents-md)。
 - **Claude Code** 读取 `CLAUDE.md`，只有项目里没有 `CLAUDE.md` 时才读取 `AGENTS.md`。如果两个文件都有，可以在 `CLAUDE.md` 中加上 `@AGENTS.md` 这一行，共用一份说明（见 [Claude Code 文档](https://code.claude.com/docs/en/memory#agents-md)）。
-- 使用**其他代理**时，选它会读取的文件。这段说明是普通的 Markdown。
+- 使用**其他智能体**时，选它会读取的文件。这段说明是普通的 Markdown。
 
 选用你需要的部分。第一段用于 `zoshyt watch`，第二段用于笔记本。
 
 ## 监视窗格的说明
 
-以下说明代码块供代理阅读，因此保留英文。
+以下说明代码块供智能体阅读，因此保留英文。
 
 ````markdown
 ## Watch pane
@@ -68,16 +68,16 @@ I watch `notes.ipynb` in a zoshyt pane. Use these commands and do not edit the f
 
 ## 确认是否生效
 
-重启代理，让它读取新说明。接着让它发一条笔记，说说下一步要做什么。你应该能在窗格里看到它。如果没有，检查以下几项。
+重启智能体，让它读取新说明。接着让它发一条笔记，说说下一步要做什么。你应该能在窗格里看到它。如果没有，检查以下几项。
 
 - 窗格在同一个项目文件夹中运行 `zoshyt watch`。
-- 代理有权限运行 shell 命令。
-- 说明写在代理会读取的文件里。如果打开了多个窗格，`--selected` 会使用你上一次移动选中项的窗格。
+- 智能体有权限运行 shell 命令。
+- 说明写在智能体会读取的文件里。如果打开了多个窗格，`--selected` 会使用你上一次移动选中项的窗格。
 
 ## 这些说明有什么用
 
-`--about` 会给每个单元格保存一段简明解读。按 `c` 就能了解代码的用途，无需再向 AI 发请求。`zoshyt test` 保留命令的输出和退出码，所以代理读到的结果与之前一样。`--selected` 让你可以直接指向屏幕上的内容，省去口头描述。
+`--about` 会给每个单元格保存一段简明解读。按 `c` 就能了解代码的用途，无需再向 AI 发请求。`zoshyt test` 保留命令的输出和退出码，所以智能体读到的结果与之前一样。`--selected` 让你可以直接指向屏幕上的内容，省去口头描述。
 
-你可以按项目需要调整措辞，例如写上自己的测试命令，或删掉用不到的公式规则。说明只是引导，代理有时会忘记规则。如果笔记或测试卡片没出现，提醒它。
+你可以按项目需要调整措辞，例如写上自己的测试命令，或删掉用不到的公式规则。说明只是引导，智能体有时会忘记规则。如果笔记或测试卡片没出现，提醒它。
 
 另见[监视项目](/docs/watch/)和[运行中的笔记本](/docs/notebook/)。

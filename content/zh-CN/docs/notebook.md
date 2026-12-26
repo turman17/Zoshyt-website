@@ -1,11 +1,11 @@
 ---
 title: "zoshyt open：在终端运行笔记本"
-description: "在终端打开 .ipynb，和编程代理共用一个 Python 内核，通过快捷键和命令执行单元格、查看绘图和其他输出。"
+description: "在终端打开 .ipynb，和编程智能体共用一个 Python 内核，通过快捷键和命令执行单元格、查看绘图和其他输出。"
 h1: "运行中的笔记本"
 updated: 2026-12-26
 ---
 
-`zoshyt open notes.ipynb` 会在终端显示运行中的 Jupyter 笔记本。编程代理通过 shell 命令添加和执行单元格，你可以即时看到它们。你们共用一个 Python 内核，变量会在单元格之间保留。文件仍采用标准的 `.ipynb` 格式。
+`zoshyt open notes.ipynb` 会在终端显示运行中的 Jupyter 笔记本。编程智能体通过 shell 命令添加和执行单元格，你可以即时看到它们。你们共用一个 Python 内核，变量会在单元格之间保留。文件仍采用标准的 `.ipynb` 格式。
 
 ```sh
 zoshyt open notes.ipynb    # 文件可以尚未创建

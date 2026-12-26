@@ -52,7 +52,7 @@ Una celda que falla hace que el comando termine con estado 1; una interrumpida, 
 | `↑` `↓` `PgUp` `PgDn` | desplazar |
 | `g` / `G` | principio o final |
 | `r` | ejecutar la celda seleccionada |
-| `i` | cancelar tu primer `r` en espera; si no, interrumpir la celda en ejecución |
+| `i` | cancelar la primera ejecución puesta en cola con `r`; si la cola está vacía, interrumpir la celda en ejecución |
 | `enter` | mostrar la explicación de la celda seleccionada, o de nuevo su código |
 | `c` | mostrar explicaciones en lugar de todo el código, y volver |
 | `z` | abrir un gráfico, diagrama, tabla larga o texto largo en todo el panel |
@@ -64,7 +64,7 @@ La página muestra las primeras 20 filas de una tabla. Un texto largo muestra su
 
 Pulsa `c` para leer en pocas frases qué hace cada celda. Las escribe una IA, y detalles como las cantidades pueden estar mal, así que revisa el código antes de fiarte de una.
 
-Para pedir explicaciones hace falta el comando `claude`, instalado y con la sesión iniciada. Usa Haiku, o el proveedor que hayas configurado para `claude`. Al pulsar `c` se envía a Anthropic o a ese proveedor el código de las celdas sin explicación. También lo hace una celda nueva o modificada mientras el código sigue oculto. El código se envía tal cual, incluidas las claves escritas en él, hasta los primeros 8.000 caracteres de cada celda. Las salidas nunca se envían. `zoshyt open FILE --no-ai` lo desactiva.
+Para pedir explicaciones hace falta el comando `claude`, instalado y con la sesión iniciada. Usa Haiku, o el proveedor que hayas configurado para `claude`. Al pulsar `c` se envía a Anthropic o a ese proveedor el código de las celdas sin explicación. También se envía el código de las celdas nuevas o modificadas mientras el código siga oculto. El código se envía tal cual, incluidas las claves escritas en él, hasta los primeros 8.000 caracteres de cada celda. Las salidas nunca se envían. `zoshyt open FILE --no-ai` lo desactiva.
 
 ## Límites
 

@@ -9,7 +9,7 @@ updated: 2026-12-26
 
 ## 다이어그램 예제
 
-아래 내용을 `flow.mmd`로 저장합니다.
+아래 내용을 `flow.mmd`로 저장하세요.
 
 ```mermaid
 flowchart LR
@@ -27,7 +27,7 @@ flowchart LR
 mermaid-ascii --file flow.mmd
 ```
 
-이미지 지원이 필요 없어 SSH에서도 작동합니다. 모든 Mermaid 다이어그램 유형을 지원하지는 않으므로 필요한 유형을 README에서 확인합니다.
+이미지 지원이 필요 없어 SSH에서도 작동합니다. 모든 Mermaid 다이어그램 유형을 지원하지는 않으므로 필요한 유형을 README에서 확인하세요.
 
 ## 방법 2. PNG를 만들어 표시하기
 
@@ -38,7 +38,7 @@ npm install -g @mermaid-js/mermaid-cli
 mmdc -i flow.mmd -o flow.png -t dark -b transparent
 ```
 
-만든 PNG를 [timg](https://github.com/hzeller/timg)나 [chafa](https://github.com/hpjansson/chafa) 같은 뷰어로 표시합니다.
+만든 PNG를 [timg](https://github.com/hzeller/timg)나 [chafa](https://github.com/hpjansson/chafa) 같은 뷰어로 표시하세요.
 
 ```sh
 timg flow.png
@@ -54,7 +54,7 @@ timg flow.png
 zoshyt watch
 ```
 
-편집기나 에이전트 옆에 패널을 열어 둡니다. 메모에 다이어그램을 담아 게시할 수도 있습니다.
+편집기나 에이전트 옆에 패널을 열어 두세요. 메모에 다이어그램을 담아 게시할 수도 있습니다.
 
 ````sh
 zoshyt post <<'EOF'
@@ -71,7 +71,7 @@ EOF
 
 ## 적당한 다이어그램 크기
 
-터미널 패널은 작으므로 다이어그램도 작게 유지합니다. 상자가 몇 개뿐인 순서도는 읽기 쉽습니다. 참여자가 많은 가로형 시퀀스 다이어그램은 글자를 읽기 어려울 정도로 작아질 수 있습니다. 큰 설계는 질문별로 다이어그램 두세 개로 나눕니다. 패널이 좁으면 `flowchart TD`로 위에서 아래로 배치해 봅니다. 텍스트가 길면 상자가 넓어져 전체 그림이 작아지므로 짧은 레이블이 좋습니다.
+터미널 패널은 작으므로 다이어그램도 작게 유지하세요. 상자가 몇 개뿐인 순서도는 읽기 쉽습니다. 참여자가 많은 가로형 시퀀스 다이어그램은 글자를 읽기 어려울 정도로 작아질 수 있습니다. 큰 설계는 질문별로 다이어그램 두세 개로 나누세요. 패널이 좁으면 `flowchart TD`로 위에서 아래로 배치해 보세요. 텍스트가 길면 상자가 넓어져 전체 그림이 작아지므로 짧은 레이블이 좋습니다.
 
 ## 브라우저가 더 적합한 경우
 
@@ -88,7 +88,7 @@ EOF
 
 ## 코딩 에이전트가 만든 다이어그램
 
-Claude Code 같은 에이전트는 설계를 Mermaid 블록으로 설명하는 경우가 많습니다. 이미지로 보려면 에이전트에 `.mmd` 파일로 저장하거나 `zoshyt post`로 게시해 달라고 요청합니다. [에이전트에 줄 지침](/docs/tell-your-agent/)에는 글보다 그림이 설명하기 좋을 때 메모에 다이어그램을 넣으라는 내용이 있습니다.
+Claude Code 같은 에이전트는 설계를 Mermaid 블록으로 설명하는 경우가 많습니다. 이미지로 보려면 에이전트에게 `.mmd` 파일로 저장하거나 `zoshyt post`로 게시해 달라고 요청하세요. [에이전트에게 줄 지침](/docs/tell-your-agent/)에는 글보다 그림이 설명하기 좋을 때 메모에 다이어그램을 넣으라는 내용이 있습니다.
 
 ## 자주 묻는 질문
 

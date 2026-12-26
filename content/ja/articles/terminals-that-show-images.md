@@ -63,7 +63,7 @@ tmux はプログラムとターミナルの間に入ります。kitty のドキ
 
 [変更履歴](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md) によると、Claude Code は Ghostty、kitty、iTerm2 の全画面モードに画像のサムネイルを追加しました。制限は [Claude Code で画像を見る](/guides/images-in-claude-code/) にまとめています。
 
-エージェントの横に開くペイン [Zoshyt](/docs/install/) でグラフを描くには、Kitty graphics プロトコルが必要です。Ghostty、kitty、WezTerm を案内しています。Kitty の列にあるほかのターミナルも動作する可能性がありますが未確認です。プロトコルが使えない場合、グラフは一行のプレースホルダーになります。Zoshyt は macOS と Linux で動作しますが、Linux のターミナルで画像表示は未確認です。
+エージェントの横に開くペイン [Zoshyt](/docs/install/) でグラフを描くには、Kitty graphics プロトコルが必要です。グラフを表示できるターミナルとして Ghostty、kitty、WezTerm を挙げています。Kitty の列にあるほかのターミナルも動作する可能性がありますが未確認です。プロトコルが使えない場合、グラフは一行のプレースホルダーになります。Zoshyt は macOS と Linux で動作しますが、Linux のターミナルで画像表示は未確認です。
 
 ## ターミナルの選び方
 

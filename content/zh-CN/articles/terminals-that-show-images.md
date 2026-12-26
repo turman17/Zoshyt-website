@@ -59,11 +59,11 @@ tmux 处在程序和终端之间。kitty 的文档指出，tmux 或 screen 如�
 
 如果图片在终端复用器里消失，可以到复用器外再试一次。
 
-## 编程代理的图片显示
+## 编程智能体的图片显示
 
 根据 Claude Code 的[更新日志](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md)，它已在 Ghostty、kitty 和 iTerm2 的全屏模式中加入图片缩略图。相关限制见[在 Claude Code 中查看图片](/guides/images-in-claude-code/)。
 
-面向代理的侧边窗格 [Zoshyt](/docs/install/) 需要 Kitty graphics 协议来显示绘图。文档列出了 Ghostty、kitty 和 WezTerm。表中 Kitty 一列的其他终端也可能可用，但还未验证。缺少这一协议时，绘图会变成一行占位文字。Zoshyt 支持 macOS 和 Linux，其中 Linux 尚未在终端中检查过图片显示效果。
+面向智能体的侧边窗格 [Zoshyt](/docs/install/) 需要 Kitty graphics 协议来显示绘图。文档列出了 Ghostty、kitty 和 WezTerm。表中 Kitty 一列的其他终端也可能可用，但还未验证。缺少这一协议时，绘图会变成一行占位文字。Zoshyt 支持 macOS 和 Linux，其中 Linux 尚未在终端中检查过图片显示效果。
 
 ## 如何选择终端
 

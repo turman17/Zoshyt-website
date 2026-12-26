@@ -52,7 +52,7 @@ Une cellule en échec fait sortir la commande avec le statut 1, une cellule inte
 | `↑` `↓` `PgUp` `PgDn` | faire défiler |
 | `g` / `G` | début ou fin |
 | `r` | exécuter la cellule sélectionnée |
-| `i` | annuler votre premier `r` en attente, sinon interrompre la cellule en cours |
+| `i` | annuler la première exécution mise en file avec `r` ; si la file est vide, interrompre la cellule en cours |
 | `enter` | afficher l'explication de la cellule sélectionnée, ou de nouveau son code |
 | `c` | afficher les explications à la place de tout le code, et revenir |
 | `z` | ouvrir un graphique, un diagramme, un long tableau ou un long texte sur tout le volet |
@@ -64,7 +64,7 @@ La page montre les 20 premières lignes d'un tableau. Un long texte montre ses 1
 
 Appuyez sur `c` pour lire en quelques phrases ce que fait chaque cellule. Une IA les écrit, et des détails comme les nombres peuvent être faux : vérifiez le code avant de vous y fier.
 
-Demander des explications nécessite la commande `claude`, installée et connectée. Elle utilise Haiku, ou le fournisseur que vous avez configuré pour `claude`. Appuyer sur `c` envoie à Anthropic ou à ce fournisseur le code des cellules sans explication. C'est aussi le cas d'une cellule nouvelle ou modifiée tant que le code reste masqué. Le code part tel quel, y compris les clés qu'il contient, jusqu'aux 8 000 premiers caractères d'une cellule. Les sorties ne sont jamais envoyées. `zoshyt open FILE --no-ai` désactive cela.
+Demander des explications nécessite la commande `claude`, installée et connectée. Elle utilise Haiku, ou le fournisseur que vous avez configuré pour `claude`. Appuyer sur `c` envoie à Anthropic ou à ce fournisseur le code des cellules sans explication. Le code d'une cellule nouvelle ou modifiée est aussi envoyé tant que le code reste masqué. Le code part tel quel, y compris les clés qu'il contient, jusqu'aux 8 000 premiers caractères d'une cellule. Les sorties ne sont jamais envoyées. `zoshyt open FILE --no-ai` désactive cela.
 
 ## Limites
 

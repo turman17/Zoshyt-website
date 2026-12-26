@@ -9,7 +9,7 @@ Instale o Zoshyt no macOS ou Linux com Homebrew ou uv. Depois execute `zoshyt wa
 
 ## Do que você precisa
 
-- macOS ou Linux. Não há versão para Windows. No Linux os testes rodaram no Debian 12, mas ninguém ainda olhou as imagens em um terminal lá. Relatos são bem-vindos.
+- macOS ou Linux. Não há versão para Windows. No Linux os testes rodaram no Debian 12, mas ainda não conferimos como as imagens aparecem no terminal lá. Relatos são bem-vindos.
 - Um terminal com o [protocolo Kitty graphics](https://sw.kovidgoyal.net/kitty/graphics-protocol/) para ver gráficos, como Ghostty, kitty ou WezTerm. Em outros terminais, um gráfico vira um marcador de uma linha.
 - Para notebooks, Python com `ipykernel` no seu projeto.
 

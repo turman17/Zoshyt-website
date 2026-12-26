@@ -5,7 +5,7 @@ h1: "在终端中使用 Jupyter 笔记本"
 updated: 2026-12-26
 ---
 
-你可以直接在终端运行 Jupyter，无需浏览器。手动编辑笔记本可以用 euporie 或 netbook。想看着编程代理编写和执行单元格，可以用 Zoshyt。需要把笔记本转成脚本或 Markdown 时，可以用 nbconvert。显示绘图需要终端支持图片。
+你可以直接在终端运行 Jupyter，无需浏览器。手动编辑笔记本可以用 euporie 或 netbook。想看着编程智能体编写和执行单元格，可以用 Zoshyt。需要把笔记本转成脚本或 Markdown 时，可以用 nbconvert。显示绘图需要终端支持图片。
 
 ## 工具速览
 
@@ -13,7 +13,7 @@ updated: 2026-12-26
 |---|---|---|
 | [euporie](https://github.com/joouha/euporie) | 完整的 Jupyter 终端工作环境 | 可以 |
 | [netbook](https://github.com/lyovushka/netbook) | 近似经典笔记本的操作体验 | 可以 |
-| [Zoshyt](https://github.com/turman17/zoshyt) | 和编程代理共用内核 | 不可以 |
+| [Zoshyt](https://github.com/turman17/zoshyt) | 和编程智能体共用内核 | 不可以 |
 | [nbtui](https://github.com/chentoast/nbtui) | 阅读已保存的笔记本。仓库已归档，最后一次变更在 2021 年 | 不可以 |
 | [nbconvert](https://github.com/jupyter/nbconvert) | 转换笔记本格式 | 不可以 |
 
@@ -35,7 +35,7 @@ uvx --from netbook jupyter-netbook my_notebook.ipynb
 
 ## Zoshyt
 
-把 Zoshyt 开在一个窗格里，代理就能通过 shell 命令修改笔记本。
+把 Zoshyt 开在一个窗格里，智能体就能通过 shell 命令修改笔记本。
 
 ```sh
 zoshyt open notes.ipynb
@@ -47,9 +47,9 @@ print("hello")
 EOF
 ```
 
-你和代理共用一个 Python 内核。你可以用 `r` 执行单元格，窗格内无法编辑单元格。Zoshyt 在 macOS 和 Linux 上仅支持 Python 内核。在支持 Kitty graphics 协议的终端里，它能显示绘图。不支持交互式控件、HTML 或 LaTeX 输出。
+你和智能体共用一个 Python 内核。你可以用 `r` 执行单元格，窗格内无法编辑单元格。Zoshyt 在 macOS 和 Linux 上仅支持 Python 内核。在支持 Kitty graphics 协议的终端里，它能显示绘图。不支持交互式控件、HTML 或 LaTeX 输出。
 
-如果你想了解代理在笔记本里做了什么，可以选它。完整按键说明见[运行中的笔记本](/docs/notebook/)。
+如果你想了解智能体在笔记本里做了什么，可以选它。完整按键说明见[运行中的笔记本](/docs/notebook/)。
 
 ## 只阅读笔记本
 
@@ -75,7 +75,7 @@ nbtui 是一款能在 kitty 中显示绘图的查看器。仓库已归档，最�
 ## 选择前先确认需要什么
 
 - 要手动编辑单元格吗？选择 euporie 或 netbook。
-- 由代理来编辑吗？选择 Zoshyt。
+- 由智能体来编辑吗？选择 Zoshyt。
 - 要用 R 或 Julia 吗？Zoshyt 只运行 Python，请使用其他工具。
 - 需要交互式控件吗？继续用浏览器中的 JupyterLab。
 

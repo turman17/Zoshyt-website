@@ -52,7 +52,7 @@ Eine fehlschlagende Zelle lässt den Befehl mit Status 1 enden, eine unterbroche
 | `↑` `↓` `PgUp` `PgDn` | scrollen |
 | `g` / `G` | Anfang oder Ende |
 | `r` | die ausgewählte Zelle ausführen |
-| `i` | dein erstes wartendes `r` abbrechen, sonst die laufende Zelle unterbrechen |
+| `i` | die erste mit `r` eingereihte Ausführung abbrechen; ist die Warteschlange leer, die laufende Zelle unterbrechen |
 | `enter` | die Erklärung der ausgewählten Zelle zeigen, oder wieder ihren Code |
 | `c` | Erklärungen anstelle des gesamten Codes zeigen, und zurück |
 | `z` | Plot, Diagramm, lange Tabelle oder langen Text über das ganze Pane öffnen |
@@ -64,13 +64,13 @@ Die Seite zeigt die ersten 20 Zeilen einer Tabelle. Ein langer Text zeigt seine 
 
 Drücke `c`, um in wenigen Sätzen zu lesen, was jede Zelle tut. Eine KI schreibt sie, und Details wie Anzahlen können falsch sein. Prüfe deshalb den Code, bevor du dich darauf verlässt.
 
-Für Erklärungen muss der Befehl `claude` installiert und angemeldet sein. Er nutzt Haiku oder den Anbieter, den du für `claude` eingestellt hast. Mit `c` geht der Code der Zellen ohne Erklärung an Anthropic oder diesen Anbieter. Das gilt auch für eine neue oder geänderte Zelle, solange der Code ausgeblendet bleibt. Der Code wird unverändert gesendet, einschließlich darin stehender Schlüssel, bis zu den ersten 8.000 Zeichen einer Zelle. Ausgaben werden nie gesendet. `zoshyt open FILE --no-ai` schaltet das ab.
+Für Erklärungen muss der Befehl `claude` installiert und angemeldet sein. Er nutzt Haiku oder den Anbieter, den du für `claude` eingestellt hast. Mit `c` geht der Code der Zellen ohne Erklärung an Anthropic oder diesen Anbieter. Auch der Code einer neuen oder geänderten Zelle wird gesendet, solange der Code ausgeblendet bleibt. Der Code wird unverändert gesendet, einschließlich darin stehender Schlüssel, bis zu den ersten 8.000 Zeichen einer Zelle. Ausgaben werden nie gesendet. `zoshyt open FILE --no-ai` schaltet das ab.
 
 ## Grenzen
 
 - JupyterLab kennt die Dateisperre von Zoshyt nicht. Ist dasselbe Notebook in beiden offen, kann eines die Änderungen des anderen überschreiben.
 - Im Pane kann man nicht bearbeiten, und es gibt keine Widgets, keine HTML- und keine LaTeX-Ausgabe.
-- Ein Lauf zur Zeit. Eine während eines anderen Laufs gestartete Zelle wartet.
+- Es läuft immer nur eine Zelle gleichzeitig. Weitere gestartete Zellen warten.
 - Der Kernel lebt bis `zoshyt stop` oder bis sein Code ihn beendet.
 
 Zum Vergleich mit anderen Werkzeugen siehe [Jupyter im Terminal](/guides/jupyter-in-the-terminal/).

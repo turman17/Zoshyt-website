@@ -67,7 +67,7 @@ EOF
 
 Pulsa `z` para ver el texto con su diagrama en todo el panel. Un diagrama roto se queda como código, con una línea que dice por qué.
 
-Los tipos comprobados son diagrama de flujo, de secuencia, de clases, de estados, ER, Gantt y mapa mental. Necesitas una terminal con el protocolo de Kitty graphics, como Ghostty, kitty o WezTerm. Sin imágenes, los diagramas se quedan como código. En Linux necesitas además una fuente común como DejaVu Sans, y las imágenes allí todavía no se han mirado en una terminal. No hay versión para Windows.
+Los tipos comprobados son diagrama de flujo, de secuencia, de clases, de estados, ER, Gantt y mapa mental. Necesitas una terminal con el protocolo de Kitty graphics, como Ghostty, kitty o WezTerm. Sin imágenes, los diagramas se quedan como código. En Linux necesitas además una fuente común como DejaVu Sans, y allí todavía no hemos comprobado cómo se ven las imágenes en una terminal. No hay versión para Windows.
 
 ## Qué tamaño de diagrama funciona
 

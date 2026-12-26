@@ -57,19 +57,19 @@ SSH에서는 이스케이프 시퀀스로 이미지를 전송하고 로컬 터�
 
 tmux는 프로그램과 터미널 사이에 있습니다. kitty 문서에 따르면 tmux나 screen이 프로토콜을 지원하지 않으면 작동하지 않을 수 있습니다. `kitten icat`은 패스스루 모드를 지원합니다. Are We Sixel Yet?에 따르면 tmux는 `--enable-sixel` 옵션으로 빌드했을 때 Sixel을 지원합니다. 같은 출처에 따르면 Zellij는 0.31.0부터 Sixel을 지원합니다.
 
-멀티플렉서 안에서 이미지가 사라지면 밖에서 한 번 시험해 봅니다.
+멀티플렉서 안에서 이미지가 사라지면 밖에서 한 번 시험해 보세요.
 
 ## 코딩 에이전트와 사용할 때
 
 [변경 이력](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md)에 따르면 Claude Code는 Ghostty, kitty, iTerm2의 전체 화면 모드에 이미지 썸네일을 추가했습니다. 제약 사항은 [Claude Code에서 이미지 보기](/guides/images-in-claude-code/)에 나와 있습니다.
 
-에이전트 옆 패널인 [Zoshyt](/docs/install/)는 그래프를 그리는 데 Kitty graphics 프로토콜이 필요합니다. Ghostty, kitty, WezTerm을 안내하고 있습니다. Kitty 열의 다른 터미널에서도 작동할 수 있지만 확인되지 않았습니다. 프로토콜이 없으면 그래프는 한 줄짜리 자리 표시자로 나옵니다. Zoshyt는 macOS와 Linux에서 실행되며 Linux 터미널의 이미지 표시는 아직 확인하지 않았습니다.
+에이전트 옆 패널인 [Zoshyt](/docs/install/)는 그래프를 그리는 데 Kitty graphics 프로토콜이 필요합니다. 그래프를 표시할 터미널로 Ghostty, kitty, WezTerm을 안내합니다. Kitty 열의 다른 터미널에서도 작동할 수 있지만 확인되지 않았습니다. 프로토콜이 없으면 그래프는 한 줄짜리 자리 표시자로 나옵니다. Zoshyt는 macOS와 Linux에서 실행되며 Linux 터미널의 이미지 표시는 아직 확인하지 않았습니다.
 
 ## 터미널 선택하기
 
 - Kitty 프로토콜이 필요하면 kitty, Ghostty, WezTerm, iTerm2, Konsole, Warp를 사용할 수 있습니다.
 - 오래된 도구에 Sixel이 필요하면 WezTerm, iTerm2, Konsole, foot, xterm, Windows Terminal을 사용할 수 있습니다.
-- 주로 SSH로 접속해 tmux에서 일한다면 실제 사용할 환경에서 미리 시험해 봅니다.
+- 주로 SSH로 접속해 tmux에서 일한다면 실제 사용할 환경에서 미리 시험해 보세요.
 
 이미지 지원은 터미널을 고르는 여러 기준 중 하나입니다. 지금 쓰는 터미널이 마음에 든다면 텍스트로 표시할 수 있는 뷰어로도 충분할 수 있습니다.
 
@@ -77,11 +77,11 @@ tmux는 프로그램과 터미널 사이에 있습니다. kitty 문서에 따르
 
 ### 이미지 대신 이상한 문자가 나오는 이유는 무엇인가요?
 
-프로그램이 터미널에서 지원하지 않는 프로토콜을 출력했을 수 있습니다. 블록 문자로 대체할 수 있는 뷰어나 표에 있는 터미널을 사용합니다.
+프로그램이 터미널에서 지원하지 않는 프로토콜을 출력했을 수 있습니다. 블록 문자로 대체할 수 있는 뷰어나 표에 있는 터미널을 사용하세요.
 
 ### Sixel과 Kitty 중 어느 쪽이 좋나요?
 
-쓰는 도구에 따라 다릅니다. 프로그램이 출력하는 프로토콜을 확인한 다음 그 프로토콜을 이해하는 터미널을 고릅니다. WezTerm, iTerm2, Konsole은 둘 다 지원합니다.
+쓰는 도구에 따라 다릅니다. 프로그램이 출력하는 프로토콜을 확인한 다음 그 프로토콜을 지원하는 터미널을 고르세요. WezTerm, iTerm2, Konsole은 둘 다 지원합니다.
 
 ### VS Code 터미널에 이미지를 표시할 수 있나요?
 

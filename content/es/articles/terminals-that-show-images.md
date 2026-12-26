@@ -63,7 +63,7 @@ Si las imágenes desaparecen dentro de un multiplexor, prueba una vez fuera de �
 
 Claude Code añadió miniaturas de imágenes en el modo de pantalla completa en Ghostty, kitty e iTerm2, según su [changelog](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md). Los límites están en [ver imágenes en Claude Code](/guides/images-in-claude-code/).
 
-[Zoshyt](/docs/install/), un panel lateral para agentes, necesita el protocolo de Kitty graphics para dibujar gráficos. Para él nombramos Ghostty, kitty y WezTerm. Otras terminales de la columna de Kitty pueden funcionar, pero no lo hemos confirmado. Sin el protocolo, un gráfico es un marcador de una línea. Zoshyt funciona en macOS y Linux, y en Linux nadie ha mirado todavía las imágenes en una terminal.
+[Zoshyt](/docs/install/), un panel lateral para agentes, necesita el protocolo de Kitty graphics para dibujar gráficos. Para él nombramos Ghostty, kitty y WezTerm. Otras terminales de la columna de Kitty pueden funcionar, pero no lo hemos confirmado. Sin el protocolo, un gráfico es un marcador de una línea. Zoshyt funciona en macOS y Linux, y en Linux todavía no hemos comprobado cómo se ven las imágenes en una terminal.
 
 ## Cómo elegir una terminal
 

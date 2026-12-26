@@ -1,11 +1,11 @@
 ---
 title: "Voir les résultats de tests à côté de votre agent"
-description: "Gardez les tests en échec sous les yeux pendant que l'agent travaille : observateurs, mode watch ou carte de résultat."
+description: "Gardez les tests en échec sous les yeux pendant que l'agent travaille : surveillance des fichiers, mode watch ou carte de résultat."
 h1: "Les résultats de tests à côté de votre agent"
 updated: 2026-12-26
 ---
 
-Pour garder les résultats de tests à côté de votre agent de code, lancez-les dans un second volet. Un mode watch ou un observateur de fichiers les relance quand les fichiers changent. `zoshyt test`, lui, affiche chaque exécution de votre agent sous forme de carte : vous voyez quels tests ont échoué et pourquoi sans remonter dans la conversation.
+Pour garder les résultats de tests à côté de votre agent de code, lancez-les dans un second volet. Le mode watch de l'outil de test ou un outil de surveillance de fichiers relance les tests quand les fichiers changent. `zoshyt test`, lui, affiche chaque exécution de votre agent sous forme de carte : vous voyez quels tests ont échoué et pourquoi sans remonter dans la conversation.
 
 ## Le problème
 
@@ -55,7 +55,7 @@ zoshyt test pytest -q       # ce que l'agent exécute
 
 La carte indique `✓ passed` quand le code de sortie est 0 et `✗ failed` sinon. Cela marche donc pour les tests, les linters et les builds. Après `Ctrl+C`, elle indique `interrupted`. L'exécution suivante de la même commande dans le même dossier remplace la carte, au bas du fil.
 
-Pour pytest, cargo test, go test, vitest et jest, une carte en échec montre les noms de jusqu'à 10 tests en échec et jusqu'à 60 lignes sur le premier échec. Elle compte aussi les tests, sauf si la sortie laisse un doute. `go test` ne dit combien ont réussi qu'avec `-v`. Pour les autres commandes, la carte montre jusqu'à 60 lignes.
+Pour pytest, cargo test, go test, vitest et jest, en cas d'échec, la carte indique jusqu'à 10 noms de tests ayant échoué et affiche jusqu'à 60 lignes sur le premier échec. Elle compte aussi les tests, sauf si la sortie laisse un doute. `go test` ne dit combien ont réussi qu'avec `-v`. Pour les autres commandes, la carte montre jusqu'à 60 lignes.
 
 Appuyez sur `z` pour ouvrir toute la sortie. Si une sortie dépasse 1 Mo, seuls le début et la fin sont conservés, et la carte n'a pas de décompte.
 
@@ -94,7 +94,7 @@ Un agent peut oublier une règle. Si aucune carte n'apparaît, rappelez-la-lui.
 | le résultat de ce que l'agent a exécuté | `zoshyt test` |
 | un rapport qu'un autre outil peut lire | le rapport de votre lanceur, comme le [JUnit XML de pytest](https://docs.pytest.org/en/stable/how-to/output.html#creating-junitxml-format-files) |
 
-Une carte ne garde que la dernière exécution d'une commande. Pour comparer plusieurs exécutions, enregistrez des rapports. Vous pouvez combiner ces méthodes : un observateur pour vos propres modifications, des cartes pour l'agent.
+Une carte ne garde que la dernière exécution d'une commande. Pour comparer plusieurs exécutions, enregistrez des rapports. Vous pouvez combiner ces méthodes : la surveillance des fichiers pour vos propres modifications, des cartes pour l'agent.
 
 ## Questions
 

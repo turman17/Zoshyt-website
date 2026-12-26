@@ -67,7 +67,7 @@ EOF
 
 Aperte `z` para ver o texto com o diagrama no painel inteiro. Um diagrama quebrado continua como código, com uma linha que diz o motivo.
 
-Os tipos verificados são fluxograma, sequência, classes, estados, ER, Gantt e mapa mental. Você precisa de um terminal com o protocolo Kitty graphics, como Ghostty, kitty ou WezTerm. Sem imagens, os diagramas continuam como código. No Linux você também precisa de uma fonte comum como DejaVu Sans, e as imagens lá ainda não foram olhadas em um terminal. Não há versão para Windows.
+Os tipos verificados são fluxograma, sequência, classes, estados, ER, Gantt e mapa mental. Você precisa de um terminal com o protocolo Kitty graphics, como Ghostty, kitty ou WezTerm. Sem imagens, os diagramas continuam como código. No Linux você também precisa de uma fonte comum como DejaVu Sans, e lá ainda não conferimos como as imagens aparecem no terminal. Não há versão para Windows.
 
 ## Que tamanho de diagrama funciona
 

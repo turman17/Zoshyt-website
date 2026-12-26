@@ -21,7 +21,7 @@ updated: 2026-12-26
 
 ## 方法一：运行查看器命令
 
-终端图片查看器会在 shell 提示符处显示图片。请到另一个窗格运行查看器，避开代理的聊天输入框。
+终端图片查看器会在 shell 提示符处显示图片。请到另一个窗格运行查看器，避开智能体的聊天输入框。
 
 | 工具 | 文档说明 |
 |---|---|
@@ -40,7 +40,7 @@ timg plot.png
 
 ## 方法二：用窗格自动显示新图片
 
-[Zoshyt](/docs/install/) 是代理旁边的一个窗格。它会显示打开期间项目中新建或改动的 PNG、JPEG、GIF、WebP 和 SVG 图片。
+[Zoshyt](/docs/install/) 是智能体旁边的一个窗格。它会显示打开期间项目中新建或改动的 PNG、JPEG、GIF、WebP 和 SVG 图片。
 
 ```sh
 brew trust turman17/tap        # 只需执行一次
@@ -66,7 +66,7 @@ Zoshyt 需要 Ghostty、kitty 或 WezTerm 等支持 Kitty graphics 协议的终�
 open plot.png
 ```
 
-大多数 Linux 桌面可以用 `xdg-open plot.png`。只有几张图时这样很方便。如果代理每隔几分钟就保存一张新图，反复打开会比较麻烦。
+大多数 Linux 桌面可以用 `xdg-open plot.png`。只有几张图时这样很方便。如果智能体每隔几分钟就保存一张新图，反复打开会比较麻烦。
 
 ## 查看 Python 绘图
 

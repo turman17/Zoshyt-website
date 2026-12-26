@@ -1,0 +1,188 @@
+{
+  "nav": {
+    "label": "主菜单",
+    "skip": "跳到正文",
+    "menu": "菜单",
+    "how": "工作原理",
+    "guides": "指南",
+    "docs": "文档",
+    "star": "在 GitHub 加星",
+    "install": "安装",
+    "language": "语言"
+  },
+  "labels": {
+    "": "首页",
+    "docs/install/": "安装",
+    "docs/watch/": "监视项目",
+    "docs/notebook/": "笔记本",
+    "docs/tell-your-agent/": "给智能体的说明",
+    "articles/": "指南与文章",
+    "guides/images-in-claude-code/": "在 Claude Code 中查看图片",
+    "guides/jupyter-in-the-terminal/": "在终端使用 Jupyter",
+    "guides/mermaid-in-the-terminal/": "在终端查看 Mermaid",
+    "guides/test-results-beside-your-agent/": "测试结果",
+    "articles/terminals-that-show-images/": "能显示图片的终端",
+    "articles/data-analysis-with-claude-code/": "用 Claude Code 分析数据",
+    "articles/follow-what-your-coding-agent-does/": "跟踪编程智能体的工作"
+  },
+  "footer": {
+    "word": "Зошит [zoˈʃɪt]",
+    "meaning": "乌克兰语里是“笔记本”的意思。",
+    "product": "产品",
+    "guides": "指南",
+    "project": "项目",
+    "github": "GitHub",
+    "releases": "发行版",
+    "film": "视频"
+  },
+  "common": {
+    "copy": "复制",
+    "copied": "已复制",
+    "copyFallback": "按 Ctrl+C 或 ⌘C",
+    "updated": "更新于",
+    "contents": "本页内容",
+    "breadcrumbs": "面包屑导航",
+    "table": "表格",
+    "code": "代码"
+  },
+  "list": {
+    "guides": "指南",
+    "articles": "文章"
+  },
+  "notFound": {
+    "title": "找不到这个页面",
+    "text": "链接可能已失效，或者地址输错了。",
+    "back": "返回首页"
+  },
+  "home": {
+    "title": "Zoshyt：在终端查看编程智能体的工作成果",
+    "description": "在 Claude Code 或其他终端智能体旁边打开一个窗格。智能体工作时，绘图、图表、公式和测试结果会直接显示在这里。",
+    "updated": "2026-12-26",
+    "hero": {
+      "title": "看看编程智能体做出了什么",
+      "text": "Zoshyt 会在 Claude Code 或其他终端智能体旁边打开一个窗格。智能体工作时，你可以在这里看到绘图、图表、公式和测试结果。",
+      "install": "安装 Zoshyt",
+      "film": "使用 Zoshyt 窗格的 Claude Code 真实会话",
+      "play": "播放",
+      "pause": "暂停"
+    },
+    "facts": [
+      "可搭配 **Claude Code、Codex、Gemini CLI** 以及任何其他终端智能体",
+      "在 **Ghostty、kitty、WezTerm** 中显示图片",
+      "**macOS 和 Linux**",
+      "**免费，采用 MIT 许可证**"
+    ],
+    "why": {
+      "label": "为什么要做这个工具",
+      "title": "智能体用文本工作，成果常以其他形式呈现",
+      "text": "要看绘图，得去打开文件。图表藏在代码块里，失败的测试已经滚到四十行之前。Zoshyt 把这些内容直接放到你已经打开的终端里。"
+    },
+    "watch": {
+      "title": "新图表和笔记，随时看得到",
+      "text": "让 `zoshyt watch` 保持运行。智能体刚保存的新图片、Mermaid 图表、Markdown 文件和公式都会立即显示。",
+      "pane": {
+        "todo": "待办：有时**牛奶会用完**。查一下原因。",
+        "title": "如何处理订单",
+        "flow": [
+          "统计杯数",
+          "计算用奶量",
+          "扣除库存"
+        ],
+        "text": "所需牛奶盒数，其中 h 和 i 分别是热饮和冰饮的杯数，f 是冰箱里已有的盒数。",
+        "result": "盒"
+      }
+    },
+    "tests": {
+      "title": "从测试失败到全部通过",
+      "text": "在任意命令前加上 `zoshyt test`。一张卡片就能告诉你哪些测试没通过、为什么失败。下次运行会替换这张卡片。",
+      "pane": {
+        "fixed": "**修好了 `orders.py` 中的 `cartons`**。现在向上取整，结果最低为零。",
+        "why": "`round` 把 1.2 盒变成了 1 盒，冰箱装满时还算出了 -4。6 项测试全部通过。"
+      }
+    },
+    "notebook": {
+      "title": "和智能体一起写笔记本",
+      "text": "`zoshyt open notes.ipynb` 会打开运行中的 Jupyter 笔记本。你和智能体共用一个 Python 内核，文件仍采用普通的 `.ipynb` 格式。",
+      "plot": "气温越高，热饮销量越低，冰饮销量越高"
+    },
+    "steps": {
+      "title": "三步开始使用",
+      "items": [
+        {
+          "title": "安装",
+          "text": "支持 macOS 或 Linux。"
+        },
+        {
+          "title": "在智能体旁打开窗格",
+          "text": "在你的项目目录中运行。"
+        },
+        {
+          "title": "告诉智能体使用方法",
+          "text": "将这段说明粘贴到项目的 AGENTS.md 或 CLAUDE.md，一次即可。"
+        }
+      ]
+    },
+    "privacy": {
+      "title": "工作内容留在你自己的电脑上",
+      "items": [
+        {
+          "name": "监视",
+          "text": "不使用 AI，也不会发送你项目中的内容。"
+        },
+        {
+          "name": "更新",
+          "text": "会向 GitHub 查询最新版本。你可以关闭查询。"
+        },
+        {
+          "name": "解读",
+          "text": "按 c 时，相关单元格的代码会发给 Claude。使用 --no-ai 可以关闭此功能。"
+        },
+        {
+          "name": "源代码",
+          "text": "采用 MIT 许可证开源。"
+        }
+      ]
+    },
+    "questions": {
+      "title": "常见问题",
+      "items": [
+        {
+          "q": "Claude Code 能在终端里显示图片吗？",
+          "a": "部分终端可以。从 2.1.353 版起，Ghostty 和 kitty 的[全屏模式](https://code.claude.com/docs/en/fullscreen)会显示缩略图，2.1.354 版起 iTerm2 也支持。第三方提供商不支持此功能。Zoshyt 可以在任意智能体旁边的专用窗格中显示项目里的每张新图片、图表和公式。[了解 Claude Code 的图片显示功能](/guides/images-in-claude-code/)"
+        },
+        {
+          "q": "支持哪些终端？",
+          "a": "显示图片需要支持 Kitty graphics 协议的终端，例如 Ghostty、kitty 或 WezTerm。在其他终端中，绘图会显示为一行占位文字，图表会保留为代码，笔记和测试结果则照常显示。[能显示图片的终端](/articles/terminals-that-show-images/)"
+        },
+        {
+          "q": "能替代 Jupyter 吗？",
+          "a": "可以用于部分场景。Zoshyt 能打开标准的 `.ipynb` 文件，在你与智能体共用的运行中内核里执行 Python 单元格。窗格里无法编辑，也不支持交互式控件或 HTML 输出。有这些需要时，继续用 JupyterLab。[工具对比](/guides/jupyter-in-the-terminal/)"
+        },
+        {
+          "q": "能配合 Codex 或其他智能体使用吗？",
+          "a": "可以。Zoshyt 监视的是项目文件，哪个智能体创建文件都可以。要处理笔记、测试结果和笔记本单元格，智能体只需能执行 shell 命令，并读懂你项目里的一小段说明。[给智能体的说明](/docs/tell-your-agent/)"
+        },
+        {
+          "q": "会把数据发送到我的电脑之外吗？",
+          "a": "监视功能不使用 AI，也不会发送项目里的任何内容。打开窗格时会向 GitHub 查询最新版本号，可以用 `ZOSHYT_NO_UPDATE_CHECK=1` 关闭查询。在笔记本中按 `c` 会把单元格代码发给 Anthropic 或你为 `claude` 配置的提供商。输出不会发送。用 `--no-ai` 可以关闭此功能。"
+        },
+        {
+          "q": "免费吗？",
+          "a": "免费。Zoshyt 采用 MIT 许可证开源，无需账号，也没有付费版本。可选的代码解读功能调用你自己的 `claude` 命令，并计入其用量。"
+        },
+        {
+          "q": "支持 Windows 吗？",
+          "a": "只支持 macOS 和 Linux。Linux 上在 Debian 12 跑过测试，还未在终端中检查过图片显示效果。如果你试过，欢迎[在 GitHub 上反馈](https://github.com/turman17/zoshyt/issues)。"
+        },
+        {
+          "q": "怎么更新或卸载？",
+          "a": "使用 Homebrew 时，执行 `brew upgrade zoshyt` 或 `brew uninstall zoshyt`。使用 uv 时，执行 `uv tool upgrade zoshyt` 或 `uv tool uninstall zoshyt`。发布新版本时，窗格会提示你。"
+        }
+      ]
+    },
+    "end": {
+      "title": "打开一个窗格。\n继续用你熟悉的终端。",
+      "install": "安装 Zoshyt"
+    }
+  }
+}

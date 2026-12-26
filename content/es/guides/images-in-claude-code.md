@@ -56,7 +56,7 @@ Algunas carpetas, como `build/`, suelen estar ignoradas por git, y Zoshyt no mue
 zoshyt post build/plot.png
 ```
 
-Zoshyt necesita una terminal con el protocolo de Kitty graphics, como Ghostty, kitty o WezTerm. Funciona en macOS y Linux, no en Windows. En Linux, nadie ha mirado todavía las imágenes en una terminal. Consulta [vigilar un proyecto](/docs/watch/).
+Zoshyt necesita una terminal con el protocolo de Kitty graphics, como Ghostty, kitty o WezTerm. Funciona en macOS y Linux, no en Windows. En Linux, todavía no hemos comprobado cómo se ven las imágenes en una terminal. Consulta [vigilar un proyecto](/docs/watch/).
 
 ## Opción 3: abrir el archivo fuera de la terminal
 

@@ -67,7 +67,7 @@ EOF
 
 Drücke `z`, um den Text mit seinem Diagramm über das ganze Pane zu sehen. Ein fehlerhaftes Diagramm bleibt Code, mit einer Zeile, die den Grund nennt.
 
-Geprüft sind Flussdiagramm, Sequenz-, Klassen-, Zustands-, ER-, Gantt-Diagramm und Mindmap. Du brauchst ein Terminal mit dem Protokoll Kitty graphics, etwa Ghostty, kitty oder WezTerm. Ohne Bilder bleiben Diagramme Code. Unter Linux brauchst du außerdem eine gängige Schrift wie DejaVu Sans, und die Bilder dort wurden noch nicht in einem Terminal angesehen. Eine Windows-Version gibt es nicht.
+Geprüft sind Flussdiagramm, Sequenz-, Klassen-, Zustands-, ER-, Gantt-Diagramm und Mindmap. Du brauchst ein Terminal mit dem Protokoll Kitty graphics, etwa Ghostty, kitty oder WezTerm. Ohne Bilder bleiben Diagramme Code. Unter Linux brauchst du außerdem eine gängige Schrift wie DejaVu Sans, und wie die Bilder dort in einem Terminal aussehen, wurde noch nicht geprüft. Eine Windows-Version gibt es nicht.
 
 ## Welche Diagrammgröße funktioniert
 

@@ -63,7 +63,7 @@ Se as imagens somem dentro de um multiplexador, teste uma vez fora dele.
 
 O Claude Code passou a mostrar miniaturas de imagens no modo de tela cheia no Ghostty, kitty e iTerm2, segundo o [changelog](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md). Os limites estão em [ver imagens no Claude Code](/guides/images-in-claude-code/).
 
-O [Zoshyt](/docs/install/), um painel lateral para agentes, precisa do protocolo Kitty graphics para desenhar gráficos. Citamos Ghostty, kitty e WezTerm para ele. Outros terminais da coluna Kitty podem funcionar, mas não confirmamos. Sem o protocolo, um gráfico vira um marcador de uma linha. O Zoshyt roda no macOS e no Linux, e no Linux ninguém ainda olhou as imagens em um terminal.
+O [Zoshyt](/docs/install/), um painel lateral para agentes, precisa do protocolo Kitty graphics para desenhar gráficos. Citamos Ghostty, kitty e WezTerm para ele. Outros terminais da coluna Kitty podem funcionar, mas não confirmamos. Sem o protocolo, um gráfico vira um marcador de uma linha. O Zoshyt roda no macOS e no Linux, e no Linux ainda não conferimos como as imagens aparecem no terminal.
 
 ## Como escolher um terminal
 

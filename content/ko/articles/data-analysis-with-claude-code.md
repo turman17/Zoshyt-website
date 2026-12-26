@@ -20,7 +20,7 @@ uv add --dev ipykernel pandas matplotlib
 zoshyt open shop.ipynb
 ```
 
-두 번째 명령을 Claude Code 옆 패널에서 실행합니다. 그런 다음 파일 이름을 `shop.ipynb`로 지정한 뒤 프로젝트 지침에 [노트북용 지침](/docs/tell-your-agent/)을 추가합니다.
+두 번째 명령을 Claude Code 옆 패널에서 실행하세요. 그런 다음 파일 이름을 `shop.ipynb`로 지정한 뒤 프로젝트 지침에 [노트북용 지침](/docs/tell-your-agent/)을 추가하세요.
 
 ## 예제
 
@@ -82,20 +82,20 @@ zoshyt show shop.ipynb 3
 
 ## 작업 확인하기
 
-- 예상 밖의 숫자가 나오면 그 숫자를 만든 코드를 읽습니다. `c`를 누르면 쉬운 설명을 볼 수 있지만 설명은 틀릴 수 있으므로 코드를 확인합니다.
-- 셀을 선택하고 “이 줄은 왜 넣었어?”라고 묻습니다. 에이전트는 `zoshyt show shop.ipynb --selected`를 실행해 읽습니다.
-- `zoshyt edit`로 셀을 수정하고 `zoshyt run shop.ipynb 3`으로 다시 실행합니다.
-- 결과를 신뢰하기 전에 `zoshyt run shop.ipynb --all`을 실행합니다. 새 커널에서 시작하므로 이전에 남은 변수가 결과에 영향을 주지 않습니다.
+- 예상 밖의 숫자가 나오면 그 숫자를 만든 코드를 읽어 보세요. `c`를 누르면 쉬운 설명을 볼 수 있지만 설명은 틀릴 수 있으므로 코드를 확인하세요.
+- 셀을 선택하고 “이 줄은 왜 넣었어?”라고 물어보세요. 에이전트는 `zoshyt show shop.ipynb --selected`를 실행해 읽습니다.
+- `zoshyt edit`로 셀을 수정하고 `zoshyt run shop.ipynb 3`으로 다시 실행하세요.
+- 결과를 신뢰하기 전에 `zoshyt run shop.ipynb --all`을 실행하세요. 새 커널에서 시작하므로 이전에 남은 변수가 결과에 영향을 주지 않습니다.
 
-한 카페의 일주일치 데이터로는 확실한 결론을 내리기 어렵습니다. 상관관계가 있다고 해서 따뜻한 날씨가 판매의 원인이라는 뜻은 아닙니다. 다른 설명이 가능한지 에이전트에 물어봅니다.
+한 카페의 일주일치 데이터로는 확실한 결론을 내리기 어렵습니다. 상관관계가 있다고 해서 따뜻한 날씨가 판매의 원인이라는 뜻은 아닙니다. 다른 설명이 가능한지 에이전트에게 물어보세요.
 
 ## 개인정보 보호
 
-노트북은 사용자 컴퓨터에서 실행합니다. Claude Code는 AI 서비스이므로 셀 출력 등 에이전트가 읽는 내용은 사용하는 제공업체로 전송됩니다. `c`로 설명을 요청할 때는 코드만 전송하며 출력은 전송하지 않습니다. `--no-ai`로 시작하면 설명을 끌 수 있습니다. 공유할 수 없는 데이터는 에이전트에 제공하지 마세요.
+노트북은 사용자 컴퓨터에서 실행합니다. Claude Code는 AI 서비스이므로 셀 출력 등 에이전트가 읽는 내용은 사용하는 제공업체로 전송됩니다. `c`로 설명을 요청할 때는 코드만 전송하며 출력은 전송하지 않습니다. `--no-ai`로 시작하면 설명을 끌 수 있습니다. 공유할 수 없는 데이터는 에이전트에게 제공하지 마세요.
 
 ## 다른 방법
 
-Claude Code가 스크립트를 작성하고 그래프를 파일로 저장하게 할 수도 있습니다. 이 경우 [Claude Code에서 이미지 보기](/guides/images-in-claude-code/)를 참고합니다. 셀을 직접 편집한다면 [euporie나 netbook](/guides/jupyter-in-the-terminal/)이 더 잘 맞을 수 있습니다. 대화형 위젯에는 브라우저의 JupyterLab이 적합합니다.
+Claude Code가 스크립트를 작성하고 그래프를 파일로 저장하게 할 수도 있습니다. 이 경우 [Claude Code에서 이미지 보기](/guides/images-in-claude-code/)를 참고하세요. 셀을 직접 편집한다면 [euporie나 netbook](/guides/jupyter-in-the-terminal/)이 더 잘 맞을 수 있습니다. 대화형 위젯에는 브라우저의 JupyterLab이 적합합니다.
 
 ## 자주 묻는 질문
 
