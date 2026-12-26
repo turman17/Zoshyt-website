@@ -62,7 +62,7 @@
       "title": "See what your coding agent makes",
       "text": "Zoshyt is a pane beside Claude Code, or any agent in your terminal. Plots, diagrams, formulas and test results appear there while it works.",
       "install": "Install Zoshyt",
-      "film": "Real Claude Code sessions with a Zoshyt pane",
+      "film": "Silent film of real Claude Code sessions beside a Zoshyt pane: a note with a diagram and a formula appears, a test card turns from red to green, a notebook fills with a table and plots, z opens a plot over the whole pane, and c shows plain words in place of code.",
       "play": "Play",
       "pause": "Pause"
     },
@@ -135,7 +135,7 @@
         },
         {
           "name": "Explanations",
-          "text": "Only when you press c: the code of those cells goes to Claude. --no-ai turns it off."
+          "text": "Off until you press c. While they are on, the code of notebook cells goes to Claude, also of new and changed ones. --no-ai turns this off for good."
         },
         {
           "name": "Source",
@@ -148,7 +148,7 @@
       "items": [
         {
           "q": "Can Claude Code show images in the terminal?",
-          "a": "In some terminals. Since version 2.1.353 it shows small previews in [fullscreen mode](https://code.claude.com/docs/en/fullscreen) in Ghostty and kitty, and since 2.1.354 in iTerm2, but not with third-party providers. Zoshyt draws every new image, diagram and formula of your project in a pane of its own, beside any agent. [More about images in Claude Code](/guides/images-in-claude-code/)"
+          "a": "In some terminals. Since version 2.1.353 it shows small previews in [fullscreen mode](https://code.claude.com/docs/en/fullscreen) in Ghostty and kitty, and since 2.1.354 in iTerm2, but not with third-party providers. Zoshyt draws the new images, diagrams and formulas of your project in a pane of its own, beside any agent. [More about images in Claude Code](/guides/images-in-claude-code/)"
         },
         {
           "q": "Which terminals work?",
@@ -164,7 +164,7 @@
         },
         {
           "q": "Does anything leave my computer?",
-          "a": "Watching uses no AI and sends nothing from your project. When a pane opens, it asks GitHub for the newest version number, and `ZOSHYT_NO_UPDATE_CHECK=1` turns that off. If you press `c` in a notebook, the code of its cells goes to Anthropic or the provider you set for `claude`; outputs are never sent, and `--no-ai` turns it off."
+          "a": "Watching uses no AI and sends nothing from your project. When a pane opens, it asks GitHub for the newest version number, and `ZOSHYT_NO_UPDATE_CHECK=1` turns that off. Pressing `c` in a notebook turns on explanations: the code of its cells, and of cells added or changed while they are on, goes to Anthropic or the provider you set for `claude`. It goes as it is, with any passwords or keys written in it. Outputs are never sent, and `--no-ai` turns explanations off."
         },
         {
           "q": "Is it free?",

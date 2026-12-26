@@ -80,7 +80,7 @@ An agent can forget a rule. If no card appears, remind it.
 
 ## Things to know
 
-- Outputs are saved as they are in `.zoshyt/`, with any passwords or keys that the command prints. They stay on your computer, and git ignores the folder.
+- Outputs are saved as they are in `.zoshyt/`, with any passwords or keys that the command prints. They stay on your computer, and git ignores the folder. If git could see them, because its ignore file was changed or the feed is already tracked, `zoshyt test` saves no card and prints a warning.
 - One output takes up to about 1 MB, all together up to 50 MB.
 - Some tools leave out colors when you run `zoshyt test` by hand, because their output goes through Zoshyt.
 - Zoshyt runs on macOS and Linux, not Windows.
@@ -104,7 +104,7 @@ The output and exit code stay the same. It records the result. It takes one comm
 
 ### Do I need the pane open?
 
-No. `zoshyt test` works with the pane closed, and the card is there when you open it.
+No. `zoshyt test` works with the pane closed, and the card is there when you open it. If a card is missing, look for a warning in the output of the command.
 
 ### Does this send my code anywhere?
 

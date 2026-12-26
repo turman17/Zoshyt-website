@@ -10,7 +10,7 @@ Paste a short text into your project's `AGENTS.md` or `CLAUDE.md`, once. It tell
 Which file to use:
 
 - **Codex** reads [`AGENTS.md`](https://learn.chatgpt.com/docs/agent-configuration/agents-md).
-- **Claude Code** reads `CLAUDE.md`. It reads `AGENTS.md` only when the project has no `CLAUDE.md`. If you have both files, put the line `@AGENTS.md` into `CLAUDE.md` to share one text ([Claude Code docs](https://code.claude.com/docs/en/memory#agents-md)).
+- **Claude Code** reads `CLAUDE.md`, so that is the safe place. Recent versions also read `AGENTS.md`, but only if there is no `CLAUDE.md` or `CLAUDE.local.md` in this folder or above it. To keep one text for several agents, write it in `AGENTS.md` and put the line `@AGENTS.md` into `CLAUDE.md` ([Claude Code docs](https://code.claude.com/docs/en/memory#agents-md)).
 - **Another agent**: use the file it reads. The text is plain Markdown.
 
 Use the part you need: the first for `zoshyt watch`, the second for a notebook.

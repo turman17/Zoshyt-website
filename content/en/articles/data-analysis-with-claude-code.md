@@ -15,12 +15,16 @@ A script runs from the start every time, and its plot is a file you must open. A
 
 You need macOS or Linux, a terminal with the Kitty graphics protocol, and [Zoshyt](/docs/install/).
 
+Start in a new, empty folder:
+
 ```sh
+uv init shop
+cd shop
 uv add --dev ipykernel pandas matplotlib
 zoshyt open shop.ipynb
 ```
 
-Run the second command in a pane beside Claude Code. Then add the [notebook text](/docs/tell-your-agent/) to your project's instructions, with `shop.ipynb` as the file name.
+Run the last command in a pane beside Claude Code, in the same folder. Then add the [notebook text](/docs/tell-your-agent/) to your project's instructions, with `shop.ipynb` as the file name.
 
 ## The example
 
@@ -37,7 +41,6 @@ sales = pd.DataFrame({
     "temperature": [12, 15, 19, 23, 18, 26, 21],
     "iced": [34, 61, 95, 128, 90, 160, 111],
 })
-sales.to_csv("sales.csv", index=False)
 sales
 EOF
 ```
@@ -91,7 +94,7 @@ Seven days of one café prove little. A correlation also does not show that warm
 
 ## Privacy
 
-The notebook runs on your computer. Claude Code itself is an AI service, so what the agent reads, including cell output, goes to the provider you use. Explanations via `c` send only code, never outputs. Start with `--no-ai` to turn them off. Do not give an agent data that you may not share.
+The notebook runs on your computer. Claude Code itself is an AI service, so what the agent reads, including cell output, goes to the provider you use. Explanations, which `c` turns on, send the code of cells, never outputs. Start with `--no-ai` to turn them off. Do not give an agent data that you may not share.
 
 ## Other ways
 
