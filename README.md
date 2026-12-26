@@ -15,4 +15,4 @@ npm start            # serves the built out/ on PORT, or 3005
   `out/` and adds the Markdown version of each page, `llms.txt` and `llms-full.txt`.
 - `.github/workflows/check.yml` runs all checks for `main` and pull requests. It does not deploy.
 - Deploy: `scripts/deploy.sh <ssh host>` runs the checks and starts this commit in a container on the server
-  (`deploy/`). The star count is the one of that moment, so deploy again for a new number.
+  (`deploy/`). The container renews the star count each hour (`deploy/stars.sh`).

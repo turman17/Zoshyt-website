@@ -46,6 +46,21 @@ test('the built pages show the number that was read before the build, or none', 
   expect(await starLinks(page)).toEqual([text, text, text]);
 });
 
+test('a page takes the newer number of the server, and keeps its own if there is no answer', async ({ page }) => {
+  const name = getSite('de').nav.star;
+  await page.route('**/stars.json', (route) => route.fulfill({ json: { stars: 4321 } }));
+  await page.goto('de/');
+  await expect.poll(() => starLinks(page)).toEqual(Array(3).fill(`${name} 4.321`));
+
+  await page.unroute('**/stars.json');
+  await page.route('**/stars.json', (route) => route.fulfill({ status: 500, body: 'no' }));
+  const answered = page.waitForResponse('**/stars.json');
+  await page.reload();
+  await answered;
+  const { stars } = JSON.parse(readFileSync('.generated/stars.json', 'utf8'));
+  expect(await starLinks(page)).toEqual(Array(3).fill(name + (stars ? ` ${stars.toLocaleString('de')}` : '')));
+});
+
 // The build has only one number, so these pages come from `next dev`, which reads the file on each visit
 test('the star links show exactly the given number, written as the language does', async ({ page }) => {
   test.setTimeout(90_000);
