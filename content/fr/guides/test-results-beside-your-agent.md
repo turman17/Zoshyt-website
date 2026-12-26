@@ -11,7 +11,7 @@ Pour garder les résultats de tests à côté de votre agent de code, lancez-les
 
 Un agent exécute les tests dans sa propre sortie. Le résultat défile pendant qu'il continue à travailler. Un échec d'il y a un moment est bien plus haut, et vous pouvez ne pas remarquer qu'aucune exécution n'a suivi.
 
-![Two terminal windows. In the first, a line with a red cross has moved up out of view. In the second, a card with the red cross stays in view.](/images/test-results-beside-your-agent/failed-test-scrolls-away-card-stays.svg "In the agent’s output a failure scrolls out of view. A card in a second pane stays.")
+![Deux fenêtres de terminal. Dans la première, une ligne avec une croix rouge est remontée hors de vue. Dans la seconde, une carte avec la croix rouge reste visible.](/images/test-results-beside-your-agent/failed-test-scrolls-away-card-stays.svg "Dans la sortie de l’agent, un échec défile hors de vue. Une carte dans un second volet reste.")
 
 Il y a deux approches. Lancer vous-même les tests à chaque changement, ou surveiller les exécutions de l'agent.
 
@@ -59,7 +59,7 @@ La carte indique `✓ passed` quand le code de sortie est 0 et `✗ failed` sino
 
 Pour pytest, cargo test, go test, vitest et jest, en cas d'échec, la carte indique jusqu'à 10 noms de tests ayant échoué et affiche jusqu'à 60 lignes sur le premier échec. Elle compte aussi les tests, sauf si la sortie laisse un doute. `go test` ne dit combien ont réussi qu'avec `-v`. Pour les autres commandes, la carte montre jusqu'à 60 lignes.
 
-![A test card that says failed, 2 of 4 tests, with the names of both tests and the failed assert. Below it, the card after the next run: passed, 4 tests.](/images/test-results-beside-your-agent/pytest-result-card-failed-then-passed.webp "The card of `pytest -q` with two failed tests, and the card that replaced it after the fix.")
+![Une carte de test qui indique failed, 2 of 4 tests, avec les noms des deux tests et l’assert en échec. En dessous, la carte après l’exécution suivante : passed, 4 tests.](/images/test-results-beside-your-agent/pytest-result-card-failed-then-passed.webp "La carte de `pytest -q` avec deux tests en échec, et la carte qui l’a remplacée après la correction.")
 
 Appuyez sur `z` pour ouvrir toute la sortie. Si une sortie dépasse 1 Mo, seuls le début et la fin sont conservés, et la carte n'a pas de décompte.
 
@@ -84,7 +84,7 @@ Un agent peut oublier une règle. Si aucune carte n'apparaît, rappelez-la-lui.
 
 ## Ce qu'il faut savoir
 
-- Les sorties sont enregistrées telles quelles dans `.zoshyt/`, avec les mots de passe ou les clés que la commande affiche. Elles restent sur votre ordinateur, et git ignore le dossier.
+- Les sorties sont enregistrées telles quelles dans `.zoshyt/`, avec les mots de passe ou les clés que la commande affiche. Elles restent sur votre ordinateur, et git ignore le dossier. Si git pouvait les voir, parce que le fichier ignore du dossier a été modifié ou que le fil est déjà suivi par git, `zoshyt test` n'enregistre aucune carte et affiche un avertissement.
 - Une sortie occupe jusqu'à environ 1 Mo, toutes ensemble jusqu'à 50 Mo.
 - Certains outils omettent les couleurs quand vous lancez `zoshyt test` à la main, parce que leur sortie passe par Zoshyt.
 - Zoshyt fonctionne sous macOS et Linux, pas Windows.
@@ -108,7 +108,7 @@ La sortie et le code de sortie restent les mêmes. Il enregistre le résultat. I
 
 ### Faut-il que le volet soit ouvert ?
 
-Non. `zoshyt test` fonctionne avec le volet fermé, et la carte est là quand vous l'ouvrez.
+Non. `zoshyt test` fonctionne avec le volet fermé, et la carte est là quand vous l'ouvrez. S'il manque une carte, cherchez un avertissement dans la sortie de la commande.
 
 ### Est-ce que cela envoie mon code quelque part ?
 

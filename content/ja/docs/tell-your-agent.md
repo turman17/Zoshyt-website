@@ -10,7 +10,7 @@ updated: 2026-12-26
 エージェントに合わせてファイルを選びます。
 
 - **Codex** は [`AGENTS.md`](https://learn.chatgpt.com/docs/agent-configuration/agents-md) を読みます。
-- **Claude Code** は `CLAUDE.md` を読み、プロジェクトに `CLAUDE.md` がない場合に限り `AGENTS.md` を読みます。両方ある場合は `CLAUDE.md` に `@AGENTS.md` の行を追加すると、一つの指示文を共有できます（[Claude Code のドキュメント](https://code.claude.com/docs/en/memory#agents-md)）。
+- **Claude Code** は `CLAUDE.md` を読み込むので、指示文はそこに書いておくと確実です。最近のバージョンでは、現在のディレクトリとその上位ディレクトリのどこにも `CLAUDE.md` や `CLAUDE.local.md` がない場合に限り、`AGENTS.md` も読み込まれます。複数のエージェントで同じ指示文を使うには、`AGENTS.md` に指示を書き、`CLAUDE.md` に `@AGENTS.md` の行を追加します（[Claude Code のドキュメント](https://code.claude.com/docs/en/memory#agents-md)）。
 - **ほかのエージェント**では、そのエージェントが読むファイルを使います。指示文は通常の Markdown です。
 
 用途に合う部分を使います。前半は `zoshyt watch` 用、後半はノートブック用です。

@@ -13,7 +13,7 @@ Claude Code には計画モードがあります。`Shift+Tab` を押して [権
 
 どの時点で作業を止めて確認するかも決めておきます。たとえばデータの取り込みで不正な行の扱いを変更するなら、差分を見て初めて知るより、実装前に決めたほうがよいでしょう。
 
-![A line in three parts. Before the work: a plan. During it: the transcript and notes. After it: the diff and the tests.](/images/follow-what-your-coding-agent-does/plan-transcript-notes-diff-tests-while-an-agent-works.svg "What to look at before, during and after the work.")
+![作業を 3 つの段階に分けた図。作業前は計画、作業中はセッションの記録とメモ、作業後は差分とテストを示している。](/images/follow-what-your-coding-agent-does/plan-transcript-notes-diff-tests-while-an-agent-works.svg "エージェントの作業前、作業中、作業後に確認する項目です。")
 
 ## 作業中は会話ログを見る
 
@@ -61,7 +61,7 @@ zoshyt test pytest -q
 
 カードには `✓ passed` か `✗ failed` と表示されます。同じコマンドを再実行するとカードが置き換わります。[エージェント向けの指示](/docs/tell-your-agent/)を渡し、メモの投稿と、テストを zoshyt test 経由で実行する方法を伝えます。
 
-![The Zoshyt pane with a note, Trying a smaller step: the loss jumps, and a test card that says passed, 3 tests.](/images/follow-what-your-coding-agent-does/agent-note-and-test-card-in-a-side-pane.webp "A note and a test card from the two commands above.")
+![Zoshyt のペインに「Trying a smaller step: the loss jumps.」というメモと、passed、3 tests と表示されたテストカードがある。](/images/follow-what-your-coding-agent-does/agent-note-and-test-card-in-a-side-pane.webp "上の 2 つのコマンドで作ったメモとテストカードです。")
 
 ペインに表示されるのはエージェントが投稿・保存したもので、すべての操作や差分、ログを表示する機能はありません。メモはエージェントが書くので、重要な主張は git とテストで確認します。macOS と Linux で動作します。Windows 版はありません。画像には Kitty graphics プロトコルが必要です。Linux でのターミナル画像表示は未確認です。
 

@@ -15,12 +15,16 @@ updated: 2026-12-26
 
 Потрібні macOS або Linux, термінал із протоколом Kitty graphics і [Zoshyt](/docs/install/).
 
+Почніть у новій порожній теці:
+
 ```sh
+uv init shop
+cd shop
 uv add --dev ipykernel pandas matplotlib
 zoshyt open shop.ipynb
 ```
 
-Другу команду виконайте в панелі поруч із Claude Code. Додайте до інструкцій проєкту [текст для блокнота](/docs/tell-your-agent/), указавши імʼя файлу `shop.ipynb`.
+Останню команду виконайте в панелі поруч із Claude Code, у тій самій теці. Потім додайте до інструкцій проєкту [текст для блокнота](/docs/tell-your-agent/), указавши імʼя файлу `shop.ipynb`.
 
 ## Приклад
 
@@ -37,7 +41,6 @@ sales = pd.DataFrame({
     "temperature": [12, 15, 19, 23, 18, 26, 21],
     "iced": [34, 61, 95, 128, 90, 160, 111],
 })
-sales.to_csv("sales.csv", index=False)
 sales
 EOF
 ```
@@ -54,7 +57,7 @@ EOF
 
 Кореляція дорівнює 0,998, бо дані навмисно підібрано так, щоб залежність була чіткою. У реальних продажах більше випадкових коливань.
 
-![Two notebook cells in the Zoshyt pane: a table with seven days, temperatures and iced drink sales, and the number 0.998.](/images/data-analysis-with-claude-code/pandas-table-and-correlation-in-the-terminal.webp "Cells 1 and 2 in the pane. After `c`, the `--about` texts stand in place of the code.")
+![Дві клітинки блокнота в панелі Zoshyt: таблиця з даними за сім днів про температуру й продажі холодних напоїв, а також число 0.998.](/images/data-analysis-with-claude-code/pandas-table-and-correlation-in-the-terminal.webp "Клітинки 1 і 2 в панелі. Після натискання `c` замість коду зʼявляються описи з `--about`.")
 
 ### Клітинка 3. Графік
 
@@ -76,7 +79,7 @@ EOF
 
 Команда надрукувала `8.8 more iced drinks per degree`, а графік зʼявився в панелі. Натисніть `z`, щоб збільшити його. Агент теж може відкрити зображення.
 
-![A notebook cell with a scatter plot of iced drinks against temperature. A straight line runs close to all seven points, from 34 drinks at 12 °C to 160 at 26 °C.](/images/data-analysis-with-claude-code/matplotlib-plot-in-the-terminal.webp "Cell 3 in the pane: the seven days, the fitted line and the printed result.")
+![Клітинка блокнота з точковим графіком продажів холодних напоїв залежно від температури. Пряма проходить близько до всіх семи точок, від 34 напоїв за 12 °C до 160 за 26 °C.](/images/data-analysis-with-claude-code/matplotlib-plot-in-the-terminal.webp "Клітинка 3 в панелі: дані за сім днів, підібрана пряма й надрукований результат.")
 
 ```sh
 zoshyt show shop.ipynb 3
@@ -95,7 +98,7 @@ zoshyt show shop.ipynb 3
 
 ## Конфіденційність
 
-Блокнот працює на вашому компʼютері. Claude Code є сервісом ШІ, тому прочитане агентом, зокрема вивід клітинок, надходить до вашого постачальника. Пояснення через `c` надсилають лише код. Щоб вимкнути їх, запустіть блокнот із прапорцем `--no-ai`. Передавайте агенту лише ті дані, якими вам дозволено ділитися.
+Блокнот працює на вашому компʼютері. Claude Code є сервісом ШІ, тому прочитане агентом, зокрема вивід клітинок, надходить до вашого постачальника. Пояснення вимкнені, доки ви не натиснете `c`. Поки вони ввімкнені, код клітинок блокнота, зокрема нових і змінених, надсилається постачальнику. Вивід не надсилається. Відкрийте блокнот із `--no-ai`, щоб цього разу пояснення залишалися вимкненими. Передавайте агенту лише ті дані, якими вам дозволено ділитися.
 
 ## Інші способи
 

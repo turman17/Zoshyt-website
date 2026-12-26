@@ -10,7 +10,7 @@ Füge einmal einen kurzen Text in die `AGENTS.md` oder `CLAUDE.md` deines Projek
 Welche Datei du nimmst:
 
 - **Codex** liest [`AGENTS.md`](https://learn.chatgpt.com/docs/agent-configuration/agents-md).
-- **Claude Code** liest `CLAUDE.md`. `AGENTS.md` liest es nur, wenn das Projekt keine `CLAUDE.md` hat. Hast du beide Dateien, setze die Zeile `@AGENTS.md` in die `CLAUDE.md`, um einen Text zu teilen ([Dokumentation von Claude Code](https://code.claude.com/docs/en/memory#agents-md)).
+- **Claude Code** liest `CLAUDE.md`, das ist also der sichere Ort. Neuere Versionen lesen auch `AGENTS.md`, aber nur, wenn es in diesem Ordner oder darüber keine `CLAUDE.md` oder `CLAUDE.local.md` gibt. Um einen Text für mehrere Agenten zu pflegen, schreib ihn in `AGENTS.md` und setze die Zeile `@AGENTS.md` in die `CLAUDE.md` ([Dokumentation von Claude Code](https://code.claude.com/docs/en/memory#agents-md)).
 - **Ein anderer Agent**: Nimm die Datei, die er liest. Der Text ist einfaches Markdown.
 
 Nimm den Teil, den du brauchst: den ersten für `zoshyt watch`, den zweiten für ein Notebook.

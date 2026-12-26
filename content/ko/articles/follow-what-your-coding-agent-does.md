@@ -13,7 +13,7 @@ Claude Code에는 계획 모드가 있습니다. `Shift+Tab`으로 [권한 모�
 
 어디서 멈추고 사용자에게 물어봐야 하는지도 정하세요. 예를 들어 가져오기 과정에 잘못된 행을 처리하는 방식을 바꾼다면 변경 내역에서 처음 알아차리기보다 코드를 쓰기 전에 결정하는 편이 좋습니다.
 
-![A line in three parts. Before the work: a plan. During it: the transcript and notes. After it: the diff and the tests.](/images/follow-what-your-coding-agent-does/plan-transcript-notes-diff-tests-while-an-agent-works.svg "What to look at before, during and after the work.")
+![세 부분으로 나뉜 타임라인. 작업 전에는 계획, 작업 중에는 대화 기록과 메모, 작업 후에는 변경 사항과 테스트가 표시된다.](/images/follow-what-your-coding-agent-does/plan-transcript-notes-diff-tests-while-an-agent-works.svg "에이전트가 작업하기 전, 작업 중, 작업을 마친 후 확인할 항목입니다.")
 
 ## 작업 중에는 대화 기록 보기
 
@@ -61,7 +61,7 @@ zoshyt test pytest -q
 
 카드에는 `✓ passed` 또는 `✗ failed`가 표시됩니다. 같은 명령을 다시 실행하면 카드가 교체됩니다. 에이전트에게 [지침](/docs/tell-your-agent/)을 주어 메모를 게시하고 테스트를 zoshyt test로 실행하도록 하세요.
 
-![The Zoshyt pane with a note, Trying a smaller step: the loss jumps, and a test card that says passed, 3 tests.](/images/follow-what-your-coding-agent-does/agent-note-and-test-card-in-a-side-pane.webp "A note and a test card from the two commands above.")
+![Zoshyt 패널에 ‘Trying a smaller step: the loss jumps.’라는 메모와 passed 및 3 tests가 표시된 테스트 카드가 있다.](/images/follow-what-your-coding-agent-does/agent-note-and-test-card-in-a-side-pane.webp "위의 두 명령으로 만든 메모와 테스트 카드입니다.")
 
 패널에는 에이전트가 게시하거나 저장한 항목이 표시됩니다. 모든 동작, diff, 로그를 볼 수는 없습니다. 메모는 에이전트가 작성하므로 중요한 주장은 git과 테스트로 확인하세요. macOS와 Linux에서 실행되며 Windows 버전은 없습니다. 이미지에는 Kitty graphics 프로토콜이 필요합니다. Linux 터미널의 이미지 표시는 아직 확인하지 않았습니다.
 

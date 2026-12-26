@@ -11,7 +11,7 @@ updated: 2026-12-26
 
 에이전트는 자체 출력 영역에서 테스트를 실행합니다. 작업을 계속하는 동안 결과가 위로 밀려납니다. 이전 실패는 한참 위에 있어서 이후에 다시 실행되지 않았다는 사실을 놓칠 수 있습니다.
 
-![Two terminal windows. In the first, a line with a red cross has moved up out of view. In the second, a card with the red cross stays in view.](/images/test-results-beside-your-agent/failed-test-scrolls-away-card-stays.svg "In the agent’s output a failure scrolls out of view. A card in a second pane stays.")
+![터미널 창 두 개. 첫 번째 창에서는 빨간색 엑스 표시가 있는 줄이 위로 밀려 보이지 않는다. 두 번째 창에서는 빨간색 엑스 표시가 있는 카드가 화면에 남아 있다.](/images/test-results-beside-your-agent/failed-test-scrolls-away-card-stays.svg "에이전트 출력에서는 실패 메시지가 스크롤되어 사라집니다. 두 번째 패널의 카드는 화면에 남습니다.")
 
 변경할 때마다 직접 테스트를 실행하거나 에이전트가 실행한 결과를 확인하는 두 가지 방법이 있습니다.
 
@@ -59,7 +59,7 @@ zoshyt test pytest -q       # 에이전트가 실행하는 명령
 
 pytest, cargo test, go test, vitest, jest의 실패 카드에는 실패한 테스트 이름을 최대 10개, 첫 실패의 내용을 최대 60줄 표시합니다. 출력만으로 정확히 알 수 있으면 테스트 개수도 표시합니다. `go test`는 `-v`를 지정한 경우에만 통과 개수를 알려 줍니다. 다른 명령은 카드에 최대 60줄을 표시합니다.
 
-![A test card that says failed, 2 of 4 tests, with the names of both tests and the failed assert. Below it, the card after the next run: passed, 4 tests.](/images/test-results-beside-your-agent/pytest-result-card-failed-then-passed.webp "The card of `pytest -q` with two failed tests, and the card that replaced it after the fix.")
+![테스트 카드에 failed와 2 of 4 tests, 실패한 두 테스트의 이름과 실패한 assert가 표시되어 있다. 아래에는 다음 실행의 카드가 있고 passed와 4 tests가 표시되어 있다.](/images/test-results-beside-your-agent/pytest-result-card-failed-then-passed.webp "`pytest -q`에서 테스트 두 개가 실패한 카드와 수정 후 이 카드를 대체한 카드입니다.")
 
 `z`를 누르면 출력 전체를 열 수 있습니다. 출력이 1 MB를 넘으면 처음과 끝만 저장하고 카드에 개수는 표시하지 않습니다.
 
@@ -84,7 +84,7 @@ zoshyt test bash -c 'ruff check . && pytest -q'
 
 ## 사용 시 알아둘 점
 
-- 출력은 `.zoshyt/`에 그대로 저장되며 명령이 출력한 비밀번호나 키도 포함됩니다. 출력은 컴퓨터에 남고 git은 해당 폴더를 무시합니다.
+- 출력은 `.zoshyt/`에 그대로 저장되며 명령이 출력한 비밀번호나 키도 포함됩니다. 출력은 컴퓨터에 남고 git은 해당 폴더를 무시합니다. 무시 규칙이 바뀌었거나 피드가 이미 추적 중이어서 git이 출력 파일을 볼 수 있으면, `zoshyt test`는 카드를 저장하지 않고 경고를 출력합니다.
 - 출력 한 건당 최대 약 1 MB, 전체 최대 50 MB까지 저장합니다.
 - `zoshyt test`를 직접 실행하면 출력이 Zoshyt를 거치므로 일부 도구가 색상 정보를 빼고 출력합니다.
 - Zoshyt는 macOS와 Linux에서 실행됩니다. Windows 버전은 없습니다.
@@ -108,7 +108,7 @@ zoshyt test bash -c 'ruff check . && pytest -q'
 
 ### 패널을 열어 둬야 하나요?
 
-`zoshyt test`는 패널을 닫아도 작동합니다. 패널을 열면 카드가 표시됩니다.
+`zoshyt test`는 패널을 닫아도 작동합니다. 패널을 열면 카드가 표시됩니다. 카드가 보이지 않으면 명령 출력에 경고가 있는지 확인하세요.
 
 ### 코드가 어디로 전송되나요?
 

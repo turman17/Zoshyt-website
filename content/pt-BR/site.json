@@ -62,7 +62,7 @@
       "title": "Veja o que seu agente de código cria",
       "text": "O Zoshyt é um painel ao lado do Claude Code ou de qualquer agente no seu terminal. Gráficos, diagramas, fórmulas e resultados de testes aparecem ali enquanto ele trabalha.",
       "install": "Instalar o Zoshyt",
-      "film": "Sessões reais do Claude Code com um painel do Zoshyt",
+      "film": "Filme sem som de sessões reais do Claude Code ao lado de um painel do Zoshyt: aparece uma nota com um diagrama e uma fórmula, um cartão de teste passa de vermelho para verde, um notebook se enche com uma tabela e gráficos, z abre um gráfico no painel inteiro e c mostra palavras simples no lugar do código.",
       "play": "Reproduzir",
       "pause": "Pausar"
     },
@@ -135,7 +135,7 @@
         },
         {
           "name": "Explicações",
-          "text": "Só quando você aperta c: o código dessas células vai para o Claude. --no-ai desliga."
+          "text": "Desligadas até você apertar c. Enquanto estão ligadas, o código das células do notebook vai para o Claude, inclusive o das novas e alteradas. Abra com --no-ai para mantê-las desligadas."
         },
         {
           "name": "Código-fonte",
@@ -148,7 +148,7 @@
       "items": [
         {
           "q": "O Claude Code consegue mostrar imagens no terminal?",
-          "a": "Em alguns terminais. Desde a versão 2.1.353 ele mostra pequenas prévias no [modo de tela cheia](https://code.claude.com/docs/en/fullscreen) no Ghostty e no kitty, e desde a 2.1.354 no iTerm2, mas não com provedores de terceiros. O Zoshyt desenha cada nova imagem, diagrama e fórmula do seu projeto em um painel próprio, ao lado de qualquer agente. [Mais sobre imagens no Claude Code](/guides/images-in-claude-code/)"
+          "a": "Em alguns terminais. Desde a versão 2.1.353 ele mostra pequenas prévias no [modo de tela cheia](https://code.claude.com/docs/en/fullscreen) no Ghostty e no kitty, e desde a 2.1.354 no iTerm2, mas não com provedores de terceiros. O Zoshyt desenha as novas imagens, diagramas e fórmulas do seu projeto em um painel próprio, ao lado de qualquer agente. [Mais sobre imagens no Claude Code](/guides/images-in-claude-code/)"
         },
         {
           "q": "Quais terminais funcionam?",
@@ -164,7 +164,7 @@
         },
         {
           "q": "Algo sai do meu computador?",
-          "a": "A observação não usa IA e não envia nada do seu projeto. Quando um painel abre, ele pergunta ao GitHub qual é o número da versão mais recente, e `ZOSHYT_NO_UPDATE_CHECK=1` desliga isso. Se você apertar `c` em um notebook, o código das células vai para a Anthropic ou para o provedor que você configurou para o `claude`; as saídas nunca são enviadas, e `--no-ai` desliga o envio."
+          "a": "A observação não usa IA e não envia nada do seu projeto. Quando um painel abre, ele pergunta ao GitHub qual é o número da versão mais recente, e `ZOSHYT_NO_UPDATE_CHECK=1` desliga isso. Apertar `c` em um notebook liga as explicações: o código das células, e o das células adicionadas ou alteradas enquanto elas estão ligadas, vai para a Anthropic ou para o provedor que você configurou para o `claude`. Ele vai como está, com as senhas ou chaves que estiverem escritas nele. As saídas nunca são enviadas, e `--no-ai` desliga as explicações."
         },
         {
           "q": "É grátis?",

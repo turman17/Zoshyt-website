@@ -17,7 +17,7 @@ updated: 2026-12-26
 
 各プロトコルに互換性はありません。Kitty graphics しか出力しないツールでは、Sixel だけに対応するターミナルに画像を表示できません。
 
-![A program sends Kitty graphics to a terminal that knows Kitty, and a plot appears. Another sends Sixel to the same kind of terminal, and there is no picture.](/images/terminals-that-show-images/terminal-graphics-protocol-must-match.svg "The picture appears only if the program and the terminal use the same protocol.")
+![プログラムが Kitty 形式の画像を Kitty 対応ターミナルに送ると、グラフが表示される。別のプログラムが同じ種類のターミナルに Sixel 形式で送ると、画像は表示されない。](/images/terminals-that-show-images/terminal-graphics-protocol-must-match.svg "プログラムとターミナルが同じプロトコルを使うと、画像が表示されます。")
 
 ## ターミナル別の対応状況
 
@@ -59,7 +59,7 @@ SSH では画像をエスケープシーケンスとして送り、手元のタ�
 
 tmux はプログラムとターミナルの間に入ります。kitty のドキュメントでは、tmux や screen がプロトコルをサポートしない場合は動作しないことがあると説明しています。`kitten icat` にはパススルーモードがあります。Are We Sixel Yet? によると、tmux は `--enable-sixel` を付けてビルドすると Sixel に対応します。同じ情報源によると、Zellij は 0.31.0 から Sixel に対応しています。
 
-![Two rows, each with a program, tmux and a terminal. In the first, tmux passes the picture on and a plot appears. In the second it does not, and the terminal stays empty.](/images/terminals-that-show-images/terminal-images-through-tmux.svg "tmux has to pass the picture on. If it does not, your terminal never gets it.")
+![上下 2 段にそれぞれプログラム、tmux、ターミナルが並んでいる。上段では tmux が画像を通してグラフが表示され、下段では画像が通らずターミナルは空のままになっている。](/images/terminals-that-show-images/terminal-images-through-tmux.svg "tmux が画像を中継すると、ターミナルに届きます。")
 
 マルチプレクサー内で画像が消える場合は、その外で一度試してください。
 

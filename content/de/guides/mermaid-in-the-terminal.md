@@ -19,7 +19,7 @@ flowchart LR
     D --> C
 ```
 
-![A flowchart from left to right: Order leads to the question Milk left?. Yes leads to Make drink, no leads to Buy milk and then to Make drink.](/images/mermaid-in-the-terminal/mermaid-flowchart-drawn-in-the-terminal.webp "The sample as Zoshyt draws it, in the colors of a dark terminal.")
+![Ein Flussdiagramm von links nach rechts: Order führt zur Frage Milk left?. Yes führt zu Make drink, no führt zu Buy milk und dann zu Make drink.](/images/mermaid-in-the-terminal/mermaid-flowchart-drawn-in-the-terminal.webp "Das Beispiel, wie Zoshyt es zeichnet, in den Farben eines dunklen Terminals.")
 
 ## Weg 1: mit Zeichen zeichnen
 
@@ -67,7 +67,7 @@ flowchart LR
 EOF
 ````
 
-![A note in the Zoshyt pane with two boxes, Order and Make drink, joined by an arrow.](/images/mermaid-in-the-terminal/mermaid-diagram-in-a-zoshyt-note.webp "The note from this command: the pane shows the diagram, not its code.")
+![Eine Notiz im Zoshyt-Pane mit zwei Kästen, Order und Make drink, durch einen Pfeil verbunden.](/images/mermaid-in-the-terminal/mermaid-diagram-in-a-zoshyt-note.webp "Die Notiz aus diesem Befehl: Das Pane zeigt das Diagramm, nicht seinen Code.")
 
 Drücke `z`, um den Text mit seinem Diagramm über das ganze Pane zu sehen. Ein fehlerhaftes Diagramm bleibt Code, mit einer Zeile, die den Grund nennt.
 
@@ -77,7 +77,7 @@ Geprüft sind Flussdiagramm, Sequenz-, Klassen-, Zustands-, ER-, Gantt-Diagramm 
 
 Ein Terminal-Pane ist klein, halte Diagramme also klein. Ein Flussdiagramm mit wenigen Kästen liest sich gut. Ein breites Sequenzdiagramm mit vielen Teilnehmern kann so stark schrumpfen, dass die Beschriftungen schwer lesbar sind. Teile einen großen Entwurf in zwei oder drei Diagramme, eines pro Frage. Probiere `flowchart TD` für ein Layout von oben nach unten, wenn dein Pane schmal ist. Kurze Beschriftungen helfen auch, denn langer Text macht jeden Kasten breiter und das ganze Bild kleiner.
 
-![The sample flowchart from top to bottom in a narrow pane, with labels that are easy to read.](/images/mermaid-in-the-terminal/mermaid-flowchart-top-to-bottom-in-a-narrow-pane.webp "The same sample with `flowchart TD`, in a pane only 26 characters wide.")
+![Das Beispiel-Flussdiagramm von oben nach unten in einem schmalen Pane, mit gut lesbaren Beschriftungen.](/images/mermaid-in-the-terminal/mermaid-flowchart-top-to-bottom-in-a-narrow-pane.webp "Dasselbe Beispiel mit `flowchart TD` in einem nur 26 Zeichen breiten Pane.")
 
 ## Wann ein Browser besser ist
 

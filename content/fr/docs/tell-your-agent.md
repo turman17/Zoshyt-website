@@ -10,7 +10,7 @@ Collez une seule fois un court texte dans le `AGENTS.md` ou le `CLAUDE.md` de vo
 Quel fichier utiliser :
 
 - **Codex** lit [`AGENTS.md`](https://learn.chatgpt.com/docs/agent-configuration/agents-md).
-- **Claude Code** lit `CLAUDE.md`. Il lit `AGENTS.md` seulement si le projet n'a pas de `CLAUDE.md`. Si vous avez les deux fichiers, mettez la ligne `@AGENTS.md` dans `CLAUDE.md` pour partager un seul texte ([documentation de Claude Code](https://code.claude.com/docs/en/memory#agents-md)).
+- **Claude Code** lit `CLAUDE.md`, c'est donc l'emplacement sûr. Les versions récentes lisent aussi `AGENTS.md`, mais seulement s'il n'y a ni `CLAUDE.md` ni `CLAUDE.local.md` dans ce dossier ou au-dessus. Pour garder un seul texte pour plusieurs agents, écrivez-le dans `AGENTS.md` et mettez la ligne `@AGENTS.md` dans `CLAUDE.md` ([documentation de Claude Code](https://code.claude.com/docs/en/memory#agents-md)).
 - **Un autre agent** : utilisez le fichier qu'il lit. Le texte est du Markdown simple.
 
 Prenez la partie dont vous avez besoin : la première pour `zoshyt watch`, la seconde pour un notebook.

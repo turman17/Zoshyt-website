@@ -19,7 +19,7 @@ Lancez `/tui fullscreen` à l'invite pour passer au rendu plein écran. `CLAUDE_
 
 Si cela couvre votre cas, vous n'avez besoin de rien d'autre. Ce n'est peut-être pas le cas si votre terminal n'est pas dans la liste, si vous utilisez tmux avec iTerm2, ou si vous voulez que les images écrites par un script restent à l'écran à côté de la conversation.
 
-![Three terminal windows: a small plot inside the chat, a plot printed below a viewer command, and a side pane with two plots beside the chat.](/images/images-in-claude-code/three-ways-to-see-images-in-claude-code.svg "Three places for a picture: inside the chat, below a viewer command, or in a pane beside the agent.")
+![Trois fenêtres de terminal : un petit graphique dans la conversation, un graphique affiché sous la commande d’une visionneuse et un volet latéral avec deux graphiques à côté de la conversation.](/images/images-in-claude-code/three-ways-to-see-images-in-claude-code.svg "Trois endroits pour une image : dans la conversation, sous la commande d’une visionneuse ou dans un volet à côté de l’agent.")
 
 ## Option 1 : une commande de visionnage
 
@@ -52,7 +52,7 @@ zoshyt watch                   # dans votre projet, dans un second volet
 
 Demandez à Claude de tracer un graphique et de l'enregistrer dans un fichier. Il apparaît dans le volet, les plus récents en bas. Appuyez sur `z` pour l'ouvrir sur tout le volet.
 
-![A card named plot.png in the Zoshyt pane, with a line plot that rises from 2 to 9.](/images/images-in-claude-code/new-plot-in-zoshyt-watch-pane.webp "The plot from the Python example below, in the pane a moment after the script saved it.")
+![Une carte nommée plot.png dans le volet Zoshyt, avec un graphique en courbe qui monte de 2 à 9.](/images/images-in-claude-code/new-plot-in-zoshyt-watch-pane.webp "Le graphique de l’exemple Python ci-dessous, dans le volet un instant après son enregistrement par le script.")
 
 Certains dossiers, comme `build/`, sont souvent ignorés par git, et Zoshyt n'affiche pas leurs fichiers de lui-même. Publiez un tel fichier :
 

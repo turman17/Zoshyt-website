@@ -11,7 +11,7 @@ Para manter os resultados de testes ao lado do agente de código, execute-os em 
 
 Um agente roda testes na própria saída. O resultado sobe na tela enquanto ele continua trabalhando. Uma falha de um tempo atrás fica muitas linhas acima, e você pode não notar que nunca houve uma execução depois.
 
-![Two terminal windows. In the first, a line with a red cross has moved up out of view. In the second, a card with the red cross stays in view.](/images/test-results-beside-your-agent/failed-test-scrolls-away-card-stays.svg "In the agent’s output a failure scrolls out of view. A card in a second pane stays.")
+![Duas janelas de terminal. Na primeira, uma linha com um X vermelho subiu e saiu da vista. Na segunda, um cartão com o X vermelho continua à vista.](/images/test-results-beside-your-agent/failed-test-scrolls-away-card-stays.svg "Na saída do agente, uma falha rola para fora da vista. Um cartão em um segundo painel permanece.")
 
 Há duas abordagens. Rodar você mesmo os testes a cada mudança, ou observar as execuções que o agente faz.
 
@@ -59,7 +59,7 @@ O cartão diz `✓ passed` quando o código de saída é 0 e `✗ failed` quando
 
 Para pytest, cargo test, go test, vitest e jest, o cartão de uma execução que falhou mostra os nomes de até 10 testes que falharam e até 60 linhas sobre a primeira falha. Ele também conta os testes, a menos que a saída deixe dúvida. O `go test` só diz quantos passaram com `-v`. Para outros comandos, o cartão mostra até 60 linhas.
 
-![A test card that says failed, 2 of 4 tests, with the names of both tests and the failed assert. Below it, the card after the next run: passed, 4 tests.](/images/test-results-beside-your-agent/pytest-result-card-failed-then-passed.webp "The card of `pytest -q` with two failed tests, and the card that replaced it after the fix.")
+![Um cartão de teste que diz failed, 2 of 4 tests, com os nomes dos dois testes e o assert que falhou. Abaixo, o cartão após a execução seguinte: passed, 4 tests.](/images/test-results-beside-your-agent/pytest-result-card-failed-then-passed.webp "O cartão de `pytest -q` com dois testes que falharam e o cartão que o substituiu depois da correção.")
 
 Aperte `z` para abrir a saída inteira. Se uma saída passar de 1 MB, só o começo e o fim são guardados, e o cartão não tem contagens.
 
@@ -84,7 +84,7 @@ Um agente pode esquecer uma regra. Se nenhum cartão aparecer, lembre-o.
 
 ## O que vale saber
 
-- As saídas são salvas como estão em `.zoshyt/`, com senhas ou chaves que o comando imprimir. Elas ficam no seu computador, e o git ignora a pasta.
+- As saídas são salvas como estão em `.zoshyt/`, com senhas ou chaves que o comando imprimir. Elas ficam no seu computador, e o git ignora a pasta. Se o git pudesse vê-las, porque o arquivo ignore dela foi alterado ou o feed já está rastreado, o `zoshyt test` não salva nenhum cartão e mostra um aviso.
 - Uma saída ocupa até cerca de 1 MB, todas juntas até 50 MB.
 - Algumas ferramentas tiram as cores quando você roda `zoshyt test` à mão, porque a saída passa pelo Zoshyt.
 - O Zoshyt roda no macOS e no Linux, não no Windows.
@@ -108,7 +108,7 @@ A saída e o código de saída continuam iguais. Ele registra o resultado. Aceit
 
 ### Preciso do painel aberto?
 
-Não. O `zoshyt test` funciona com o painel fechado, e o cartão está lá quando você o abrir.
+Não. O `zoshyt test` funciona com o painel fechado, e o cartão está lá quando você o abrir. Se faltar um cartão, procure um aviso na saída do comando.
 
 ### Isso envia meu código para algum lugar?
 

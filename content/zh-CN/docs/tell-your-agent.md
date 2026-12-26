@@ -10,7 +10,7 @@ updated: 2026-12-26
 根据智能体选择文件。
 
 - **Codex** 读取 [`AGENTS.md`](https://learn.chatgpt.com/docs/agent-configuration/agents-md)。
-- **Claude Code** 读取 `CLAUDE.md`，只有项目里没有 `CLAUDE.md` 时才读取 `AGENTS.md`。如果两个文件都有，可以在 `CLAUDE.md` 中加上 `@AGENTS.md` 这一行，共用一份说明（见 [Claude Code 文档](https://code.claude.com/docs/en/memory#agents-md)）。
+- **Claude Code** 会读取 `CLAUDE.md`，因此把说明放在这个文件里最可靠。较新的版本也会读取 `AGENTS.md`，但前提是当前文件夹和所有上级文件夹中都没有 `CLAUDE.md` 或 `CLAUDE.local.md`。要让多个智能体共用同一份说明，可以把说明写在 `AGENTS.md` 中，再在 `CLAUDE.md` 中加上 `@AGENTS.md` 这一行（见 [Claude Code 文档](https://code.claude.com/docs/en/memory#agents-md)）。
 - 使用**其他智能体**时，选它会读取的文件。这段说明是普通的 Markdown。
 
 选用你需要的部分。第一段用于 `zoshyt watch`，第二段用于笔记本。

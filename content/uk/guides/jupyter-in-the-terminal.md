@@ -47,11 +47,11 @@ print("hello")
 EOF
 ```
 
-![A notebook cell in the Zoshyt pane: Python code that makes a table with pandas, and the table with seven rows below it.](/images/jupyter-in-the-terminal/jupyter-notebook-in-the-terminal.webp "A cell and its output in the pane, from the data analysis example.")
+![Клітинка блокнота в панелі Zoshyt: код Python, що створює таблицю за допомогою pandas, і таблиця із сімома рядками під кодом.](/images/jupyter-in-the-terminal/jupyter-notebook-in-the-terminal.webp "Клітинка та її вивід у панелі з прикладу аналізу даних.")
 
 Ви й агент користуєтеся спільним ядром Python. Клітинку можна виконати клавішею `r`, але редагувати клітинки всередині панелі не можна. Програма працює на macOS і Linux та підтримує лише ядра Python. Графіки відображаються в терміналах із протоколом Kitty graphics. Віджети й вивід HTML або LaTeX не підтримуються.
 
-![The agent and the Zoshyt pane both point to one kernel, and the kernel points to the file notes.ipynb.](/images/jupyter-in-the-terminal/agent-and-notebook-share-one-python-kernel.svg "The agent and you use the same kernel, so you see the same variables. Outputs are saved in the notebook file.")
+![Від агента й панелі Zoshyt стрілки ведуть до одного ядра, а від ядра — до файлу notes.ipynb.](/images/jupyter-in-the-terminal/agent-and-notebook-share-one-python-kernel.svg "Агент і ви працюєте з одним ядром, тому бачите ті самі змінні. Вивід зберігається у файлі блокнота.")
 
 Виберіть Zoshyt, якщо хочете бачити, що агент робить у блокноті. Усі клавіші наведено в документації [блокнота із запущеним ядром](/docs/notebook/).
 
@@ -70,7 +70,7 @@ nbtui є програмою перегляду, яка показує графі
 
 Якщо код на сервері, термінальний інструмент дозволяє обійтися без перенаправлення портів, потрібного для браузера. Встановіть інструмент на сервері поруч із середовищем Python. Зображення передаються як термінальна графіка. Її має підтримувати ваш локальний термінал.
 
-![A server holds the notebook and the kernel. Data goes over SSH to a terminal, which shows a plot.](/images/jupyter-in-the-terminal/jupyter-over-ssh-terminal-draws-the-plot.svg "The notebook and its kernel stay on the server. Your own terminal draws the plot.")
+![Блокнот і ядро розміщені на сервері. Дані йдуть через SSH до термінала, який показує графік.](/images/jupyter-in-the-terminal/jupyter-over-ssh-terminal-draws-the-plot.svg "Блокнот і його ядро залишаються на сервері. Графік малює ваш термінал.")
 
 У tmux підтримка зображень залежить від інструмента й налаштувань tmux. У README netbook зазначено, що tmux працює після налаштування.
 

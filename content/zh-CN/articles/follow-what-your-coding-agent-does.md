@@ -13,7 +13,7 @@ Claude Code 有计划模式。按 `Shift+Tab` 轮换[权限模式](https://code.
 
 还可以提前约定，智能体应该在哪里停下来问你。比如它要改变导入流程处理异常行的方式，最好在写代码之前决定，免得到看 diff 时才发现。
 
-![A line in three parts. Before the work: a plan. During it: the transcript and notes. After it: the diff and the tests.](/images/follow-what-your-coding-agent-does/plan-transcript-notes-diff-tests-while-an-agent-works.svg "What to look at before, during and after the work.")
+![一条分成三段的时间线。工作前有计划，工作中有会话记录和笔记，工作结束后有改动差异和测试。](/images/follow-what-your-coding-agent-does/plan-transcript-notes-diff-tests-while-an-agent-works.svg "智能体工作前、工作中和工作后各要看什么。")
 
 ## 工作期间查看会话记录
 
@@ -61,7 +61,7 @@ zoshyt test pytest -q
 
 卡片会显示 `✓ passed` 或 `✗ failed`。再次运行同一条命令时，新卡片会替换旧卡片。把[使用说明](/docs/tell-your-agent/)给你的智能体，让它发布笔记，并用包装命令运行测试。
 
-![The Zoshyt pane with a note, Trying a smaller step: the loss jumps, and a test card that says passed, 3 tests.](/images/follow-what-your-coding-agent-does/agent-note-and-test-card-in-a-side-pane.webp "A note and a test card from the two commands above.")
+![Zoshyt 窗格里有一条笔记“Trying a smaller step: the loss jumps.”和一张显示 passed、3 tests 的测试卡片。](/images/follow-what-your-coding-agent-does/agent-note-and-test-card-in-a-side-pane.webp "上面两条命令生成的一条笔记和一张测试卡片。")
 
 窗格会显示智能体发布和保存的内容，但无法查看每个操作、diff 或日志。笔记由智能体编写，重要结论还要用 git 和测试来核实。它支持 macOS 和 Linux，没有 Windows 版本。图片需要 Kitty graphics 协议。Linux 上还未在终端内检查过图片显示效果。
 

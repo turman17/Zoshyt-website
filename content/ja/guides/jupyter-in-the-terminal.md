@@ -47,11 +47,11 @@ print("hello")
 EOF
 ```
 
-![A notebook cell in the Zoshyt pane: Python code that makes a table with pandas, and the table with seven rows below it.](/images/jupyter-in-the-terminal/jupyter-notebook-in-the-terminal.webp "A cell and its output in the pane, from the data analysis example.")
+![Zoshyt のペインにあるノートブックのセル。pandas で表を作る Python コードと、その下に 7 行の表が表示されている。](/images/jupyter-in-the-terminal/jupyter-notebook-in-the-terminal.webp "データ分析の例から、ペインに表示されたセルとその出力です。")
 
 一つの Python カーネルをエージェントと共有します。`r` でセルを実行できますが、ペイン内でセルを編集することはできません。macOS と Linux で動作し、対応するのは Python カーネルのみです。Kitty graphics プロトコル対応のターミナルでグラフを描画します。ウィジェットや HTML、LaTeX の出力には対応しません。
 
-![The agent and the Zoshyt pane both point to one kernel, and the kernel points to the file notes.ipynb.](/images/jupyter-in-the-terminal/agent-and-notebook-share-one-python-kernel.svg "The agent and you use the same kernel, so you see the same variables. Outputs are saved in the notebook file.")
+![エージェントと Zoshyt のペインから同じカーネルへ、カーネルから notes.ipynb ファイルへ矢印が伸びている。](/images/jupyter-in-the-terminal/agent-and-notebook-share-one-python-kernel.svg "エージェントと自分が同じカーネルを使うので、同じ変数を参照できます。出力はノートブックファイルに保存されます。")
 
 エージェントがノートブックで行う処理を確認したい場合に向いています。キー一覧は [実行中のノートブック](/docs/notebook/) を参照してください。
 
@@ -70,7 +70,7 @@ nbtui は kitty でグラフも表示できるビューアーです。リポジ�
 
 サーバーにコードがある場合、ターミナル用ツールを使えばブラウザーに必要なポート転送を省けます。サーバー上の Python 環境と同じ場所にツールをインストールします。画像はターミナル用のグラフィックスとして送られるため、手元のターミナルが対応している必要があります。
 
-![A server holds the notebook and the kernel. Data goes over SSH to a terminal, which shows a plot.](/images/jupyter-in-the-terminal/jupyter-over-ssh-terminal-draws-the-plot.svg "The notebook and its kernel stay on the server. Your own terminal draws the plot.")
+![サーバーにノートブックとカーネルがあり、データが SSH 経由でターミナルに届いてグラフが表示される。](/images/jupyter-in-the-terminal/jupyter-over-ssh-terminal-draws-the-plot.svg "ノートブックとカーネルはサーバーにあり、グラフは手元のターミナルが描画します。")
 
 tmux 内で画像を表示できるかは、ツールと tmux の設定次第です。netbook の README によると、設定すれば tmux で動作します。
 

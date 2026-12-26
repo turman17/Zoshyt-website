@@ -17,7 +17,7 @@ Terminais mostram imagens por três protocolos principais: Kitty graphics, Sixel
 
 Os protocolos não são intercambiáveis. Uma ferramenta que só escreve Kitty graphics não desenha nada útil em um terminal que só conhece Sixel.
 
-![A program sends Kitty graphics to a terminal that knows Kitty, and a plot appears. Another sends Sixel to the same kind of terminal, and there is no picture.](/images/terminals-that-show-images/terminal-graphics-protocol-must-match.svg "The picture appears only if the program and the terminal use the same protocol.")
+![Um programa envia Kitty graphics a um terminal que entende Kitty, e um gráfico aparece. Outro envia Sixel ao mesmo tipo de terminal, e não há imagem.](/images/terminals-that-show-images/terminal-graphics-protocol-must-match.svg "A imagem só aparece se o programa e o terminal usam o mesmo protocolo.")
 
 ## Qual terminal tem o quê
 
@@ -59,7 +59,7 @@ Por SSH, as imagens viajam como códigos de escape, então quem as desenha é o 
 
 O tmux fica entre o programa e o terminal. A documentação do kitty avisa que o protocolo pode não funcionar dentro do tmux ou do screen se o multiplexador não o suportar, e o `kitten icat` tem um modo de repasse. Segundo o Are We Sixel Yet?, o tmux aceita Sixel quando compilado com `--enable-sixel`. O Zellij aceita Sixel desde a versão 0.31.0, pela mesma fonte.
 
-![Two rows, each with a program, tmux and a terminal. In the first, tmux passes the picture on and a plot appears. In the second it does not, and the terminal stays empty.](/images/terminals-that-show-images/terminal-images-through-tmux.svg "tmux has to pass the picture on. If it does not, your terminal never gets it.")
+![Duas linhas, cada uma com um programa, o tmux e um terminal. Na primeira, o tmux repassa a imagem e um gráfico aparece. Na segunda não, e o terminal fica vazio.](/images/terminals-that-show-images/terminal-images-through-tmux.svg "O tmux precisa repassar a imagem. Se não repassar, seu terminal nunca a recebe.")
 
 Se as imagens somem dentro de um multiplexador, teste uma vez fora dele.
 

@@ -19,7 +19,7 @@ flowchart LR
     D --> C
 ```
 
-![A flowchart from left to right: Order leads to the question Milk left?. Yes leads to Make drink, no leads to Buy milk and then to Make drink.](/images/mermaid-in-the-terminal/mermaid-flowchart-drawn-in-the-terminal.webp "The sample as Zoshyt draws it, in the colors of a dark terminal.")
+![从左到右的流程图：Order 通向问题 Milk left?。Yes 通向 Make drink，No 则先通向 Buy milk，再到 Make drink。](/images/mermaid-in-the-terminal/mermaid-flowchart-drawn-in-the-terminal.webp "Zoshyt 使用深色终端配色绘制的示例。")
 
 ## 方法一：用字符画图
 
@@ -67,7 +67,7 @@ flowchart LR
 EOF
 ````
 
-![A note in the Zoshyt pane with two boxes, Order and Make drink, joined by an arrow.](/images/mermaid-in-the-terminal/mermaid-diagram-in-a-zoshyt-note.webp "The note from this command: the pane shows the diagram, not its code.")
+![Zoshyt 窗格中的一条笔记，两个方框 Order 和 Make drink 由箭头相连。](/images/mermaid-in-the-terminal/mermaid-diagram-in-a-zoshyt-note.webp "这条命令生成的笔记在窗格中以图表呈现，代替了图表代码。")
 
 按 `z` 就能让文字和图表铺满窗格。有错误的图表会保留为代码，并附一行说明原因。
 
@@ -77,7 +77,7 @@ EOF
 
 终端窗格通常不大，图表也应尽量小巧。只有几个方框的流程图很好读。参与者很多的横向时序图缩小后，标签可能很难辨认。可以把复杂设计分成两三张图，每张图回答一个问题。如果窗格很窄，试试用 `flowchart TD` 从上到下布局。标签也可以写短一点，因为长文字会撑宽方框，让整张图缩得更小。
 
-![The sample flowchart from top to bottom in a narrow pane, with labels that are easy to read.](/images/mermaid-in-the-terminal/mermaid-flowchart-top-to-bottom-in-a-narrow-pane.webp "The same sample with `flowchart TD`, in a pane only 26 characters wide.")
+![示例流程图在窄窗格内从上往下排列，标签清晰可读。](/images/mermaid-in-the-terminal/mermaid-flowchart-top-to-bottom-in-a-narrow-pane.webp "同一个示例用 `flowchart TD` 显示在仅 26 个字符宽的窗格里。")
 
 ## 什么时候用浏览器更方便
 

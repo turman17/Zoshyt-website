@@ -47,11 +47,11 @@ print("hello")
 EOF
 ```
 
-![A notebook cell in the Zoshyt pane: Python code that makes a table with pandas, and the table with seven rows below it.](/images/jupyter-in-the-terminal/jupyter-notebook-in-the-terminal.webp "A cell and its output in the pane, from the data analysis example.")
+![Zoshyt 窗格里有一个笔记本单元格，上方是用 pandas 创建表格的 Python 代码，下方是七行表格。](/images/jupyter-in-the-terminal/jupyter-notebook-in-the-terminal.webp "数据分析示例中的一个单元格及其输出显示在窗格里。")
 
 你和智能体共用一个 Python 内核。你可以用 `r` 执行单元格，窗格内无法编辑单元格。Zoshyt 在 macOS 和 Linux 上仅支持 Python 内核。在支持 Kitty graphics 协议的终端里，它能显示绘图。不支持交互式控件、HTML 或 LaTeX 输出。
 
-![The agent and the Zoshyt pane both point to one kernel, and the kernel points to the file notes.ipynb.](/images/jupyter-in-the-terminal/agent-and-notebook-share-one-python-kernel.svg "The agent and you use the same kernel, so you see the same variables. Outputs are saved in the notebook file.")
+![智能体和 Zoshyt 窗格都指向同一个内核，内核又指向 notes.ipynb 文件。](/images/jupyter-in-the-terminal/agent-and-notebook-share-one-python-kernel.svg "你和智能体使用同一个内核，因此看到的是同一组变量。输出保存在笔记本文件中。")
 
 如果你想了解智能体在笔记本里做了什么，可以选它。完整按键说明见[运行中的笔记本](/docs/notebook/)。
 
@@ -70,7 +70,7 @@ nbtui 是一款能在 kitty 中显示绘图的查看器。仓库已归档，最�
 
 如果你的代码在服务器上，终端工具可以省去浏览器所需的端口转发。把工具装在服务器上，与 Python 环境放在一起。图片会以终端图形传输，因此需要本地终端支持显示它们。
 
-![A server holds the notebook and the kernel. Data goes over SSH to a terminal, which shows a plot.](/images/jupyter-in-the-terminal/jupyter-over-ssh-terminal-draws-the-plot.svg "The notebook and its kernel stay on the server. Your own terminal draws the plot.")
+![服务器上运行内核并存放笔记本。数据通过 SSH 发到终端，终端显示一张图。](/images/jupyter-in-the-terminal/jupyter-over-ssh-terminal-draws-the-plot.svg "笔记本和内核都留在服务器上，图由你自己的终端绘制。")
 
 在 tmux 中能否显示图片，取决于工具和 tmux 的配置。netbook 的 README 说明，经过配置后可以在 tmux 中使用。
 

@@ -15,12 +15,16 @@ Claude Code로 데이터를 분석할 때 에이전트와 노트북을 공유합
 
 macOS 또는 Linux, Kitty graphics 프로토콜을 지원하는 터미널, [Zoshyt](/docs/install/)가 필요합니다.
 
+새 빈 폴더에서 시작하세요.
+
 ```sh
+uv init shop
+cd shop
 uv add --dev ipykernel pandas matplotlib
 zoshyt open shop.ipynb
 ```
 
-두 번째 명령을 Claude Code 옆 패널에서 실행하세요. 그런 다음 파일 이름을 `shop.ipynb`로 지정한 뒤 프로젝트 지침에 [노트북용 지침](/docs/tell-your-agent/)을 추가하세요.
+마지막 명령은 Claude Code 옆 패널에서 같은 폴더로 이동한 뒤 실행하세요. 그런 다음 프로젝트 지침에 [노트북용 지침](/docs/tell-your-agent/)을 추가하고 지침의 파일 이름을 `shop.ipynb`로 지정하세요.
 
 ## 예제
 
@@ -37,7 +41,6 @@ sales = pd.DataFrame({
     "temperature": [12, 15, 19, 23, 18, 26, 21],
     "iced": [34, 61, 95, 128, 90, 160, 111],
 })
-sales.to_csv("sales.csv", index=False)
 sales
 EOF
 ```
@@ -54,7 +57,7 @@ EOF
 
 상관계수는 0.998입니다. 관계가 뚜렷하도록 만든 데이터이기 때문입니다. 실제 판매량은 변동이 더 큽니다.
 
-![Two notebook cells in the Zoshyt pane: a table with seven days, temperatures and iced drink sales, and the number 0.998.](/images/data-analysis-with-claude-code/pandas-table-and-correlation-in-the-terminal.webp "Cells 1 and 2 in the pane. After `c`, the `--about` texts stand in place of the code.")
+![Zoshyt 패널의 노트북 셀 두 개에 7일간의 기온과 차가운 음료 판매량이 담긴 표와 숫자 0.998이 표시되어 있다.](/images/data-analysis-with-claude-code/pandas-table-and-correlation-in-the-terminal.webp "패널에 표시된 셀 1과 2입니다. `c`를 누르면 코드 대신 `--about`으로 지정한 설명이 표시됩니다.")
 
 ### 셀 3. 그래프
 
@@ -76,7 +79,7 @@ EOF
 
 `8.8 more iced drinks per degree`가 출력되고 패널에 그래프가 표시됩니다. `z`를 누르면 크게 볼 수 있습니다. 에이전트도 이미지를 열 수 있습니다.
 
-![A notebook cell with a scatter plot of iced drinks against temperature. A straight line runs close to all seven points, from 34 drinks at 12 °C to 160 at 26 °C.](/images/data-analysis-with-claude-code/matplotlib-plot-in-the-terminal.webp "Cell 3 in the pane: the seven days, the fitted line and the printed result.")
+![노트북 셀에 기온에 따른 차가운 음료 판매량을 나타낸 산점도가 있다. 12 °C에서 34잔, 26 °C에서 160잔까지 일곱 점 모두의 가까이로 직선이 지나간다.](/images/data-analysis-with-claude-code/matplotlib-plot-in-the-terminal.webp "패널에 표시된 셀 3입니다. 7일간의 데이터와 적합 직선, 출력된 결과가 보입니다.")
 
 ```sh
 zoshyt show shop.ipynb 3
@@ -95,7 +98,7 @@ zoshyt show shop.ipynb 3
 
 ## 개인정보 보호
 
-노트북은 사용자 컴퓨터에서 실행합니다. Claude Code는 AI 서비스이므로 셀 출력 등 에이전트가 읽는 내용은 사용하는 제공업체로 전송됩니다. `c`로 설명을 요청할 때는 코드만 전송하며 출력은 전송하지 않습니다. `--no-ai`로 시작하면 설명을 끌 수 있습니다. 공유할 수 없는 데이터는 에이전트에게 제공하지 마세요.
+노트북은 사용자 컴퓨터에서 실행합니다. Claude Code는 AI 서비스이므로 셀 출력 등 에이전트가 읽는 내용은 사용하는 제공업체로 전송됩니다. `c`를 누르기 전까지 설명 기능은 꺼져 있습니다. 이 기능이 켜져 있는 동안에는 새로 추가하거나 수정한 셀을 포함해 노트북의 셀 코드가 제공업체로 전송됩니다. 출력은 전송되지 않습니다. `--no-ai`로 열면 이번에는 설명 기능이 꺼진 상태로 유지됩니다. 공유할 수 없는 데이터는 에이전트에게 제공하지 마세요.
 
 ## 다른 방법
 

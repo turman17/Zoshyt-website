@@ -62,7 +62,7 @@
       "title": "Voyez ce que crée votre agent de code",
       "text": "Zoshyt est un volet à côté de Claude Code, ou de tout agent dans votre terminal. Graphiques, diagrammes, formules et résultats de tests y apparaissent pendant qu’il travaille.",
       "install": "Installer Zoshyt",
-      "film": "De vraies sessions Claude Code avec un volet Zoshyt",
+      "film": "Film muet de vraies sessions Claude Code à côté d’un volet Zoshyt : une note avec un diagramme et une formule apparaît, une carte de test passe du rouge au vert, un notebook se remplit d’un tableau et de graphiques, z ouvre un graphique sur tout le volet et c affiche des mots simples à la place du code.",
       "play": "Lecture",
       "pause": "Pause"
     },
@@ -135,7 +135,7 @@
         },
         {
           "name": "Explications",
-          "text": "Seulement quand vous appuyez sur c : le code de ces cellules part chez Claude. --no-ai désactive cela."
+          "text": "Désactivées tant que vous n'appuyez pas sur c. Quand elles sont actives, le code des cellules du notebook part chez Claude, y compris celui des cellules nouvelles ou modifiées. Ouvrez avec --no-ai pour les laisser désactivées."
         },
         {
           "name": "Code source",
@@ -148,7 +148,7 @@
       "items": [
         {
           "q": "Claude Code peut-il afficher des images dans le terminal ?",
-          "a": "Dans certains terminaux. Depuis la version 2.1.353, il affiche de petits aperçus en [mode plein écran](https://code.claude.com/docs/en/fullscreen) dans Ghostty et kitty, et depuis la 2.1.354 dans iTerm2, mais pas avec des fournisseurs tiers. Zoshyt dessine chaque nouvelle image, chaque diagramme et chaque formule de votre projet dans un volet à part, à côté de n'importe quel agent. [En savoir plus sur les images dans Claude Code](/guides/images-in-claude-code/)"
+          "a": "Dans certains terminaux. Depuis la version 2.1.353, il affiche de petits aperçus en [mode plein écran](https://code.claude.com/docs/en/fullscreen) dans Ghostty et kitty, et depuis la 2.1.354 dans iTerm2, mais pas avec des fournisseurs tiers. Zoshyt dessine les nouvelles images, les diagrammes et les formules de votre projet dans un volet à part, à côté de n'importe quel agent. [En savoir plus sur les images dans Claude Code](/guides/images-in-claude-code/)"
         },
         {
           "q": "Quels terminaux fonctionnent ?",
@@ -164,7 +164,7 @@
         },
         {
           "q": "Est-ce que quelque chose sort de mon ordinateur ?",
-          "a": "La surveillance n'utilise pas d'IA et n'envoie rien de votre projet. À l'ouverture d'un volet, il demande à GitHub le numéro de la dernière version, et `ZOSHYT_NO_UPDATE_CHECK=1` désactive cela. Si vous appuyez sur `c` dans un notebook, le code de ses cellules part chez Anthropic ou chez le fournisseur que vous avez configuré pour `claude` ; les sorties ne sont jamais envoyées, et `--no-ai` désactive cet envoi."
+          "a": "La surveillance n'utilise pas d'IA et n'envoie rien de votre projet. À l'ouverture d'un volet, il demande à GitHub le numéro de la dernière version, et `ZOSHYT_NO_UPDATE_CHECK=1` désactive cela. Appuyer sur `c` dans un notebook active les explications : le code de ses cellules, ainsi que celui des cellules ajoutées ou modifiées tant qu'elles sont actives, part chez Anthropic ou chez le fournisseur que vous avez configuré pour `claude`. Il part tel quel, avec les mots de passe ou les clés qui y sont écrits. Les sorties ne sont jamais envoyées, et `--no-ai` désactive les explications."
         },
         {
           "q": "Est-ce gratuit ?",

@@ -15,12 +15,16 @@ Claude Code でデータを分析するときは、エージェントとノー�
 
 macOS または Linux、Kitty graphics プロトコル対応のターミナル、[Zoshyt](/docs/install/) が必要です。
 
+新しい空のディレクトリで始めます。
+
 ```sh
+uv init shop
+cd shop
 uv add --dev ipykernel pandas matplotlib
 zoshyt open shop.ipynb
 ```
 
-二つ目のコマンドは Claude Code の横のペインで実行します。そのあと、プロジェクトの指示に [ノートブック用の指示文](/docs/tell-your-agent/)を追加し、ファイル名を `shop.ipynb` にします。
+最後のコマンドは、Claude Code の横のペインで同じディレクトリに移動してから実行します。そのあと、プロジェクトの指示に [ノートブック用の指示文](/docs/tell-your-agent/)を追加し、ファイル名を `shop.ipynb` にします。
 
 ## 分析の例
 
@@ -37,7 +41,6 @@ sales = pd.DataFrame({
     "temperature": [12, 15, 19, 23, 18, 26, 21],
     "iced": [34, 61, 95, 128, 90, 160, 111],
 })
-sales.to_csv("sales.csv", index=False)
 sales
 EOF
 ```
@@ -54,7 +57,7 @@ EOF
 
 相関係数は 0.998 です。関係がきれいに出るように作ったデータだからです。実際の売上にはもっとばらつきがあります。
 
-![Two notebook cells in the Zoshyt pane: a table with seven days, temperatures and iced drink sales, and the number 0.998.](/images/data-analysis-with-claude-code/pandas-table-and-correlation-in-the-terminal.webp "Cells 1 and 2 in the pane. After `c`, the `--about` texts stand in place of the code.")
+![Zoshyt のペインにあるノートブックの 2 つのセル。7 日間の気温と冷たい飲み物の販売数を並べた表と、数値 0.998 が表示されている。](/images/data-analysis-with-claude-code/pandas-table-and-correlation-in-the-terminal.webp "ペインに表示されたセル 1 と 2 です。`c` を押すと、コードに代わって `--about` の説明文が表示されます。")
 
 ### セル 3：グラフ
 
@@ -76,7 +79,7 @@ EOF
 
 `8.8 more iced drinks per degree` が出力され、ペインにグラフが表示されます。`z` を押すと拡大できます。エージェントも画像を開けます。
 
-![A notebook cell with a scatter plot of iced drinks against temperature. A straight line runs close to all seven points, from 34 drinks at 12 °C to 160 at 26 °C.](/images/data-analysis-with-claude-code/matplotlib-plot-in-the-terminal.webp "Cell 3 in the pane: the seven days, the fitted line and the printed result.")
+![気温と冷たい飲み物の販売数の散布図を表示するノートブックのセル。12 °C で 34 杯、26 °C で 160 杯まで、7 つの点すべての近くを直線が通る。](/images/data-analysis-with-claude-code/matplotlib-plot-in-the-terminal.webp "ペインに表示されたセル 3 です。7 日間のデータ、当てはめた直線、出力された結果が表示されています。")
 
 ```sh
 zoshyt show shop.ipynb 3
@@ -95,7 +98,7 @@ zoshyt show shop.ipynb 3
 
 ## プライバシー
 
-ノートブックは手元のコンピューターで動きます。Claude Code は AI サービスなので、セルの出力などエージェントが読んだ内容は使用中のプロバイダーに送信されます。`c` の説明機能ではコードだけが送信され、出力は送信されません。無効にするには `--no-ai` を付けて起動します。共有できないデータはエージェントに渡さないでください。
+ノートブックは手元のコンピューターで動きます。Claude Code は AI サービスなので、セルの出力などエージェントが読んだ内容は使用中のプロバイダーに送信されます。`c` を押すまで説明機能は無効です。有効な間は、追加・変更したセルも含め、ノートブックのセルのコードがプロバイダーに送信されます。出力は送信されません。`--no-ai` を付けて開くと、その回は説明機能が無効のままです。共有できないデータはエージェントに渡さないでください。
 
 ## ほかの方法
 

@@ -19,7 +19,7 @@ Execute `/tui fullscreen` no prompt para mudar para a renderização em tela che
 
 Se isso cobre o seu caso, não precisa de mais nada. Pode não cobrir se o seu terminal não está na lista, se você usa tmux com iTerm2, ou se quer que as imagens gravadas por um script fiquem na tela ao lado da conversa.
 
-![Three terminal windows: a small plot inside the chat, a plot printed below a viewer command, and a side pane with two plots beside the chat.](/images/images-in-claude-code/three-ways-to-see-images-in-claude-code.svg "Three places for a picture: inside the chat, below a viewer command, or in a pane beside the agent.")
+![Três janelas de terminal: um gráfico pequeno dentro do chat, um gráfico impresso abaixo do comando de um visualizador e um painel lateral com dois gráficos ao lado do chat.](/images/images-in-claude-code/three-ways-to-see-images-in-claude-code.svg "Três lugares para uma imagem: dentro do chat, abaixo do comando de um visualizador ou em um painel ao lado do agente.")
 
 ## Opção 1: um comando visualizador
 
@@ -52,7 +52,7 @@ zoshyt watch                   # no seu projeto, em um segundo painel
 
 Peça ao Claude que faça um gráfico e salve como arquivo. Ele aparece no painel, os mais novos embaixo. Aperte `z` para abri-lo no painel inteiro.
 
-![A card named plot.png in the Zoshyt pane, with a line plot that rises from 2 to 9.](/images/images-in-claude-code/new-plot-in-zoshyt-watch-pane.webp "The plot from the Python example below, in the pane a moment after the script saved it.")
+![Um cartão chamado plot.png no painel do Zoshyt, com um gráfico de linha que sobe de 2 a 9.](/images/images-in-claude-code/new-plot-in-zoshyt-watch-pane.webp "O gráfico do exemplo em Python abaixo, no painel um instante depois de o script salvá-lo.")
 
 Algumas pastas, como `build/`, costumam ser ignoradas pelo git, e o Zoshyt não mostra os arquivos delas sozinho. Publique um arquivo desses:
 

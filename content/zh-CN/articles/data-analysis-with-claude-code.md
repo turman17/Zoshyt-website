@@ -15,12 +15,16 @@ updated: 2026-12-26
 
 你需要 macOS 或 Linux、支持 Kitty graphics 协议的终端，以及 [Zoshyt](/docs/install/)。
 
+从一个新的空文件夹开始：
+
 ```sh
+uv init shop
+cd shop
 uv add --dev ipykernel pandas matplotlib
 zoshyt open shop.ipynb
 ```
 
-在 Claude Code 旁边的窗格运行第二条命令。然后把[笔记本说明](/docs/tell-your-agent/)添加到项目说明中，将文件名写成 `shop.ipynb`。
+在 Claude Code 旁边的窗格里进入同一个文件夹，再运行最后一条命令。然后把[笔记本说明](/docs/tell-your-agent/)添加到项目说明中，将文件名写成 `shop.ipynb`。
 
 ## 分析示例
 
@@ -37,7 +41,6 @@ sales = pd.DataFrame({
     "temperature": [12, 15, 19, 23, 18, 26, 21],
     "iced": [34, 61, 95, 128, 90, 160, 111],
 })
-sales.to_csv("sales.csv", index=False)
 sales
 EOF
 ```
@@ -54,7 +57,7 @@ EOF
 
 相关系数是 0.998，因为这组数据特意做得很规整。实际销量的波动更大。
 
-![Two notebook cells in the Zoshyt pane: a table with seven days, temperatures and iced drink sales, and the number 0.998.](/images/data-analysis-with-claude-code/pandas-table-and-correlation-in-the-terminal.webp "Cells 1 and 2 in the pane. After `c`, the `--about` texts stand in place of the code.")
+![Zoshyt 窗格里有两个笔记本单元格，分别显示记录七天气温和冰饮销量的表格，以及数字 0.998。](/images/data-analysis-with-claude-code/pandas-table-and-correlation-in-the-terminal.webp "窗格中的第 1 和第 2 个单元格。按 `c` 后，`--about` 提供的解读会代替代码显示。")
 
 ### 单元格 3：绘图
 
@@ -76,7 +79,7 @@ EOF
 
 命令打印了 `8.8 more iced drinks per degree`，窗格也显示了绘图。按 `z` 可以放大。智能体也可以打开图片。
 
-![A notebook cell with a scatter plot of iced drinks against temperature. A straight line runs close to all seven points, from 34 drinks at 12 °C to 160 at 26 °C.](/images/data-analysis-with-claude-code/matplotlib-plot-in-the-terminal.webp "Cell 3 in the pane: the seven days, the fitted line and the printed result.")
+![笔记本单元格里有一张散点图，展示不同气温下的冰饮销量。七个点都靠近一条直线，从 12 °C 时的 34 杯到 26 °C 时的 160 杯。](/images/data-analysis-with-claude-code/matplotlib-plot-in-the-terminal.webp "窗格中的第 3 个单元格，显示七天的数据、拟合直线和打印的结果。")
 
 ```sh
 zoshyt show shop.ipynb 3
@@ -95,7 +98,7 @@ zoshyt show shop.ipynb 3
 
 ## 隐私
 
-笔记本在你的电脑上运行。Claude Code 本身是 AI 服务，所以智能体读取的内容（包括单元格输出）会发给你使用的提供商。`c` 的解读功能只发送代码，不发送输出。启动时加上 `--no-ai` 可以关闭它。只向智能体提供你有权共享的数据。
+笔记本在你的电脑上运行。Claude Code 本身是 AI 服务，所以智能体读取的内容（包括单元格输出）会发给你使用的提供商。解读功能在按下 `c` 之前保持关闭。开启期间，笔记本的单元格代码会发给提供商，包括新增或修改的单元格。单元格输出不会发送。用 `--no-ai` 打开笔记本，本次打开期间解读功能会保持关闭。只向智能体提供你有权共享的数据。
 
 ## 其他做法
 

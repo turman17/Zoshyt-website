@@ -10,7 +10,7 @@ updated: 2026-12-26
 에이전트에 따라 파일을 선택하세요.
 
 - **Codex**는 [`AGENTS.md`](https://learn.chatgpt.com/docs/agent-configuration/agents-md)를 읽습니다.
-- **Claude Code**는 `CLAUDE.md`를 읽습니다. 프로젝트에 `CLAUDE.md`가 없을 때만 `AGENTS.md`를 읽습니다. 두 파일이 모두 있다면 `CLAUDE.md`에 `@AGENTS.md` 한 줄을 넣어 지침 하나를 공유할 수 있습니다([Claude Code 문서](https://code.claude.com/docs/en/memory#agents-md)).
+- **Claude Code**는 `CLAUDE.md`를 읽으므로 이 파일에 지침을 두는 것이 확실합니다. 최근 버전은 현재 폴더와 상위 폴더 어디에도 `CLAUDE.md`나 `CLAUDE.local.md`가 없을 때만 `AGENTS.md`도 읽습니다. 여러 에이전트가 같은 지침을 사용하려면 `AGENTS.md`에 지침을 작성하고 `CLAUDE.md`에 `@AGENTS.md` 한 줄을 추가하세요([Claude Code 문서](https://code.claude.com/docs/en/memory#agents-md)).
 - **다른 에이전트**라면 해당 에이전트가 읽는 파일을 사용하세요. 지침은 일반 Markdown입니다.
 
 필요한 부분을 사용하세요. 첫 번째는 `zoshyt watch`용이고 두 번째는 노트북용입니다.

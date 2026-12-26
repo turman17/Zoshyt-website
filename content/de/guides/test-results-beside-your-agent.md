@@ -11,7 +11,7 @@ Um Testergebnisse neben deinem Coding-Agenten zu behalten, führe die Tests in e
 
 Ein Agent führt Tests in seiner eigenen Ausgabe aus. Das Ergebnis scrollt weg, während er weiterarbeitet. Ein Fehler von vorhin liegt viele Zeilen weiter oben, und vielleicht merkst du nicht, dass es nie einen späteren Lauf gab.
 
-![Two terminal windows. In the first, a line with a red cross has moved up out of view. In the second, a card with the red cross stays in view.](/images/test-results-beside-your-agent/failed-test-scrolls-away-card-stays.svg "In the agent’s output a failure scrolls out of view. A card in a second pane stays.")
+![Zwei Terminalfenster. Im ersten ist eine Zeile mit einem roten Kreuz nach oben aus dem Blick gerollt. Im zweiten bleibt eine Karte mit dem roten Kreuz sichtbar.](/images/test-results-beside-your-agent/failed-test-scrolls-away-card-stays.svg "In der Ausgabe des Agenten rollt ein Fehlschlag aus dem Blick. Eine Karte in einem zweiten Pane bleibt.")
 
 Es gibt zwei Ansätze. Du führst die Tests selbst bei jeder Änderung aus, oder du beobachtest die Läufe des Agenten.
 
@@ -59,7 +59,7 @@ Die Karte zeigt `✓ passed`, wenn der Exit-Code 0 ist, und `✗ failed`, wenn n
 
 Bei pytest, cargo test, go test, vitest und jest zeigt die Karte zu einem fehlgeschlagenen Lauf die Namen von bis zu 10 fehlgeschlagenen Tests und bis zu 60 Zeilen zum ersten Fehler. Sie zählt die Tests auch, außer die Ausgabe lässt Zweifel. `go test` sagt nur mit `-v`, wie viele bestanden haben. Bei anderen Befehlen zeigt die Karte bis zu 60 Zeilen.
 
-![A test card that says failed, 2 of 4 tests, with the names of both tests and the failed assert. Below it, the card after the next run: passed, 4 tests.](/images/test-results-beside-your-agent/pytest-result-card-failed-then-passed.webp "The card of `pytest -q` with two failed tests, and the card that replaced it after the fix.")
+![Eine Testkarte mit failed, 2 of 4 tests, mit den Namen beider Tests und dem fehlgeschlagenen assert. Darunter die Karte nach dem nächsten Lauf: passed, 4 tests.](/images/test-results-beside-your-agent/pytest-result-card-failed-then-passed.webp "Die Karte von `pytest -q` mit zwei fehlgeschlagenen Tests und die Karte, die sie nach der Korrektur ersetzt hat.")
 
 Drücke `z`, um die ganze Ausgabe zu öffnen. Ist eine Ausgabe größer als 1 MB, bleiben nur Anfang und Ende erhalten, und die Karte hat keine Zahlen.
 
@@ -84,7 +84,7 @@ Ein Agent kann eine Regel vergessen. Erscheint keine Karte, erinnere ihn.
 
 ## Gut zu wissen
 
-- Ausgaben werden unverändert in `.zoshyt/` gespeichert, mit Passwörtern oder Schlüsseln, die der Befehl ausgibt. Sie bleiben auf deinem Computer, und git ignoriert den Ordner.
+- Ausgaben werden unverändert in `.zoshyt/` gespeichert, mit Passwörtern oder Schlüsseln, die der Befehl ausgibt. Sie bleiben auf deinem Computer, und git ignoriert den Ordner. Falls git sie sehen könnte, weil die Ignore-Datei des Ordners geändert wurde oder der Feed bereits von git verfolgt wird, speichert `zoshyt test` keine Karte und gibt eine Warnung aus.
 - Eine Ausgabe belegt bis etwa 1 MB, alle zusammen bis 50 MB.
 - Manche Werkzeuge lassen Farben weg, wenn du `zoshyt test` von Hand ausführst, weil ihre Ausgabe durch Zoshyt läuft.
 - Zoshyt läuft unter macOS und Linux, nicht unter Windows.
@@ -108,7 +108,7 @@ Ausgabe und Exit-Code bleiben gleich. Es zeichnet das Ergebnis auf. Es nimmt ein
 
 ### Muss das Pane offen sein?
 
-Nein. `zoshyt test` funktioniert bei geschlossenem Pane, und die Karte ist da, wenn du es öffnest.
+Nein. `zoshyt test` funktioniert bei geschlossenem Pane, und die Karte ist da, wenn du es öffnest. Fehlt eine Karte, such in der Ausgabe des Befehls nach einer Warnung.
 
 ### Schickt das meinen Code irgendwohin?
 

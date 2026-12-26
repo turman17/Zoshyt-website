@@ -62,7 +62,7 @@
       "title": "Sieh, was dein Coding-Agent erzeugt",
       "text": "Zoshyt ist ein Pane neben Claude Code oder jedem anderen Agenten in deinem Terminal. Plots, Diagramme, Formeln und Testergebnisse erscheinen dort, während er arbeitet.",
       "install": "Zoshyt installieren",
-      "film": "Echte Claude-Code-Sitzungen mit einem Zoshyt-Pane",
+      "film": "Stummer Film von echten Claude-Code-Sitzungen neben einem Zoshyt-Pane: eine Notiz mit Diagramm und Formel erscheint, eine Testkarte wechselt von Rot zu Grün, ein Notebook füllt sich mit einer Tabelle und Plots, z öffnet einen Plot über das ganze Pane, und c zeigt einfache Worte anstelle von Code.",
       "play": "Abspielen",
       "pause": "Pause"
     },
@@ -135,7 +135,7 @@
         },
         {
           "name": "Erklärungen",
-          "text": "Nur wenn du c drückst: Der Code dieser Zellen geht an Claude. --no-ai schaltet das ab."
+          "text": "Aus, bis du c drückst. Solange sie an sind, geht der Code der Notebook-Zellen an Claude, auch der von neuen und geänderten. Öffne mit --no-ai, damit sie aus bleiben."
         },
         {
           "name": "Quellcode",
@@ -148,7 +148,7 @@
       "items": [
         {
           "q": "Kann Claude Code Bilder im Terminal anzeigen?",
-          "a": "In manchen Terminals. Seit Version 2.1.353 zeigt es im [Vollbildmodus](https://code.claude.com/docs/en/fullscreen) kleine Vorschaubilder in Ghostty und kitty, seit 2.1.354 auch in iTerm2, aber nicht mit Drittanbietern. Zoshyt zeichnet jedes neue Bild, Diagramm und jede Formel deines Projekts in einem eigenen Pane, neben jedem Agenten. [Mehr über Bilder in Claude Code](/guides/images-in-claude-code/)"
+          "a": "In manchen Terminals. Seit Version 2.1.353 zeigt es im [Vollbildmodus](https://code.claude.com/docs/en/fullscreen) kleine Vorschaubilder in Ghostty und kitty, seit 2.1.354 auch in iTerm2, aber nicht mit Drittanbietern. Zoshyt zeichnet die neuen Bilder, Diagramme und Formeln deines Projekts in einem eigenen Pane, neben jedem Agenten. [Mehr über Bilder in Claude Code](/guides/images-in-claude-code/)"
         },
         {
           "q": "Welche Terminals funktionieren?",
@@ -164,7 +164,7 @@
         },
         {
           "q": "Verlässt etwas meinen Computer?",
-          "a": "Das Beobachten nutzt keine KI und sendet nichts aus deinem Projekt. Wenn ein Pane geöffnet wird, fragt es GitHub nach der neuesten Versionsnummer, und `ZOSHYT_NO_UPDATE_CHECK=1` schaltet das ab. Drückst du in einem Notebook `c`, geht der Code seiner Zellen an Anthropic oder an den Anbieter, den du für `claude` eingestellt hast. Ausgaben werden nie gesendet, und `--no-ai` schaltet es ab."
+          "a": "Das Beobachten nutzt keine KI und sendet nichts aus deinem Projekt. Wenn ein Pane geöffnet wird, fragt es GitHub nach der neuesten Versionsnummer, und `ZOSHYT_NO_UPDATE_CHECK=1` schaltet das ab. Drückst du in einem Notebook `c`, schaltest du Erklärungen ein: Der Code seiner Zellen und der Zellen, die währenddessen hinzukommen oder geändert werden, geht an Anthropic oder an den Anbieter, den du für `claude` eingestellt hast. Er geht so, wie er ist, mit allen Passwörtern oder Schlüsseln, die darin stehen. Ausgaben werden nie gesendet, und `--no-ai` schaltet die Erklärungen ab."
         },
         {
           "q": "Ist es kostenlos?",

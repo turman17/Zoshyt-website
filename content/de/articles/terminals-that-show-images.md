@@ -17,7 +17,7 @@ Terminals zeigen Bilder über drei wichtige Protokolle: Kitty graphics, Sixel un
 
 Die Protokolle sind nicht austauschbar. Ein Werkzeug, das nur Kitty graphics schreibt, zeichnet in einem Terminal, das nur Sixel kennt, nichts Brauchbares.
 
-![A program sends Kitty graphics to a terminal that knows Kitty, and a plot appears. Another sends Sixel to the same kind of terminal, and there is no picture.](/images/terminals-that-show-images/terminal-graphics-protocol-must-match.svg "The picture appears only if the program and the terminal use the same protocol.")
+![Ein Programm sendet Kitty graphics an ein Terminal, das Kitty versteht, und ein Plot erscheint. Ein anderes sendet Sixel an ein Terminal derselben Art, und es gibt kein Bild.](/images/terminals-that-show-images/terminal-graphics-protocol-must-match.svg "Das Bild erscheint nur, wenn Programm und Terminal dasselbe Protokoll nutzen.")
 
 ## Welches Terminal was kann
 
@@ -59,7 +59,7 @@ viu photo.png                # wählt die Methode selbst
 
 tmux sitzt zwischen Programm und Terminal. Die Dokumentation von kitty warnt, dass das Protokoll in tmux oder screen nicht funktionieren kann, wenn der Multiplexer es nicht unterstützt, und `kitten icat` hat einen Passthrough-Modus. Laut Are We Sixel Yet? unterstützt tmux Sixel, wenn es mit `--enable-sixel` gebaut wurde. Zellij unterstützt Sixel seit Version 0.31.0, aus derselben Quelle.
 
-![Two rows, each with a program, tmux and a terminal. In the first, tmux passes the picture on and a plot appears. In the second it does not, and the terminal stays empty.](/images/terminals-that-show-images/terminal-images-through-tmux.svg "tmux has to pass the picture on. If it does not, your terminal never gets it.")
+![Zwei Reihen mit je einem Programm, tmux und einem Terminal. In der ersten reicht tmux das Bild weiter und ein Plot erscheint. In der zweiten nicht, und das Terminal bleibt leer.](/images/terminals-that-show-images/terminal-images-through-tmux.svg "tmux muss das Bild weiterreichen. Tut es das nicht, bekommt dein Terminal es nie.")
 
 Wenn Bilder in einem Multiplexer verschwinden, teste einmal außerhalb.
 

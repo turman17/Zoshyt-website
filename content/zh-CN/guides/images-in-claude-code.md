@@ -19,7 +19,7 @@ updated: 2026-12-26
 
 如果内置功能已能满足你的需要，就不用另装工具。如果终端不在列表中、你在 iTerm2 里用 tmux，或你想让脚本生成的图片一直留在会话旁边，可以考虑以下方法。
 
-![Three terminal windows: a small plot inside the chat, a plot printed below a viewer command, and a side pane with two plots beside the chat.](/images/images-in-claude-code/three-ways-to-see-images-in-claude-code.svg "Three places for a picture: inside the chat, below a viewer command, or in a pane beside the agent.")
+![三个终端窗口。聊天中有一张小图，图片查看命令下方有一张图，聊天旁的窗格里有两张图。](/images/images-in-claude-code/three-ways-to-see-images-in-claude-code.svg "图片可以出现在三个地方：聊天里、图片查看命令下方，或智能体旁边的窗格里。")
 
 ## 方法一：运行查看器命令
 
@@ -52,7 +52,7 @@ zoshyt watch                   # 在项目的第二个窗格中运行
 
 让 Claude 生成绘图并保存为文件。绘图会出现在窗格里，最新的排在底部。按 `z` 可铺满整个窗格。
 
-![A card named plot.png in the Zoshyt pane, with a line plot that rises from 2 to 9.](/images/images-in-claude-code/new-plot-in-zoshyt-watch-pane.webp "The plot from the Python example below, in the pane a moment after the script saved it.")
+![Zoshyt 窗格中有一张名为 plot.png 的卡片，卡片里的折线从 2 上升到 9。](/images/images-in-claude-code/new-plot-in-zoshyt-watch-pane.webp "这是下方 Python 示例生成的图，脚本刚保存图片，窗格里就显示出来了。")
 
 `build/` 等文件夹经常被 git 忽略，其中的文件不会自动显示。你可以手动发布这类文件。
 

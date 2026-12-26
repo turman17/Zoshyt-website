@@ -13,7 +13,7 @@ Claude Code hat einen Plan-Modus. Drücke `Shift+Tab`, um durch die [Berechtigun
 
 Vereinbart auch, wo er anhalten und fragen soll. Wenn ein Agent ändert, wie ein Import fehlerhafte Zeilen behandelt, willst du das entscheiden, bevor der Code existiert, und nicht erst im Diff finden.
 
-![A line in three parts. Before the work: a plan. During it: the transcript and notes. After it: the diff and the tests.](/images/follow-what-your-coding-agent-does/plan-transcript-notes-diff-tests-while-an-agent-works.svg "What to look at before, during and after the work.")
+![Eine Linie in drei Teilen. Vor der Arbeit: plan. Währenddessen: transcript und notes. Danach: diff und tests.](/images/follow-what-your-coding-agent-does/plan-transcript-notes-diff-tests-while-an-agent-works.svg "Worauf du vor, während und nach der Arbeit schaust.")
 
 ## Während er arbeitet: das Transkript
 
@@ -61,7 +61,7 @@ zoshyt test pytest -q
 
 Eine Karte zeigt `✓ passed` oder `✗ failed`. Ein neuer Lauf desselben Befehls ersetzt sie. Gib deinem Agenten den [Anweisungstext](/docs/tell-your-agent/), damit er Notizen postet und Tests einpackt.
 
-![The Zoshyt pane with a note, Trying a smaller step: the loss jumps, and a test card that says passed, 3 tests.](/images/follow-what-your-coding-agent-does/agent-note-and-test-card-in-a-side-pane.webp "A note and a test card from the two commands above.")
+![Das Zoshyt-Pane mit einer Notiz, Trying a smaller step: the loss jumps, und einer Testkarte, auf der passed, 3 tests steht.](/images/follow-what-your-coding-agent-does/agent-note-and-test-card-in-a-side-pane.webp "Eine Notiz und eine Testkarte aus den beiden Befehlen oben.")
 
 Du solltest wissen, was es nicht tut. Es zeigt, was der Agent postet und speichert, nicht jede Aktion. Es ist kein Diff-Betrachter und kein Log. Notizen schreibt der Agent, also prüfe wichtige Aussagen mit git und Tests. Es läuft unter macOS und Linux, nicht unter Windows. Bilder brauchen das Protokoll Kitty graphics, und unter Linux wurde noch nicht geprüft, wie sie in einem Terminal aussehen.
 

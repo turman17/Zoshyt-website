@@ -13,7 +13,7 @@ O Claude Code tem um modo plano. Aperte `Shift+Tab` para alternar entre os [modo
 
 Combinem também onde ele deve parar e perguntar. Se um agente vai mudar como uma importação trata linhas ruins, você quer decidir isso antes de o código existir, não descobrir no diff.
 
-![A line in three parts. Before the work: a plan. During it: the transcript and notes. After it: the diff and the tests.](/images/follow-what-your-coding-agent-does/plan-transcript-notes-diff-tests-while-an-agent-works.svg "What to look at before, during and after the work.")
+![Uma linha em três partes. Antes do trabalho: plan. Durante: transcript e notes. Depois: diff e tests.](/images/follow-what-your-coding-agent-does/plan-transcript-notes-diff-tests-while-an-agent-works.svg "O que olhar antes, durante e depois do trabalho.")
 
 ## Enquanto ele trabalha: a transcrição
 
@@ -61,7 +61,7 @@ zoshyt test pytest -q
 
 Um cartão mostra `✓ passed` ou `✗ failed`. Uma nova execução do mesmo comando o substitui. Dê ao seu agente o [texto de instruções](/docs/tell-your-agent/) para ele publicar notas e envolver os testes.
 
-![The Zoshyt pane with a note, Trying a smaller step: the loss jumps, and a test card that says passed, 3 tests.](/images/follow-what-your-coding-agent-does/agent-note-and-test-card-in-a-side-pane.webp "A note and a test card from the two commands above.")
+![O painel do Zoshyt com uma nota, Trying a smaller step: the loss jumps, e um cartão de teste que diz passed, 3 tests.](/images/follow-what-your-coding-agent-does/agent-note-and-test-card-in-a-side-pane.webp "Uma nota e um cartão de teste dos dois comandos acima.")
 
 Saiba o que ele não faz. Ele mostra o que o agente publica e salva, não cada ação. Não é um visualizador de diff nem um log. As notas são escritas pelo agente, então confira afirmações importantes com git e testes. Roda no macOS e no Linux, não no Windows. Imagens precisam do protocolo Kitty graphics, e no Linux ainda não conferimos como elas aparecem no terminal.
 

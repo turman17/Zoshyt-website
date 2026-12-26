@@ -11,7 +11,7 @@ updated: 2026-12-26
 
 智能体运行测试时，会把结果写到自己的输出中。随着工作继续，结果会滚出屏幕。先前的失败已经到了很多行之前，你也可能没发现之后根本没再跑测试。
 
-![Two terminal windows. In the first, a line with a red cross has moved up out of view. In the second, a card with the red cross stays in view.](/images/test-results-beside-your-agent/failed-test-scrolls-away-card-stays.svg "In the agent’s output a failure scrolls out of view. A card in a second pane stays.")
+![两个终端窗口。第一个窗口中，带红叉的一行已向上滚出屏幕。第二个窗口中，带红叉的卡片仍然可见。](/images/test-results-beside-your-agent/failed-test-scrolls-away-card-stays.svg "智能体输出里的失败信息随滚动移出屏幕，第二个窗格里的卡片仍然可见。")
 
 有两种做法：每次改动后自己跑测试，或查看智能体的实际运行结果。
 
@@ -59,7 +59,7 @@ zoshyt test pytest -q       # 智能体运行的命令
 
 对 pytest、cargo test、go test、vitest 和 jest，失败卡片最多显示 10 个失败的测试名称，以及首次失败的最多 60 行详情。如果输出足以确认数量，也会统计测试数。`go test` 只有在加 `-v` 时才会输出通过的数量。其他命令的卡片最多显示 60 行。
 
-![A test card that says failed, 2 of 4 tests, with the names of both tests and the failed assert. Below it, the card after the next run: passed, 4 tests.](/images/test-results-beside-your-agent/pytest-result-card-failed-then-passed.webp "The card of `pytest -q` with two failed tests, and the card that replaced it after the fix.")
+![测试卡片上显示 failed 和 2 of 4 tests，并列出两个失败的测试名称及未通过的断言。下方是下一次运行的卡片，显示 passed 和 4 tests。](/images/test-results-beside-your-agent/pytest-result-card-failed-then-passed.webp "`pytest -q` 有两项测试失败时的卡片，以及修复后替换它的卡片。")
 
 按 `z` 打开完整输出。如果输出超过 1 MB，只保留开头和结尾，卡片不显示数量。
 
@@ -84,7 +84,7 @@ zoshyt test bash -c 'ruff check . && pytest -q'
 
 ## 使用时需要了解的限制
 
-- 输出会原样保存在 `.zoshyt/` 中，包括命令打印的密码或密钥。它们留在你自己的电脑上，git 会忽略该文件夹。
+- 输出会原样保存在 `.zoshyt/` 中，包括命令打印的密码或密钥。它们留在你自己的电脑上，git 会忽略该文件夹。如果忽略规则改过，或信息流已被跟踪，导致 git 能看到这些输出文件，`zoshyt test` 就不会保存卡片，并会打印警告。
 - 每份输出最多约 1 MB，合计最多 50 MB。
 - 手动运行 `zoshyt test` 时，一些工具会省略颜色，因为输出要经过 Zoshyt。
 - Zoshyt 支持 macOS 和 Linux，没有 Windows 版本。
@@ -108,7 +108,7 @@ zoshyt test bash -c 'ruff check . && pytest -q'
 
 ### 需要一直打开窗格吗？
 
-不需要。窗格关闭时 `zoshyt test` 仍然可用，下次打开窗格就能看到卡片。
+不需要。窗格关闭时 `zoshyt test` 仍然可用，下次打开窗格就能看到卡片。如果找不到卡片，请查看命令的输出中是否有警告。
 
 ### 我的代码会被发到其他地方吗？
 

@@ -19,7 +19,7 @@ flowchart LR
     D --> C
 ```
 
-![A flowchart from left to right: Order leads to the question Milk left?. Yes leads to Make drink, no leads to Buy milk and then to Make drink.](/images/mermaid-in-the-terminal/mermaid-flowchart-drawn-in-the-terminal.webp "The sample as Zoshyt draws it, in the colors of a dark terminal.")
+![왼쪽에서 오른쪽으로 이어지는 흐름도. Order에서 Milk left?로 이어진다. Yes는 Make drink로, No는 Buy milk를 거쳐 Make drink로 이어진다.](/images/mermaid-in-the-terminal/mermaid-flowchart-drawn-in-the-terminal.webp "Zoshyt가 예제를 어두운 터미널 색상으로 그린 모습입니다.")
 
 ## 방법 1. 문자로 그리기
 
@@ -67,7 +67,7 @@ flowchart LR
 EOF
 ````
 
-![A note in the Zoshyt pane with two boxes, Order and Make drink, joined by an arrow.](/images/mermaid-in-the-terminal/mermaid-diagram-in-a-zoshyt-note.webp "The note from this command: the pane shows the diagram, not its code.")
+![Zoshyt 패널의 메모에서 Order와 Make drink 상자 두 개가 화살표로 연결되어 있다.](/images/mermaid-in-the-terminal/mermaid-diagram-in-a-zoshyt-note.webp "이 명령으로 만든 메모입니다. 패널에서는 코드 대신 다이어그램이 보입니다.")
 
 `z`를 누르면 텍스트와 다이어그램이 패널 전체에 표시됩니다. 문법이 잘못된 다이어그램은 코드로 남고 이유가 한 줄로 표시됩니다.
 
@@ -77,7 +77,7 @@ EOF
 
 터미널 패널은 작으므로 다이어그램도 작게 유지하세요. 상자가 몇 개뿐인 순서도는 읽기 쉽습니다. 참여자가 많은 가로형 시퀀스 다이어그램은 글자를 읽기 어려울 정도로 작아질 수 있습니다. 큰 설계는 질문별로 다이어그램 두세 개로 나누세요. 패널이 좁으면 `flowchart TD`로 위에서 아래로 배치해 보세요. 텍스트가 길면 상자가 넓어져 전체 그림이 작아지므로 짧은 레이블이 좋습니다.
 
-![The sample flowchart from top to bottom in a narrow pane, with labels that are easy to read.](/images/mermaid-in-the-terminal/mermaid-flowchart-top-to-bottom-in-a-narrow-pane.webp "The same sample with `flowchart TD`, in a pane only 26 characters wide.")
+![좁은 패널에서 위에서 아래로 이어지는 예제 흐름도. 각 상자의 글자가 읽기 쉽다.](/images/mermaid-in-the-terminal/mermaid-flowchart-top-to-bottom-in-a-narrow-pane.webp "같은 예제에 `flowchart TD`를 사용해 너비가 26자뿐인 패널에 표시했습니다.")
 
 ## 브라우저가 더 적합한 경우
 

@@ -19,7 +19,7 @@ flowchart LR
     D --> C
 ```
 
-![A flowchart from left to right: Order leads to the question Milk left?. Yes leads to Make drink, no leads to Buy milk and then to Make drink.](/images/mermaid-in-the-terminal/mermaid-flowchart-drawn-in-the-terminal.webp "The sample as Zoshyt draws it, in the colors of a dark terminal.")
+![Блок-схема зліва направо: від Order стрілка веде до запитання Milk left?. Гілка Yes веде до Make drink, а No — до Buy milk, а звідти до Make drink.](/images/mermaid-in-the-terminal/mermaid-flowchart-drawn-in-the-terminal.webp "Приклад, відображений у Zoshyt у кольорах темного термінала.")
 
 ## Спосіб 1. Діаграма із символів
 
@@ -67,7 +67,7 @@ flowchart LR
 EOF
 ````
 
-![A note in the Zoshyt pane with two boxes, Order and Make drink, joined by an arrow.](/images/mermaid-in-the-terminal/mermaid-diagram-in-a-zoshyt-note.webp "The note from this command: the pane shows the diagram, not its code.")
+![Нотатка в панелі Zoshyt із двома блоками, Order і Make drink, зʼєднаними стрілкою.](/images/mermaid-in-the-terminal/mermaid-diagram-in-a-zoshyt-note.webp "Панель показує діаграму з нотатки, створеної цією командою, замість її коду.")
 
 Натисніть `z`, щоб розгорнути текст із діаграмою на всю панель. Некоректна діаграма залишається кодом із рядком про причину.
 
@@ -77,7 +77,7 @@ EOF
 
 Панель термінала невелика, тому й діаграми краще робити невеликими. Блок-схему з кількома блоками легко читати. Широка діаграма послідовності з багатьма учасниками може зменшитися так, що підписи важко розібрати. Розбийте великий задум на дві-три діаграми за окремими питаннями. Вузькій панелі пасує `flowchart TD`, який розташовує блоки згори вниз. Короткі підписи теж допомагають, бо довгий текст розширює кожен блок і зменшує всю діаграму.
 
-![The sample flowchart from top to bottom in a narrow pane, with labels that are easy to read.](/images/mermaid-in-the-terminal/mermaid-flowchart-top-to-bottom-in-a-narrow-pane.webp "The same sample with `flowchart TD`, in a pane only 26 characters wide.")
+![Блок-схема з прикладу йде згори вниз у вузькій панелі, а підписи легко читати.](/images/mermaid-in-the-terminal/mermaid-flowchart-top-to-bottom-in-a-narrow-pane.webp "Той самий приклад із `flowchart TD` у панелі завширшки лише 26 символів.")
 
 ## Коли краще скористатися браузером
 

@@ -10,7 +10,7 @@ updated: 2026-12-26
 Виберіть файл за своїм агентом.
 
 - **Codex** читає [`AGENTS.md`](https://learn.chatgpt.com/docs/agent-configuration/agents-md).
-- **Claude Code** читає `CLAUDE.md`, а `AGENTS.md` читає лише тоді, коли в проєкті немає `CLAUDE.md`. Якщо є обидва файли, додайте рядок `@AGENTS.md` до `CLAUDE.md`, щоб використовувати один текст ([документація Claude Code](https://code.claude.com/docs/en/memory#agents-md)).
+- **Claude Code** читає `CLAUDE.md`, тож у цьому файлі можна надійно зберігати інструкції. Нові версії також читають `AGENTS.md`, але лише якщо в поточній теці та в усіх батьківських теках немає ні `CLAUDE.md`, ні `CLAUDE.local.md`. Щоб використовувати один текст для кількох агентів, запишіть його в `AGENTS.md` і додайте рядок `@AGENTS.md` до `CLAUDE.md` ([документація Claude Code](https://code.claude.com/docs/en/memory#agents-md)).
 - Для **іншого агента** використовуйте файл, який він читає. Текст написано звичайним Markdown.
 
 Використайте потрібну частину. Перша для `zoshyt watch`, друга для блокнота.

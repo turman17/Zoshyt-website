@@ -17,7 +17,7 @@ Las terminales muestran imágenes mediante tres protocolos principales: Kitty gr
 
 Los protocolos no son intercambiables. Una herramienta que solo escribe Kitty graphics no dibuja nada útil en una terminal que solo conoce Sixel.
 
-![A program sends Kitty graphics to a terminal that knows Kitty, and a plot appears. Another sends Sixel to the same kind of terminal, and there is no picture.](/images/terminals-that-show-images/terminal-graphics-protocol-must-match.svg "The picture appears only if the program and the terminal use the same protocol.")
+![Un programa envía Kitty graphics a una terminal que entiende Kitty, y aparece un gráfico. Otro envía Sixel a una terminal del mismo tipo, y no hay imagen.](/images/terminals-that-show-images/terminal-graphics-protocol-must-match.svg "La imagen aparece solo si el programa y la terminal usan el mismo protocolo.")
 
 ## Qué terminal tiene cuál
 
@@ -59,7 +59,7 @@ Por SSH, las imágenes viajan como códigos de escape, así que las dibuja tu te
 
 tmux se sitúa entre el programa y la terminal. La documentación de kitty advierte que el protocolo puede no funcionar dentro de tmux o screen si el multiplexor no lo admite, y `kitten icat` tiene un modo de paso directo. Según Are We Sixel Yet?, tmux admite Sixel si se compila con `--enable-sixel`. Zellij admite Sixel desde la versión 0.31.0, según la misma fuente.
 
-![Two rows, each with a program, tmux and a terminal. In the first, tmux passes the picture on and a plot appears. In the second it does not, and the terminal stays empty.](/images/terminals-that-show-images/terminal-images-through-tmux.svg "tmux has to pass the picture on. If it does not, your terminal never gets it.")
+![Dos filas, cada una con un programa, tmux y una terminal. En la primera, tmux deja pasar la imagen y aparece un gráfico. En la segunda no, y la terminal queda vacía.](/images/terminals-that-show-images/terminal-images-through-tmux.svg "tmux tiene que dejar pasar la imagen. Si no lo hace, tu terminal nunca la recibe.")
 
 Si las imágenes desaparecen dentro de un multiplexor, prueba una vez fuera de él.
 

@@ -19,7 +19,7 @@ flowchart LR
     D --> C
 ```
 
-![A flowchart from left to right: Order leads to the question Milk left?. Yes leads to Make drink, no leads to Buy milk and then to Make drink.](/images/mermaid-in-the-terminal/mermaid-flowchart-drawn-in-the-terminal.webp "The sample as Zoshyt draws it, in the colors of a dark terminal.")
+![Un diagrama de flujo de izquierda a derecha: Order lleva a la pregunta Milk left?. Yes lleva a Make drink, no lleva a Buy milk y luego a Make drink.](/images/mermaid-in-the-terminal/mermaid-flowchart-drawn-in-the-terminal.webp "El ejemplo tal como lo dibuja Zoshyt, con los colores de una terminal oscura.")
 
 ## Forma 1: dibujarlo con caracteres
 
@@ -67,7 +67,7 @@ flowchart LR
 EOF
 ````
 
-![A note in the Zoshyt pane with two boxes, Order and Make drink, joined by an arrow.](/images/mermaid-in-the-terminal/mermaid-diagram-in-a-zoshyt-note.webp "The note from this command: the pane shows the diagram, not its code.")
+![Una nota en el panel de Zoshyt con dos cajas, Order y Make drink, unidas por una flecha.](/images/mermaid-in-the-terminal/mermaid-diagram-in-a-zoshyt-note.webp "La nota de este comando: el panel muestra el diagrama, no su código.")
 
 Pulsa `z` para ver el texto con su diagrama en todo el panel. Un diagrama roto se queda como código, con una línea que dice por qué.
 
@@ -77,7 +77,7 @@ Los tipos comprobados son diagrama de flujo, de secuencia, de clases, de estados
 
 Un panel de terminal es pequeño, así que haz diagramas pequeños. Un diagrama de flujo con pocas cajas se lee bien. Una secuencia ancha con muchos participantes puede encogerse hasta que las etiquetas cuesten de leer. Divide un diseño grande en dos o tres diagramas, uno por pregunta. Prueba `flowchart TD` para una disposición de arriba abajo cuando tu panel sea estrecho. Las etiquetas cortas también ayudan, porque el texto largo ensancha cada caja y reduce toda la imagen.
 
-![The sample flowchart from top to bottom in a narrow pane, with labels that are easy to read.](/images/mermaid-in-the-terminal/mermaid-flowchart-top-to-bottom-in-a-narrow-pane.webp "The same sample with `flowchart TD`, in a pane only 26 characters wide.")
+![El diagrama de flujo de ejemplo de arriba abajo en un panel estrecho, con etiquetas fáciles de leer.](/images/mermaid-in-the-terminal/mermaid-flowchart-top-to-bottom-in-a-narrow-pane.webp "El mismo ejemplo con `flowchart TD`, en un panel de solo 26 caracteres de ancho.")
 
 ## Cuándo es mejor un navegador
 

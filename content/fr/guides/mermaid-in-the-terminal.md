@@ -19,7 +19,7 @@ flowchart LR
     D --> C
 ```
 
-![A flowchart from left to right: Order leads to the question Milk left?. Yes leads to Make drink, no leads to Buy milk and then to Make drink.](/images/mermaid-in-the-terminal/mermaid-flowchart-drawn-in-the-terminal.webp "The sample as Zoshyt draws it, in the colors of a dark terminal.")
+![Un organigramme de gauche à droite : Order mène à la question Milk left?. Yes mène à Make drink, no mène à Buy milk puis à Make drink.](/images/mermaid-in-the-terminal/mermaid-flowchart-drawn-in-the-terminal.webp "L’exemple tel que Zoshyt le dessine, aux couleurs d’un terminal sombre.")
 
 ## Méthode 1 : le dessiner avec des caractères
 
@@ -67,7 +67,7 @@ flowchart LR
 EOF
 ````
 
-![A note in the Zoshyt pane with two boxes, Order and Make drink, joined by an arrow.](/images/mermaid-in-the-terminal/mermaid-diagram-in-a-zoshyt-note.webp "The note from this command: the pane shows the diagram, not its code.")
+![Une note dans le volet Zoshyt avec deux boîtes, Order et Make drink, reliées par une flèche.](/images/mermaid-in-the-terminal/mermaid-diagram-in-a-zoshyt-note.webp "La note issue de cette commande : le volet affiche le diagramme, pas son code.")
 
 Appuyez sur `z` pour voir le texte et son diagramme sur tout le volet. Un diagramme cassé reste du code, avec une ligne qui dit pourquoi.
 
@@ -77,7 +77,7 @@ Les types vérifiés sont organigramme, séquence, classes, états, ER, Gantt et
 
 Un volet de terminal est petit, faites donc de petits diagrammes. Un organigramme de quelques boîtes se lit bien. Une large séquence avec beaucoup de participants peut rétrécir jusqu'à rendre les libellés difficiles à lire. Divisez une grande conception en deux ou trois diagrammes, un par question. Essayez `flowchart TD` pour une disposition de haut en bas quand votre volet est étroit. Des libellés courts aident aussi, car un long texte élargit chaque boîte et rapetisse toute l'image.
 
-![The sample flowchart from top to bottom in a narrow pane, with labels that are easy to read.](/images/mermaid-in-the-terminal/mermaid-flowchart-top-to-bottom-in-a-narrow-pane.webp "The same sample with `flowchart TD`, in a pane only 26 characters wide.")
+![L’organigramme d’exemple de haut en bas dans un volet étroit, avec des étiquettes faciles à lire.](/images/mermaid-in-the-terminal/mermaid-flowchart-top-to-bottom-in-a-narrow-pane.webp "Le même exemple avec `flowchart TD`, dans un volet de seulement 26 caractères de large.")
 
 ## Quand un navigateur est préférable
 

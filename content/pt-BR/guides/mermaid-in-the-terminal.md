@@ -19,7 +19,7 @@ flowchart LR
     D --> C
 ```
 
-![A flowchart from left to right: Order leads to the question Milk left?. Yes leads to Make drink, no leads to Buy milk and then to Make drink.](/images/mermaid-in-the-terminal/mermaid-flowchart-drawn-in-the-terminal.webp "The sample as Zoshyt draws it, in the colors of a dark terminal.")
+![Um fluxograma da esquerda para a direita: Order leva à pergunta Milk left?. Yes leva a Make drink, no leva a Buy milk e depois a Make drink.](/images/mermaid-in-the-terminal/mermaid-flowchart-drawn-in-the-terminal.webp "O exemplo como o Zoshyt o desenha, com as cores de um terminal escuro.")
 
 ## Caminho 1: desenhar com caracteres
 
@@ -67,7 +67,7 @@ flowchart LR
 EOF
 ````
 
-![A note in the Zoshyt pane with two boxes, Order and Make drink, joined by an arrow.](/images/mermaid-in-the-terminal/mermaid-diagram-in-a-zoshyt-note.webp "The note from this command: the pane shows the diagram, not its code.")
+![Uma nota no painel do Zoshyt com duas caixas, Order e Make drink, ligadas por uma seta.](/images/mermaid-in-the-terminal/mermaid-diagram-in-a-zoshyt-note.webp "A nota deste comando: o painel mostra o diagrama, não o código.")
 
 Aperte `z` para ver o texto com o diagrama no painel inteiro. Um diagrama quebrado continua como código, com uma linha que diz o motivo.
 
@@ -77,7 +77,7 @@ Os tipos verificados são fluxograma, sequência, classes, estados, ER, Gantt e 
 
 Um painel de terminal é pequeno, então faça diagramas pequenos. Um fluxograma com poucas caixas se lê bem. Uma sequência larga com muitos participantes pode encolher até os rótulos ficarem difíceis de ler. Divida um design grande em dois ou três diagramas, um por pergunta. Experimente `flowchart TD` para um layout de cima para baixo quando o painel for estreito. Rótulos curtos também ajudam, porque texto longo alarga todas as caixas e diminui a imagem inteira.
 
-![The sample flowchart from top to bottom in a narrow pane, with labels that are easy to read.](/images/mermaid-in-the-terminal/mermaid-flowchart-top-to-bottom-in-a-narrow-pane.webp "The same sample with `flowchart TD`, in a pane only 26 characters wide.")
+![O fluxograma de exemplo de cima para baixo em um painel estreito, com rótulos fáceis de ler.](/images/mermaid-in-the-terminal/mermaid-flowchart-top-to-bottom-in-a-narrow-pane.webp "O mesmo exemplo com `flowchart TD`, em um painel com apenas 26 caracteres de largura.")
 
 ## Quando o navegador é melhor
 

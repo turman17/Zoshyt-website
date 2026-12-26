@@ -15,12 +15,16 @@ Um script roda do começo toda vez, e o gráfico é um arquivo que você precisa
 
 Você precisa de macOS ou Linux, um terminal com o protocolo Kitty graphics e o [Zoshyt](/docs/install/).
 
+Comece em uma pasta nova e vazia:
+
 ```sh
+uv init shop
+cd shop
 uv add --dev ipykernel pandas matplotlib
 zoshyt open shop.ipynb
 ```
 
-Execute o segundo comando em um painel ao lado do Claude Code. Depois adicione o [texto do notebook](/docs/tell-your-agent/) às instruções do projeto, com `shop.ipynb` como nome do arquivo.
+Execute o último comando em um painel ao lado do Claude Code, na mesma pasta. Depois adicione o [texto do notebook](/docs/tell-your-agent/) às instruções do projeto, com `shop.ipynb` como nome do arquivo.
 
 ## O exemplo
 
@@ -37,7 +41,6 @@ sales = pd.DataFrame({
     "temperature": [12, 15, 19, 23, 18, 26, 21],
     "iced": [34, 61, 95, 128, 90, 160, 111],
 })
-sales.to_csv("sales.csv", index=False)
 sales
 EOF
 ```
@@ -54,7 +57,7 @@ EOF
 
 A correlação é 0.998, porque os dados foram inventados para parecer arrumados. Vendas reais têm mais ruído.
 
-![Two notebook cells in the Zoshyt pane: a table with seven days, temperatures and iced drink sales, and the number 0.998.](/images/data-analysis-with-claude-code/pandas-table-and-correlation-in-the-terminal.webp "Cells 1 and 2 in the pane. After `c`, the `--about` texts stand in place of the code.")
+![Duas células de notebook no painel do Zoshyt: uma tabela com sete dias, temperaturas e vendas de bebidas geladas, e o número 0.998.](/images/data-analysis-with-claude-code/pandas-table-and-correlation-in-the-terminal.webp "As células 1 e 2 no painel. Depois de `c`, os textos de `--about` ficam no lugar do código.")
 
 ### Célula 3: um gráfico
 
@@ -76,7 +79,7 @@ EOF
 
 Isto imprimiu `8.8 more iced drinks per degree`, e o gráfico aparece no painel. Aperte `z` para vê-lo grande. O agente também pode abrir a imagem:
 
-![A notebook cell with a scatter plot of iced drinks against temperature. A straight line runs close to all seven points, from 34 drinks at 12 °C to 160 at 26 °C.](/images/data-analysis-with-claude-code/matplotlib-plot-in-the-terminal.webp "Cell 3 in the pane: the seven days, the fitted line and the printed result.")
+![Uma célula de notebook com um gráfico de dispersão das bebidas geladas em função da temperatura. Uma linha reta passa perto dos sete pontos, de 34 bebidas a 12 °C até 160 a 26 °C.](/images/data-analysis-with-claude-code/matplotlib-plot-in-the-terminal.webp "A célula 3 no painel: os sete dias, a linha ajustada e o resultado impresso.")
 
 ```sh
 zoshyt show shop.ipynb 3
@@ -95,7 +98,7 @@ Sete dias de um único café provam pouco. Uma correlação também não mostra 
 
 ## Privacidade
 
-O notebook roda no seu computador. O Claude Code é um serviço de IA, então o que o agente lê, incluindo a saída das células, vai para o provedor que você usa. As explicações com `c` enviam só código, nunca saídas. Inicie com `--no-ai` para desligá-las. Não dê a um agente dados que você não pode compartilhar.
+O notebook roda no seu computador. O Claude Code é um serviço de IA, então o que o agente lê, incluindo a saída das células, vai para o provedor que você usa. As explicações, que são ligadas com `c`, enviam o código das células, nunca as saídas. Inicie com `--no-ai` para desligá-las. Não dê a um agente dados que você não pode compartilhar.
 
 ## Outras formas
 

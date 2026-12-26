@@ -11,7 +11,7 @@ updated: 2026-12-26
 
 エージェントは自身の出力欄でテストを実行します。作業が続くとテスト結果が流れていきます。前の失敗は何行も上にあり、そのあとテストを再実行していないことにも気づかない場合があります。
 
-![Two terminal windows. In the first, a line with a red cross has moved up out of view. In the second, a card with the red cross stays in view.](/images/test-results-beside-your-agent/failed-test-scrolls-away-card-stays.svg "In the agent’s output a failure scrolls out of view. A card in a second pane stays.")
+![2 つのターミナルウィンドウ。1 つ目では赤い × の行が上に流れて画面から消えている。2 つ目では赤い × のカードが画面に残っている。](/images/test-results-beside-your-agent/failed-test-scrolls-away-card-stays.svg "エージェントの出力では失敗の行がスクロールで見えなくなります。別ペインのカードは画面に残ります。")
 
 変更のたびに自分でテストを実行する方法と、エージェントが実行したテストを確認する方法があります。
 
@@ -59,7 +59,7 @@ zoshyt test pytest -q       # エージェントが実行するコマンド
 
 pytest、cargo test、go test、vitest、jest の場合、失敗カードには失敗したテスト名が最大 10 件、最初の失敗の内容が最大 60 行表示されます。出力から確実に分かる場合は件数も表示します。`go test` が成功件数を出力するのは `-v` を指定したときだけです。ほかのコマンドでは最大 60 行を表示します。
 
-![A test card that says failed, 2 of 4 tests, with the names of both tests and the failed assert. Below it, the card after the next run: passed, 4 tests.](/images/test-results-beside-your-agent/pytest-result-card-failed-then-passed.webp "The card of `pytest -q` with two failed tests, and the card that replaced it after the fix.")
+![テストカードに failed と 2 of 4 tests、失敗した 2 件のテスト名と失敗したアサーションが表示されている。その下には次の実行のカードがあり、passed と 4 tests と表示されている。](/images/test-results-beside-your-agent/pytest-result-card-failed-then-passed.webp "`pytest -q` で 2 件のテストが失敗したときのカードと、修正後に入れ替わったカードです。")
 
 `z` を押すと出力全体を開けます。1 MB を超える出力は先頭と末尾だけが保存され、カードに件数は表示されません。
 
@@ -84,7 +84,7 @@ zoshyt test bash -c 'ruff check . && pytest -q'
 
 ## 利用上の注意
 
-- 出力は `.zoshyt/` にそのまま保存されます。コマンドが出力したパスワードやキーも含まれます。ファイルは手元のコンピューターに残り、このディレクトリは git の無視対象になります。
+- 出力は `.zoshyt/` にそのまま保存されます。コマンドが出力したパスワードやキーも含まれます。ファイルは手元のコンピューターに残り、このディレクトリは git の無視対象になります。無視設定の変更やフィードがすでに追跡されていることなどで git が出力ファイルを認識できる場合、`zoshyt test` はカードを保存せず、警告を出力します。
 - 出力一件につき約 1 MB まで、全体で 50 MB まで保存します。
 - 手元で `zoshyt test` を実行すると、出力が Zoshyt を経由するため、一部のツールは色を出力しません。
 - Zoshyt は macOS と Linux で動作します。Windows 版はありません。
@@ -108,7 +108,7 @@ zoshyt test bash -c 'ruff check . && pytest -q'
 
 ### ペインは開いておく必要がありますか？
 
-いいえ。`zoshyt test` はペインを閉じた状態でも動作し、次にペインを開けばカードを確認できます。
+いいえ。`zoshyt test` はペインを閉じた状態でも動作し、次にペインを開けばカードを確認できます。カードが見当たらない場合は、コマンドの出力に警告がないか確認してください。
 
 ### コードはどこかに送信されますか？
 

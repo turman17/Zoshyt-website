@@ -17,7 +17,7 @@ updated: 2026-12-26
 
 프로토콜은 서로 호환되지 않습니다. Kitty graphics만 출력하는 도구는 Sixel만 지원하는 터미널에서 이미지를 표시할 수 없습니다.
 
-![A program sends Kitty graphics to a terminal that knows Kitty, and a plot appears. Another sends Sixel to the same kind of terminal, and there is no picture.](/images/terminals-that-show-images/terminal-graphics-protocol-must-match.svg "The picture appears only if the program and the terminal use the same protocol.")
+![프로그램이 Kitty 그래픽을 지원하는 터미널에 Kitty 그래픽을 보내면 그래프가 나타난다. 다른 프로그램이 같은 종류의 터미널에 Sixel을 보내면 이미지가 나타나지 않는다.](/images/terminals-that-show-images/terminal-graphics-protocol-must-match.svg "프로그램과 터미널이 같은 프로토콜을 사용할 때만 이미지가 표시됩니다.")
 
 ## 터미널별 프로토콜 지원
 
@@ -59,7 +59,7 @@ SSH에서는 이스케이프 시퀀스로 이미지를 전송하고 로컬 터�
 
 tmux는 프로그램과 터미널 사이에 있습니다. kitty 문서에 따르면 tmux나 screen이 프로토콜을 지원하지 않으면 작동하지 않을 수 있습니다. `kitten icat`은 패스스루 모드를 지원합니다. Are We Sixel Yet?에 따르면 tmux는 `--enable-sixel` 옵션으로 빌드했을 때 Sixel을 지원합니다. 같은 출처에 따르면 Zellij는 0.31.0부터 Sixel을 지원합니다.
 
-![Two rows, each with a program, tmux and a terminal. In the first, tmux passes the picture on and a plot appears. In the second it does not, and the terminal stays empty.](/images/terminals-that-show-images/terminal-images-through-tmux.svg "tmux has to pass the picture on. If it does not, your terminal never gets it.")
+![두 줄에 각각 프로그램, tmux, 터미널이 있다. 첫 번째 줄에서는 tmux가 이미지를 전달해 그래프가 나타난다. 두 번째 줄에서는 전달되지 않아 터미널이 빈 상태로 남는다.](/images/terminals-that-show-images/terminal-images-through-tmux.svg "tmux가 이미지를 전달해야 터미널에서 이미지가 보입니다.")
 
 멀티플렉서 안에서 이미지가 사라지면 밖에서 한 번 시험해 보세요.
 

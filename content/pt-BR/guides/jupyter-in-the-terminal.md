@@ -47,11 +47,11 @@ print("hello")
 EOF
 ```
 
-![A notebook cell in the Zoshyt pane: Python code that makes a table with pandas, and the table with seven rows below it.](/images/jupyter-in-the-terminal/jupyter-notebook-in-the-terminal.webp "A cell and its output in the pane, from the data analysis example.")
+![Uma célula de notebook no painel do Zoshyt: código Python que cria uma tabela com pandas e, abaixo, a tabela com sete linhas.](/images/jupyter-in-the-terminal/jupyter-notebook-in-the-terminal.webp "Uma célula e sua saída no painel, do exemplo de análise de dados.")
 
 Você e o agente compartilham um kernel Python. Dá para executar uma célula com `r`, mas não editar células dentro do painel. Ele só roda kernels Python, no macOS e no Linux. Desenha gráficos em terminais com o protocolo Kitty graphics. Não tem widgets nem saída HTML ou LaTeX.
 
-![The agent and the Zoshyt pane both point to one kernel, and the kernel points to the file notes.ipynb.](/images/jupyter-in-the-terminal/agent-and-notebook-share-one-python-kernel.svg "The agent and you use the same kernel, so you see the same variables. Outputs are saved in the notebook file.")
+![O agente e o painel do Zoshyt apontam para o mesmo kernel, e o kernel aponta para o arquivo notes.ipynb.](/images/jupyter-in-the-terminal/agent-and-notebook-share-one-python-kernel.svg "Você e o agente usam o mesmo kernel, então veem as mesmas variáveis. As saídas são salvas no arquivo do notebook.")
 
 Escolha-o se você quer ver o que um agente faz em um notebook. Todas as teclas estão em [o notebook ao vivo](/docs/notebook/).
 
@@ -70,7 +70,7 @@ O nbtui é um visualizador que desenha gráficos no kitty. O repositório está 
 
 Se o seu código está em um servidor, uma ferramenta de terminal poupa o redirecionamento de porta que um navegador exige. Instale a ferramenta no servidor, junto do seu ambiente Python. As imagens viajam como gráficos de terminal, então é o seu terminal local que precisa aceitá-los.
 
-![A server holds the notebook and the kernel. Data goes over SSH to a terminal, which shows a plot.](/images/jupyter-in-the-terminal/jupyter-over-ssh-terminal-draws-the-plot.svg "The notebook and its kernel stay on the server. Your own terminal draws the plot.")
+![Um servidor guarda o notebook e o kernel. Os dados vão por SSH até um terminal, que mostra um gráfico.](/images/jupyter-in-the-terminal/jupyter-over-ssh-terminal-draws-the-plot.svg "O notebook e o kernel ficam no servidor. O seu próprio terminal desenha o gráfico.")
 
 Dentro do tmux, o suporte a imagens depende da ferramenta e da sua configuração do tmux. O README do netbook lista o tmux como funcionando com configuração.
 
