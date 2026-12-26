@@ -1,6 +1,6 @@
-/** The site's address. An own domain is a change of these two lines (BASE_PATH = '' at a domain's root). */
-export const ORIGIN = 'https://turman17.github.io';
-export const BASE_PATH = '/Zoshyt-website';
+/** The site's address. BASE_PATH is the folder it is in, '' at the root of a domain. */
+export const ORIGIN = 'https://zoshyt.dev';
+export const BASE_PATH = '';
 
 export const SITE_URL = `${ORIGIN}${BASE_PATH}/`;
 export const SITE_NAME = 'Zoshyt';

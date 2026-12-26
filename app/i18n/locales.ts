@@ -38,7 +38,7 @@ export function localePath(locale: Locale, path: string): string {
   return locale === DEFAULT_LOCALE ? path : `${locale}/${path}`;
 }
 
-/** Link for the browser: 'de' + '/docs/install/#remove' → '/Zoshyt-website/de/docs/install/#remove'. */
+/** Link for the browser: 'de' + '/docs/install/#remove' → '/de/docs/install/#remove'. */
 export function localeHref(locale: Locale, href: string): string {
   return `${BASE_PATH}/${localePath(locale, href.slice(1))}`;
 }

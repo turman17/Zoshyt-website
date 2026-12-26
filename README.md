@@ -4,7 +4,7 @@ The site of [zoshyt](https://github.com/turman17/zoshyt): 13 pages in 9 language
 
 ```sh
 npm ci
-npm run dev          # http://localhost:3000/Zoshyt-website/
+npm run dev          # http://localhost:3000/
 scripts/verify.sh    # types, build, tests; needs Google Chrome and Node 22.18+
 npm start            # serves the built out/ on PORT, or 3005
 ```
