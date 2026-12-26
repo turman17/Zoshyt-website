@@ -135,7 +135,7 @@
         },
         {
           "name": "Explanations",
-          "text": "Off until you press c. While they are on, the code of notebook cells goes to Claude, also of new and changed ones. --no-ai turns this off for good."
+          "text": "Off until you press c. While they are on, the code of notebook cells goes to Claude, also of new and changed ones. Open with --no-ai to keep them off."
         },
         {
           "name": "Source",
