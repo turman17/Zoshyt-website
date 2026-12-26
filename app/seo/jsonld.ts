@@ -1,4 +1,5 @@
 import { getArticle, getSite, inlineText, questionsOf } from '@/app/content';
+import { imageUrls } from '@/app/content/images';
 import { pagesOf, type Page } from '@/app/content/pages';
 import { localeUrl, type Locale } from '@/app/i18n/locales';
 import { BASE_PATH, FILM, LICENSE_URL, ORIGIN, RELEASES_URL, REPO_URL, SITE_NAME, SITE_URL } from '@/app/site';
@@ -88,7 +89,7 @@ export function pageNodes(locale: Locale, page: Page): Node[] {
       headline: article.h1,
       ...common,
       mainEntityOfPage: url,
-      image: ogImageUrl(locale, page),
+      image: [ogImageUrl(locale, page), ...imageUrls(article).slice(0, 1)],
       author: ORGANIZATION,
       publisher: ORGANIZATION,
       about: { '@type': 'SoftwareApplication', '@id': APP_ID, name: SITE_NAME, url: SITE_URL },

@@ -5,7 +5,9 @@ import { PAGES, markdownPath, pagesOf, type Page } from './pages.ts';
 
 /** The Markdown versions of the pages and the llms files, written into out/ by scripts/write-text.mjs. */
 
-const absolute = (text: string, locale: Locale) => text.replace(/\]\(\/([^)]*)\)/g, (_, path) => `](${localeUrl(locale, path)})`);
+/** Pictures are the same for all languages, so their addresses have none. */
+const absolute = (text: string, locale: Locale) =>
+  text.replace(/\]\(\/([^)]*)\)/g, (_, path) => `](${path.startsWith('images/') ? `${SITE_URL}${path}` : localeUrl(locale, path)})`);
 const code = (text: string, lang = 'sh') => {
   const fence = text.includes('```') ? '````' : '```';
   return `${fence}${lang}\n${text}\n${fence}`;
