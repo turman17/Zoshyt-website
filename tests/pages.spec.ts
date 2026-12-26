@@ -2,6 +2,7 @@ import { existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { expect, test as base, type Page as Tab } from '@playwright/test';
 import { getArticle, getSite, inlineText } from '../app/content';
+import { imageUrls } from '../app/content/images';
 import { markdownPath, pageName } from '../app/content/pages';
 import { languageAlternates, localeUrl } from '../app/i18n/locales';
 import { BASE_PATH, SITE_URL } from '../app/site';
@@ -61,6 +62,12 @@ for (const { page: p, locale, rel } of SITE_PAGES) {
         jsonLd: [...document.querySelectorAll('script[type="application/ld+json"]')].map((s) => s.textContent ?? ''),
         hrefs: attrs('a[href]', 'href').flat() as string[],
         images: attrs('img, video', 'src', 'alt', 'width', 'height', 'aria-label'),
+        figures: [...document.querySelectorAll('figure')].map((f) => ({
+          src: f.querySelector('img')?.src,
+          alt: f.querySelector('img')?.alt.trim(),
+          caption: f.querySelector('figcaption')?.textContent?.trim(),
+          width: f.getBoundingClientRect().right,
+        })),
         overflow: document.documentElement.scrollWidth - innerWidth,
         text: (document.querySelector('main')?.textContent ?? '').replace(/\s+/g, ' '),
       };
@@ -100,6 +107,17 @@ for (const { page: p, locale, rel } of SITE_PAGES) {
       expect(existsSync(join(OUT, outFile(path))), `link ${href}`).toBe(true);
       if (id) expect(hasId(outFile(path), decodeURIComponent(id)), `target of ${href}`).toBe(true);
     }
+    const article = p.kind === 'home' ? null : getArticle(locale, p);
+    const pictures = article ? imageUrls(article) : [];
+    expect(seen.figures.map((f) => f.src && SITE_URL + f.src.slice(baseURL!.length))).toEqual(pictures);
+    for (const f of seen.figures) {
+      expect(f.alt, `text for ${f.src}`).toBeTruthy();
+      expect(f.caption, `caption of ${f.src}`).toBeTruthy();
+      expect(f.width, `${f.src} fits`).toBeLessThanOrEqual(360);
+    }
+    const tech = nodes.find((n) => n['@type'] === 'TechArticle');
+    if (tech) expect(tech.image).toEqual([seen.ogImage, ...pictures.slice(0, 1)]);
+
     for (const [src, alt, width, height, label] of seen.images) {
       expect(alt ?? label, `text for ${src}`).not.toBeNull();
       expect(width && height, `size of ${src}`).toBeTruthy();

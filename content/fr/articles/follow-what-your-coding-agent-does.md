@@ -13,6 +13,8 @@ Claude Code a un mode plan. Appuyez sur `Shift+Tab` pour parcourir les [modes de
 
 Convenez aussi des endroits où il doit s'arrêter et demander. Si un agent change la façon dont un import traite les lignes invalides, vous voulez en décider avant que le code existe, pas le découvrir dans le diff.
 
+![A line in three parts. Before the work: a plan. During it: the transcript and notes. After it: the diff and the tests.](/images/follow-what-your-coding-agent-does/plan-transcript-notes-diff-tests-while-an-agent-works.svg "What to look at before, during and after the work.")
+
 ## Pendant qu'il travaille : la transcription
 
 Dans Claude Code, `Ctrl+O` ouvre la [visionneuse de transcription](https://code.claude.com/docs/en/interactive-mode), avec le détail de l'usage des outils. Utilisez-la pour savoir exactement quelle commande a été exécutée.
@@ -58,6 +60,8 @@ zoshyt test pytest -q
 ```
 
 Une carte affiche `✓ passed` ou `✗ failed`. Une nouvelle exécution de la même commande la remplace. Donnez à votre agent le [texte d'instructions](/docs/tell-your-agent/) pour qu'il publie des notes et enveloppe les tests.
+
+![The Zoshyt pane with a note, Trying a smaller step: the loss jumps, and a test card that says passed, 3 tests.](/images/follow-what-your-coding-agent-does/agent-note-and-test-card-in-a-side-pane.webp "A note and a test card from the two commands above.")
 
 Sachez ce qu'il ne fait pas. Il montre ce que l'agent publie et enregistre, pas chaque action. Ce n'est ni une visionneuse de diff ni un journal. Les notes sont écrites par l'agent, vérifiez donc les affirmations importantes avec git et les tests. Il fonctionne sous macOS et Linux, pas Windows. Les images demandent le protocole Kitty graphics, et sous Linux leur affichage dans un terminal n'a pas encore été vérifié.
 

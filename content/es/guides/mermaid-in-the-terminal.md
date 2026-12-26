@@ -19,6 +19,8 @@ flowchart LR
     D --> C
 ```
 
+![A flowchart from left to right: Order leads to the question Milk left?. Yes leads to Make drink, no leads to Buy milk and then to Make drink.](/images/mermaid-in-the-terminal/mermaid-flowchart-drawn-in-the-terminal.webp "The sample as Zoshyt draws it, in the colors of a dark terminal.")
+
 ## Forma 1: dibujarlo con caracteres
 
 [mermaid-ascii](https://github.com/AlexanderGrooff/mermaid-ascii) dibuja los diagramas con caracteres de cajas.
@@ -65,6 +67,8 @@ flowchart LR
 EOF
 ````
 
+![A note in the Zoshyt pane with two boxes, Order and Make drink, joined by an arrow.](/images/mermaid-in-the-terminal/mermaid-diagram-in-a-zoshyt-note.webp "The note from this command: the pane shows the diagram, not its code.")
+
 Pulsa `z` para ver el texto con su diagrama en todo el panel. Un diagrama roto se queda como código, con una línea que dice por qué.
 
 Los tipos comprobados son diagrama de flujo, de secuencia, de clases, de estados, ER, Gantt y mapa mental. Necesitas una terminal con el protocolo de Kitty graphics, como Ghostty, kitty o WezTerm. Sin imágenes, los diagramas se quedan como código. En Linux necesitas además una fuente común como DejaVu Sans, y allí todavía no hemos comprobado cómo se ven las imágenes en una terminal. No hay versión para Windows.
@@ -72,6 +76,8 @@ Los tipos comprobados son diagrama de flujo, de secuencia, de clases, de estados
 ## Qué tamaño de diagrama funciona
 
 Un panel de terminal es pequeño, así que haz diagramas pequeños. Un diagrama de flujo con pocas cajas se lee bien. Una secuencia ancha con muchos participantes puede encogerse hasta que las etiquetas cuesten de leer. Divide un diseño grande en dos o tres diagramas, uno por pregunta. Prueba `flowchart TD` para una disposición de arriba abajo cuando tu panel sea estrecho. Las etiquetas cortas también ayudan, porque el texto largo ensancha cada caja y reduce toda la imagen.
+
+![The sample flowchart from top to bottom in a narrow pane, with labels that are easy to read.](/images/mermaid-in-the-terminal/mermaid-flowchart-top-to-bottom-in-a-narrow-pane.webp "The same sample with `flowchart TD`, in a pane only 26 characters wide.")
 
 ## Cuándo es mejor un navegador
 

@@ -13,6 +13,8 @@ Claude Code has a plan mode. Press `Shift+Tab` to cycle [permission modes](https
 
 Agree also on where it should stop and ask. If an agent changes how an import treats bad rows, you want to decide that before the code exists, not find it in the diff.
 
+![A line in three parts. Before the work: a plan. During it: the transcript and notes. After it: the diff and the tests.](/images/follow-what-your-coding-agent-does/plan-transcript-notes-diff-tests-while-an-agent-works.svg "What to look at before, during and after the work.")
+
 ## While it works: the transcript
 
 In Claude Code, `Ctrl+O` opens the [transcript viewer](https://code.claude.com/docs/en/interactive-mode), with detailed tool use. Use it when you want to know exactly which command ran.
@@ -58,6 +60,8 @@ zoshyt test pytest -q
 ```
 
 A card shows `✓ passed` or `✗ failed`. A new run of the same command replaces it. Give your agent the [instructions text](/docs/tell-your-agent/) so it posts notes and wraps tests.
+
+![The Zoshyt pane with a note, Trying a smaller step: the loss jumps, and a test card that says passed, 3 tests.](/images/follow-what-your-coding-agent-does/agent-note-and-test-card-in-a-side-pane.webp "A note and a test card from the two commands above.")
 
 Know what it does not do. It shows what the agent posts and saves, not every action. It is not a diff viewer and not a log. Notes are written by the agent, so check important claims against git and tests. It runs on macOS and Linux, not Windows. Pictures need the Kitty graphics protocol, and on Linux nobody has looked at them in a terminal yet.
 

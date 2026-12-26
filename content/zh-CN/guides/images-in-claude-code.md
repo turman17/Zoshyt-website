@@ -19,6 +19,8 @@ updated: 2026-12-26
 
 如果内置功能已能满足你的需要，就不用另装工具。如果终端不在列表中、你在 iTerm2 里用 tmux，或你想让脚本生成的图片一直留在会话旁边，可以考虑以下方法。
 
+![Three terminal windows: a small plot inside the chat, a plot printed below a viewer command, and a side pane with two plots beside the chat.](/images/images-in-claude-code/three-ways-to-see-images-in-claude-code.svg "Three places for a picture: inside the chat, below a viewer command, or in a pane beside the agent.")
+
 ## 方法一：运行查看器命令
 
 终端图片查看器会在 shell 提示符处显示图片。请到另一个窗格运行查看器，避开智能体的聊天输入框。
@@ -49,6 +51,8 @@ zoshyt watch                   # 在项目的第二个窗格中运行
 ```
 
 让 Claude 生成绘图并保存为文件。绘图会出现在窗格里，最新的排在底部。按 `z` 可铺满整个窗格。
+
+![A card named plot.png in the Zoshyt pane, with a line plot that rises from 2 to 9.](/images/images-in-claude-code/new-plot-in-zoshyt-watch-pane.webp "The plot from the Python example below, in the pane a moment after the script saved it.")
 
 `build/` 等文件夹经常被 git 忽略，其中的文件不会自动显示。你可以手动发布这类文件。
 

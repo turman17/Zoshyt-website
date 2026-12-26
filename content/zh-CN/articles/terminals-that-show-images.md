@@ -17,6 +17,8 @@ updated: 2026-12-26
 
 这几种协议不能互换。只输出 Kitty graphics 的工具，在只支持 Sixel 的终端里无法正常显示图片。
 
+![A program sends Kitty graphics to a terminal that knows Kitty, and a plot appears. Another sends Sixel to the same kind of terminal, and there is no picture.](/images/terminals-that-show-images/terminal-graphics-protocol-must-match.svg "The picture appears only if the program and the terminal use the same protocol.")
+
 ## 各终端支持的协议
 
 | 终端 | Kitty graphics | Sixel | iTerm2 图片 |
@@ -56,6 +58,8 @@ viu photo.png                # 自动选择显示方式
 通过 SSH 时，图片会以转义序列传输，由本地终端渲染。远程机器只需安装能输出这些序列的程序。
 
 tmux 处在程序和终端之间。kitty 的文档指出，tmux 或 screen 如果不支持该协议，图片可能无法显示。`kitten icat` 有直通模式。根据 Are We Sixel Yet?，用 `--enable-sixel` 构建的 tmux 支持 Sixel。该网站也注明，Zellij 从 0.31.0 版起支持 Sixel。
+
+![Two rows, each with a program, tmux and a terminal. In the first, tmux passes the picture on and a plot appears. In the second it does not, and the terminal stays empty.](/images/terminals-that-show-images/terminal-images-through-tmux.svg "tmux has to pass the picture on. If it does not, your terminal never gets it.")
 
 如果图片在终端复用器里消失，可以到复用器外再试一次。
 

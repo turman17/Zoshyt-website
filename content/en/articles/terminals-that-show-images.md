@@ -17,6 +17,8 @@ Terminals show images through three main protocols: Kitty graphics, Sixel and iT
 
 The protocols are not interchangeable. A tool that only writes Kitty graphics draws nothing useful in a terminal that only knows Sixel.
 
+![A program sends Kitty graphics to a terminal that knows Kitty, and a plot appears. Another sends Sixel to the same kind of terminal, and there is no picture.](/images/terminals-that-show-images/terminal-graphics-protocol-must-match.svg "The picture appears only if the program and the terminal use the same protocol.")
+
 ## Which terminal has which
 
 | Terminal | Kitty graphics | Sixel | iTerm2 images |
@@ -56,6 +58,8 @@ viu photo.png                # picks a method itself
 Over SSH, images travel as escape codes, so your local terminal draws them. The remote machine only needs the program that writes them.
 
 tmux sits between the program and the terminal. kitty's docs warn that the protocol may not work inside tmux or screen unless the multiplexer supports it, and `kitten icat` has a passthrough mode. According to Are We Sixel Yet?, tmux supports Sixel when built with `--enable-sixel`. Zellij has supported Sixel since release 0.31.0, from the same source.
+
+![Two rows, each with a program, tmux and a terminal. In the first, tmux passes the picture on and a plot appears. In the second it does not, and the terminal stays empty.](/images/terminals-that-show-images/terminal-images-through-tmux.svg "tmux has to pass the picture on. If it does not, your terminal never gets it.")
 
 If pictures vanish inside a multiplexer, test once outside it.
 

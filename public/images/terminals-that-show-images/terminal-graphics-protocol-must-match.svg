@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="656" height="410" viewBox="0 0 656 410"><style>@font-face{font-family:J;src:url(data:font/woff2;base64,d09GMgABAAAAAAS8AA8AAAAACAwAAARiAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGiIbIBwqBmA/U1RBVDYAgQQRCAqHdIYpATYCJAM8CyAABCAFgQ4HIBsaBlGUDk4X4udhTGS6wrfSIsJQ0y+yJ2tRSpS8OBan4AM/TE9WTqXEQzD27t1NxdowSWLaLE0aEAolEwoliGcoif/zedn7qfMrZKbCVFLGrtNVlVlAvkGn3ZtgAy7ChwDt+x/gvKzPc029f413eFiLEh9iJiVF45ntTXBAXTTL50W2NxvZnGfbEkOCNkFJ3eXqs99eTKAakIqEEqFMuVCpUghU6tYrDlY3doKzYigABCqNGpeQztyfqJhuoICwvDgvEEJwIN/mBQAn3PFxDdKjFCCpYM5h6vFtAJ8gxuuiP/+eAkmjRJiUo8TraP/WEXKieTDD8qXByCDgP5gq8hDHbM2ofxEyWrTQ89jjisVefH+7ekXKjdpyQgcFHQMTK8YdJ/4XCDHhc7mHjjtgn/XWWWuNpRaF2KCACvIAwhHpHdwAEPMA8R5AdQ8uMEMgCoISI1rXmikuGepO1jVR7vZ09Dh2rSqpyqrL+IKIvETmzdnPvyK886xqzpOwXV49lxBsL74d8uwsufu4cvZD7KWVs8+eAfv0M9oPWPoFoBr7qGrOna6qp08l6C7AeRpdAy4gdJ6cYp9WzlY368RjPi5OVsVznoR4CvRBVUWVUZNV3Kp7wnLxzjk8POyG6GFk7mC332UxPrtsld+KNQGC3d/23PLV/ktX+nbSAjm+uGoTZ82WQAl+QEvwBcXs88h2AeN354A9S9KoBr2X+hFq//MTFMjd/aeFP7l3m0NxtACfoclzT/lzHkyd27oXoMcsdbx8t62vBxMlCxJGt8sODE1ZWimugiSXektavqSYSanIKsj5lcI7OUtAtfuLepuLs0Xa9CrjRCuIB5OWZGWwCbE7hsScdj9hT1txvtSUAQkulbrMHGXp/NLZ5ecrq7Tx6TWdCQX7cpN6rAOuhyZ2cCpDC+bn5RzID/gG8OGIZnv8ipg0pOPOKGuuq6BVvcouZUvRFXTPZTM4yMgktBll0oC8tKEsTdZQWoY5W5NthmbzpY6dJursfjOMZjXHJzRlXj1s4iWFRoXsMoGxie5sCF5hWrGGWfP84fPgtezlJuBdDPzoMk083/I2d/ytRadMO0Je4E7TrbO8y9v4MeSeCXYeaXp815G18JhvFRnftHrekMsPWL+hJXulLTsoMepd5NDPyObp7w69i1LAGj8a4ZOLUKXka0tL2vZs+tp3mpeeXNcZl1coSExpye7mVGq4VHs4RU1sXHR382m/5VbvunHp1dWtYlVIedLsy/d0Ido4bWdI2Hfp9c1wHIVSlKptgGI4DXLGznPon0Cu2hNvbhcrPAp/O9sV/QP8erx9NeAvvdOCCo1EoZ0nUCpB8A1J5QUA/39aGwjWrMsLIKZwq6II9WhkmhGEZPAQjw0ofIdk/AGEOktSqyzvT60qsc1OFFcI3YRaqtXtEFSbRB2z+gPVQ6Vt9XQY5fqpmHQbEOaUHt16tNMxGGSl0k9Ax8TAiFGHoWJlotGuRxeVbnZAYZCOYAAA)}text{font:600 24px J,"JetBrains Mono",ui-monospace,monospace;stroke:none}</style><defs><pattern id="g" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#ead9bd" stroke-opacity=".45"/></pattern></defs>
+<rect width="656" height="410" fill="#fef4e7"/><rect width="656" height="410" fill="url(#g)"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M24.1 64.5Q65.7 65.5 107.1 64.2Q105.6 102.3 107.1 137.6Q63.3 137.1 22.6 136.5Q23.5 99.5 24.1 64.5Z" stroke="#141414" stroke-width="3.4" fill="#fffdf9"/>
+<text x="66" y="110" font-size="26" text-anchor="middle" fill="#141414">&gt;_</text>
+<path d="M122 101Q244.5 99.4 368 101" stroke="#ff9500" stroke-width="5" fill="none"/>
+<path d="M357.4 93.4L368 101L357.4 108.6" stroke="#ff9500" stroke-width="5" fill="none"/>
+<path d="M180.0 77.7Q236.7 77.5 296.6 77.0Q295.2 101.0 297.2 124.9Q238.4 124.5 181.3 124.8Q180.1 100.5 180.0 77.7Z" stroke="#ff9500" stroke-width="3.4" fill="#fffdf9"/>
+<text x="238" y="110" font-size="24" text-anchor="middle" fill="#141414">Kitty</text>
+<path d="M389.2 22.7Q512.7 22.8 633.1 23.6Q631.5 97.9 631.2 168.6Q507.6 169.5 387.6 171.5Q388.5 98.0 389.2 22.7Z" stroke="#141414" stroke-width="3.4" fill="#fffdf9"/>
+<circle cx="404" cy="39" r="3.6" fill="#9b9486"/>
+<circle cx="417" cy="39" r="3.6" fill="#9b9486"/>
+<circle cx="430" cy="39" r="3.6" fill="#9b9486"/>
+<path d="M388 53Q508.3 52.3 632 53" stroke="#141414" stroke-width="2.4" fill="none"/>
+<path d="M420 68Q420.4 108.5 420 148Q509.1 149.5 600 148" stroke="#141414" stroke-width="2.8" fill="none"/>
+<circle cx="445.2" cy="133.6" r="6.9" fill="#c4162a"/>
+<circle cx="477.6" cy="124.0" r="6.9" fill="#c4162a"/>
+<circle cx="510.0" cy="106.4" r="6.9" fill="#c4162a"/>
+<circle cx="542.4" cy="100.0" r="6.9" fill="#c4162a"/>
+<circle cx="574.8" cy="79.2" r="6.9" fill="#c4162a"/>
+<path d="M430.8 140.0Q512.3 106.8 592.8 74.4" stroke="#1f77b4" stroke-width="3" fill="none"/>
+<text x="510" y="196" font-size="24" text-anchor="middle" fill="#141414">Kitty</text>
+<path d="M23.8 260.6Q68.3 260.0 108.8 262.0Q107.4 300.0 109.3 337.0Q66.7 337.3 22.9 336.2Q22.3 297.1 23.8 260.6Z" stroke="#141414" stroke-width="3.4" fill="#fffdf9"/>
+<text x="66" y="308" font-size="26" text-anchor="middle" fill="#141414">&gt;_</text>
+<path d="M122 299Q244.3 299.8 368 299" stroke="#ff9500" stroke-width="5" fill="none"/>
+<path d="M357.4 291.4L368 299L357.4 306.6" stroke="#ff9500" stroke-width="5" fill="none"/>
+<path d="M179.7 276.9Q238.5 276.0 296.9 275.4Q296.6 297.9 296.1 322.4Q236.3 323.7 180.2 321.8Q180.6 300.1 179.7 276.9Z" stroke="#ff9500" stroke-width="3.4" fill="#fffdf9"/>
+<text x="238" y="308" font-size="24" text-anchor="middle" fill="#141414">Sixel</text>
+<path d="M387.5 222.5Q511.2 221.9 633.6 223.0Q632.3 296.6 632.9 367.0Q510.6 367.7 386.7 369.5Q385.9 297.4 387.5 222.5Z" stroke="#141414" stroke-width="3.4" fill="#fffdf9"/>
+<circle cx="404" cy="237" r="3.6" fill="#9b9486"/>
+<circle cx="417" cy="237" r="3.6" fill="#9b9486"/>
+<circle cx="430" cy="237" r="3.6" fill="#9b9486"/>
+<path d="M388 251Q509.4 249.2 632 251" stroke="#141414" stroke-width="2.4" fill="none"/>
+<path d="M496 294L524 322M524 294L496 322" stroke="#c4162a" stroke-width="7" fill="none"/>
+<text x="510" y="394" font-size="24" text-anchor="middle" fill="#141414">Kitty</text>
+</g></svg>

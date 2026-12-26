@@ -19,6 +19,8 @@ updated: 2026-12-26
 
 これで足りる場合は追加のツールは不要です。リストにないターミナルを使う場合、iTerm2 で tmux を使う場合、スクリプトが出力する画像を会話の横に表示し続けたい場合は、以下の方法が使えます。
 
+![Three terminal windows: a small plot inside the chat, a plot printed below a viewer command, and a side pane with two plots beside the chat.](/images/images-in-claude-code/three-ways-to-see-images-in-claude-code.svg "Three places for a picture: inside the chat, below a viewer command, or in a pane beside the agent.")
+
 ## 方法 1：ビューアーのコマンドを使う
 
 ターミナル用画像ビューアーはシェルで画像を表示します。エージェントのチャットから離れ、別ペインのシェルから実行してください。
@@ -49,6 +51,8 @@ zoshyt watch                   # プロジェクト内の別ペインで実行
 ```
 
 Claude にグラフを作成してファイルに保存するよう頼みます。グラフがペインに表示され、新しいものほど下に並びます。`z` を押すとペイン全体に広がります。
+
+![A card named plot.png in the Zoshyt pane, with a line plot that rises from 2 to 9.](/images/images-in-claude-code/new-plot-in-zoshyt-watch-pane.webp "The plot from the Python example below, in the pane a moment after the script saved it.")
 
 `build/` などは git の無視対象になることが多く、Zoshyt はその中のファイルを自動表示しません。その場合はファイルを投稿します。
 

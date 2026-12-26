@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="656" height="270" viewBox="0 0 656 270"><style>@font-face{font-family:J;src:url(data:font/woff2;base64,d09GMgABAAAAAAV0AA8AAAAAChQAAAUdAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGjIbIBwqBmA/U1RBVDYAfBEICotQiRcBNgIkA1QLLAAEIAWBDgcgG6gHUVSQ2gC+OuDNWKcEwSDptBZcL+45lAwZpqSA8PrK3isGYSeCatl6hpSC48sfKLJ8hc0elx3OIgxCI5MGo36Pr9OfTQpoUwCbCoiavALgPxI34cSbWgBABrBFSzeb9Jm/Ty26ABKUSqsOI+/svVABa1PMbUS3lCQWscmS8mX5+G6u/wHwy/v8H3v13d8aTakl+BEzqZq6Oda4Ae0MBxaVtuObDwc0wzl9W3OSlafnQAivBkNbTxToBoTQDyMJCYRH+UinaRTYgYdfGPBphvI/gFGs0kHansgdLS8D5JAQas46rwFu8k3mgaPD4wLMwgkg6dB0w7GHFYAP2FXc9KcBeiA+ceJcJb1+6zxuIbRLDMOwjHTP5uRhwI8xfZiokJpodfTvhHQ2zTTaTTKby9VnjxJD1mqXKToWJEOWPAWKi9hlgoaFI1WWHNsO5o0pE8b4Lxg1YthgmFMrRFEfSRhx8SYwAeKT3AfQXcGZ3DTLFyRMwWkS32AmQr10yB5dbdbtp92vlkubaaIkWcVvQSQLi3H0+RZlDDR+eKwzMWNM+Lxh95oTLApLzcLtDEWeP9yS28ify/FSmdZJP1GiHlPWR3rgkNdstEoM87adyJSnuZwA2i2njbY7rgm3qtGYLfismof64c33bGBaiLhJS4a2APaZXFkKeTzo1/oVDo6YsmeJ9NDm5J50qntTc7VQftav2DVmvOJfZKCqwvfqyWhRuvjir5EJAnNeCTprd/eDfxoddFxtNETDuH4jx8hHecRen8kn0PK8icVCvU3Gk0zFpW1UEG7xWhA2H3xrIBX2tb53rOhR/kEpkYndpnqJJvp1gTl8vkXRccxcRkRBDl2SsI/10IwkPKgGHp06f7R0KyCiwy3Q16VFHuW+zh8jVSm0uAT5uoYyspKGkoTXlzLNW6w6rFrMTVotOyxbQb/DjWVBJDl1OBFJLAs3d6ZijjDC9G3XqYaZablC7sWh8m7Kth3WxKaN7Ddw/pW/h3Eor10DfNxCaCg2NT/RgmNiWmoVAwE316FLSO5sIwVCv/I741pf167wrSvVt32K+wwPewF6+v4Wd3aQtqGyBmUZAbFK85L6aayla2jiYU/TeGdspW9u4+c0y57EO+XkJvCpiEnKxIBUbAFBq7loW8JGSSjw/bXVKe8k2y2UXu1okBBkRnVTnevSokCqGkMiZi1WHUSzmanD842+molwNafogBj/aFYaTauYQm01My8jYkC23T5Gy8LNKF9PVFvf5LcKZWbenT9GOMzL258ZytCKRoHcrvlaZ5pahlUquB3Lkz9BONrPJ4gTiYBzEh7miw+iwdG80efoOU5YDSB4s69ZmBYxIWLqLFKRElGwpwlL5P/4Ls9TtfO+uZp/YyZrl/K/stXhkWxJ0JztXIikQcjDk6WoSnKxcyZoii53hpWjk4WdheC1yj2WT3B1Cq6G95tT1CHi8lL4srNsobgjd5QN+h16oLuJ6aUfoguw9arZp6Lar6nZr6rSBzyrwINWwwPABacgd8hipf8vkDUuo+5uaqKo3W++fNM/fD9eGAHgL5x1AkrFjxVZDECrBMGn2p91BKtRvwFgmGPE6og5HDZPBHl8ZE8AIRRKIOhBoMMLRtCHHjwR/pceAb8QGGGIbBRpX5MurUWFYEdzB6bNY2XqNa0SdNtEH732D+oHARUfLHlc5KBBMuRS4S9ThkwhWNjypaHJEYkFYePI4y0PTRqEIUSmdDQZyEBhZQYEBg==)}text{font:600 24px J,"JetBrains Mono",ui-monospace,monospace;stroke:none}</style><defs><pattern id="g" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#ead9bd" stroke-opacity=".45"/></pattern></defs>
+<rect width="656" height="270" fill="#fef4e7"/><rect width="656" height="270" fill="url(#g)"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M24.0 39.2Q118.0 38.6 215.0 41.3Q212.8 129.5 213.2 215.6Q118.3 217.7 23.6 217.5Q23.2 127.9 24.0 39.2Z" stroke="#141414" stroke-width="3.4" fill="#f4efe5"/>
+<path d="M46.6 65.7Q120.2 64.9 192.5 66.6Q193.1 91.1 190.5 114.1Q116.4 111.4 44.5 112.5Q44.5 89.2 46.6 65.7Z" stroke="#141414" stroke-width="3.4" fill="#fffdf9"/>
+<text x="119" y="98" font-size="24" text-anchor="middle" fill="#141414">.ipynb</text>
+<path d="M46.0 138.9Q121.4 139.8 193.6 140.1Q192.0 164.0 193.0 188.3Q118.6 186.7 44.8 187.0Q44.9 164.6 46.0 138.9Z" stroke="#141414" stroke-width="3.4" fill="#fffdf9"/>
+<text x="119" y="172" font-size="24" text-anchor="middle" fill="#141414">kernel</text>
+<text x="119" y="248" font-size="24" text-anchor="middle" fill="#141414">server</text>
+<path d="M226 128Q311.0 127.9 398 128" stroke="#ff9500" stroke-width="5" fill="none"/>
+<path d="M387.4 120.4L398 128L387.4 135.6" stroke="#ff9500" stroke-width="5" fill="none"/>
+<text x="312" y="108" font-size="24" text-anchor="middle" fill="#141414">ssh</text>
+<text x="312" y="164" font-size="22" text-anchor="middle" fill="#9b9486">01101</text>
+<path d="M412.8 39.2Q524.3 40.1 633.2 41.6Q633.1 128.7 633.1 214.7Q521.9 216.3 412.4 215.0Q413.6 125.1 412.8 39.2Z" stroke="#141414" stroke-width="3.4" fill="#fffdf9"/>
+<circle cx="428" cy="55" r="3.6" fill="#9b9486"/>
+<circle cx="441" cy="55" r="3.6" fill="#9b9486"/>
+<circle cx="454" cy="55" r="3.6" fill="#9b9486"/>
+<path d="M412 69Q523.0 69.1 632 69" stroke="#141414" stroke-width="2.4" fill="none"/>
+<path d="M442 88Q440.7 139.4 442 192Q523.7 190.0 602 192" stroke="#141414" stroke-width="2.8" fill="none"/>
+<circle cx="464.4" cy="173.3" r="6.2" fill="#c4162a"/>
+<circle cx="493.2" cy="160.8" r="6.2" fill="#c4162a"/>
+<circle cx="522.0" cy="137.9" r="6.2" fill="#c4162a"/>
+<circle cx="550.8" cy="129.6" r="6.2" fill="#c4162a"/>
+<circle cx="579.6" cy="102.6" r="6.2" fill="#c4162a"/>
+<path d="M451.6 181.60000000000002Q523.7 139.8 595.6 96.32" stroke="#1f77b4" stroke-width="3" fill="none"/>
+<text x="522" y="248" font-size="24" text-anchor="middle" fill="#141414">terminal</text>
+</g></svg>

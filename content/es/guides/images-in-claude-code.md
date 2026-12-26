@@ -19,6 +19,8 @@ Ejecuta `/tui fullscreen` en el prompt para pasar al renderizado en pantalla com
 
 Si eso cubre tu caso, no necesitas nada más. Puede que no si tu terminal no está en la lista, si usas tmux con iTerm2, o si quieres que las imágenes que escribe un script permanezcan en pantalla junto a la conversación.
 
+![Three terminal windows: a small plot inside the chat, a plot printed below a viewer command, and a side pane with two plots beside the chat.](/images/images-in-claude-code/three-ways-to-see-images-in-claude-code.svg "Three places for a picture: inside the chat, below a viewer command, or in a pane beside the agent.")
+
 ## Opción 1: un comando visor
 
 Un visor de imágenes de terminal imprime una imagen en el prompt de tu shell. Ejecútalo en otro panel, no dentro del chat del agente.
@@ -49,6 +51,8 @@ zoshyt watch                   # en tu proyecto, en un segundo panel
 ```
 
 Pide a Claude que haga un gráfico y lo guarde como archivo. Aparece en el panel, con lo más reciente abajo. Pulsa `z` para abrirlo en todo el panel.
+
+![A card named plot.png in the Zoshyt pane, with a line plot that rises from 2 to 9.](/images/images-in-claude-code/new-plot-in-zoshyt-watch-pane.webp "The plot from the Python example below, in the pane a moment after the script saved it.")
 
 Algunas carpetas, como `build/`, suelen estar ignoradas por git, y Zoshyt no muestra sus archivos por sí solo. Publica un archivo así:
 

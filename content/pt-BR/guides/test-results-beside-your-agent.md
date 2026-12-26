@@ -11,6 +11,8 @@ Para manter os resultados de testes ao lado do agente de código, execute-os em 
 
 Um agente roda testes na própria saída. O resultado sobe na tela enquanto ele continua trabalhando. Uma falha de um tempo atrás fica muitas linhas acima, e você pode não notar que nunca houve uma execução depois.
 
+![Two terminal windows. In the first, a line with a red cross has moved up out of view. In the second, a card with the red cross stays in view.](/images/test-results-beside-your-agent/failed-test-scrolls-away-card-stays.svg "In the agent’s output a failure scrolls out of view. A card in a second pane stays.")
+
 Há duas abordagens. Rodar você mesmo os testes a cada mudança, ou observar as execuções que o agente faz.
 
 ## Rodar os testes a cada mudança
@@ -56,6 +58,8 @@ zoshyt test pytest -q       # o que o agente executa
 O cartão diz `✓ passed` quando o código de saída é 0 e `✗ failed` quando não é. Então serve para testes, linters e builds. Depois de `Ctrl+C` ele diz `interrupted`. A próxima execução do mesmo comando na mesma pasta substitui o cartão, no fim do feed.
 
 Para pytest, cargo test, go test, vitest e jest, o cartão de uma execução que falhou mostra os nomes de até 10 testes que falharam e até 60 linhas sobre a primeira falha. Ele também conta os testes, a menos que a saída deixe dúvida. O `go test` só diz quantos passaram com `-v`. Para outros comandos, o cartão mostra até 60 linhas.
+
+![A test card that says failed, 2 of 4 tests, with the names of both tests and the failed assert. Below it, the card after the next run: passed, 4 tests.](/images/test-results-beside-your-agent/pytest-result-card-failed-then-passed.webp "The card of `pytest -q` with two failed tests, and the card that replaced it after the fix.")
 
 Aperte `z` para abrir a saída inteira. Se uma saída passar de 1 MB, só o começo e o fim são guardados, e o cartão não tem contagens.
 

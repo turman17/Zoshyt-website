@@ -54,6 +54,8 @@ EOF
 
 相关系数是 0.998，因为这组数据特意做得很规整。实际销量的波动更大。
 
+![Two notebook cells in the Zoshyt pane: a table with seven days, temperatures and iced drink sales, and the number 0.998.](/images/data-analysis-with-claude-code/pandas-table-and-correlation-in-the-terminal.webp "Cells 1 and 2 in the pane. After `c`, the `--about` texts stand in place of the code.")
+
 ### 单元格 3：绘图
 
 ```sh
@@ -73,6 +75,8 @@ EOF
 ```
 
 命令打印了 `8.8 more iced drinks per degree`，窗格也显示了绘图。按 `z` 可以放大。智能体也可以打开图片。
+
+![A notebook cell with a scatter plot of iced drinks against temperature. A straight line runs close to all seven points, from 34 drinks at 12 °C to 160 at 26 °C.](/images/data-analysis-with-claude-code/matplotlib-plot-in-the-terminal.webp "Cell 3 in the pane: the seven days, the fitted line and the printed result.")
 
 ```sh
 zoshyt show shop.ipynb 3

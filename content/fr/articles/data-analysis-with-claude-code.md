@@ -54,6 +54,8 @@ EOF
 
 La corrélation est de 0.998, parce que les données ont été inventées pour paraître nettes. Les ventes réelles sont plus bruitées.
 
+![Two notebook cells in the Zoshyt pane: a table with seven days, temperatures and iced drink sales, and the number 0.998.](/images/data-analysis-with-claude-code/pandas-table-and-correlation-in-the-terminal.webp "Cells 1 and 2 in the pane. After `c`, the `--about` texts stand in place of the code.")
+
 ### Cellule 3 : un graphique
 
 ```sh
@@ -73,6 +75,8 @@ EOF
 ```
 
 Cela a affiché `8.8 more iced drinks per degree`, et le graphique apparaît dans le volet. Appuyez sur `z` pour le voir en grand. L'agent peut aussi ouvrir l'image :
+
+![A notebook cell with a scatter plot of iced drinks against temperature. A straight line runs close to all seven points, from 34 drinks at 12 °C to 160 at 26 °C.](/images/data-analysis-with-claude-code/matplotlib-plot-in-the-terminal.webp "Cell 3 in the pane: the seven days, the fitted line and the printed result.")
 
 ```sh
 zoshyt show shop.ipynb 3

@@ -19,6 +19,8 @@ updated: 2026-12-26
 
 이 기능으로 충분하다면 추가 도구가 필요 없습니다. 목록에 없는 터미널이나 iTerm2에서 tmux를 쓰는 경우, 또는 스크립트가 만든 이미지를 대화 옆에 계속 두고 싶은 경우에는 아래 방법을 사용하세요.
 
+![Three terminal windows: a small plot inside the chat, a plot printed below a viewer command, and a side pane with two plots beside the chat.](/images/images-in-claude-code/three-ways-to-see-images-in-claude-code.svg "Three places for a picture: inside the chat, below a viewer command, or in a pane beside the agent.")
+
 ## 방법 1. 뷰어 명령
 
 터미널 이미지 뷰어는 셸에서 이미지를 표시합니다. 에이전트의 채팅창 밖에 있는 별도 패널에서 실행하세요.
@@ -49,6 +51,8 @@ zoshyt watch                   # 프로젝트의 두 번째 패널에서 실행
 ```
 
 Claude에게 그래프를 만들어 파일로 저장하라고 요청하세요. 패널에 그래프가 표시되며 최신 항목이 아래에 옵니다. `z`를 누르면 패널 전체에 열립니다.
+
+![A card named plot.png in the Zoshyt pane, with a line plot that rises from 2 to 9.](/images/images-in-claude-code/new-plot-in-zoshyt-watch-pane.webp "The plot from the Python example below, in the pane a moment after the script saved it.")
 
 git은 `build/` 같은 폴더를 무시하는 경우가 많습니다. Zoshyt는 이런 폴더의 파일을 자동으로 표시하지 않으므로 직접 게시하세요.
 

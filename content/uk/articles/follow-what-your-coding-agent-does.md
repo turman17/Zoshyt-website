@@ -13,6 +13,8 @@ updated: 2026-12-26
 
 Домовтеся, коли агент має зупинитися й запитати вас. Якщо він збирається змінити обробку некоректних рядків під час імпорту, краще вирішити це заздалегідь і не дізнаватися про зміни з diff.
 
+![A line in three parts. Before the work: a plan. During it: the transcript and notes. After it: the diff and the tests.](/images/follow-what-your-coding-agent-does/plan-transcript-notes-diff-tests-while-an-agent-works.svg "What to look at before, during and after the work.")
+
 ## Під час роботи читайте журнал розмови
 
 У Claude Code комбінація `Ctrl+O` відкриває [перегляд журналу розмови](https://code.claude.com/docs/en/interactive-mode) з докладними викликами інструментів. Скористайтеся ним, щоб дізнатися, яку саме команду запустив агент.
@@ -58,6 +60,8 @@ zoshyt test pytest -q
 ```
 
 На картці буде `✓ passed` або `✗ failed`. Наступний запуск тієї самої команди замінить її. Дайте агенту [текст інструкцій](/docs/tell-your-agent/), щоб він надсилав у панель нотатки й запускав тести через обгортку.
+
+![The Zoshyt pane with a note, Trying a smaller step: the loss jumps, and a test card that says passed, 3 tests.](/images/follow-what-your-coding-agent-does/agent-note-and-test-card-in-a-side-pane.webp "A note and a test card from the two commands above.")
 
 Панель показує те, що агент зберіг або надіслав у неї. Інші його дії, diff і журнал у ній не видно. Нотатки пише агент, тож перевіряйте важливі твердження за допомогою git і тестів. Панель працює на macOS і Linux. Версії для Windows немає. Для зображень потрібен протокол Kitty graphics, а в Linux їх ще не перевіряли в терміналі.
 

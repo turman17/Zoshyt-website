@@ -17,6 +17,8 @@ updated: 2026-12-26
 
 Протоколи не взаємозамінні. Інструмент, який виводить лише Kitty graphics, не зможе показати зображення в терміналі, що розуміє лише Sixel.
 
+![A program sends Kitty graphics to a terminal that knows Kitty, and a plot appears. Another sends Sixel to the same kind of terminal, and there is no picture.](/images/terminals-that-show-images/terminal-graphics-protocol-must-match.svg "The picture appears only if the program and the terminal use the same protocol.")
+
 ## Які протоколи підтримують термінали
 
 | Термінал | Kitty graphics | Sixel | Зображення iTerm2 |
@@ -56,6 +58,8 @@ viu photo.png                # сам вибирає спосіб
 Через SSH зображення передаються керівними послідовностями, тож малює їх ваш локальний термінал. На віддаленій машині достатньо програми, яка надсилає ці послідовності.
 
 tmux працює між програмою й терміналом. Документація kitty попереджає, що протокол може не працювати в tmux або screen, якщо мультиплексор його не підтримує. У `kitten icat` є режим наскрізного передавання. За даними Are We Sixel Yet?, tmux підтримує Sixel, якщо його зібрано з `--enable-sixel`. За тим самим джерелом, Zellij підтримує Sixel із випуску 0.31.0.
+
+![Two rows, each with a program, tmux and a terminal. In the first, tmux passes the picture on and a plot appears. In the second it does not, and the terminal stays empty.](/images/terminals-that-show-images/terminal-images-through-tmux.svg "tmux has to pass the picture on. If it does not, your terminal never gets it.")
 
 Якщо в мультиплексорі зображення зникають, перевірте показ поза ним.
 

@@ -11,6 +11,8 @@ updated: 2026-12-26
 
 Агент запускає тести у власному потоці виводу. Поки він працює далі, результат іде за межі екрана. Раніший збій опиняється на багато рядків вище, а ви можете не помітити, що агент не запустив тести знову.
 
+![Two terminal windows. In the first, a line with a red cross has moved up out of view. In the second, a card with the red cross stays in view.](/images/test-results-beside-your-agent/failed-test-scrolls-away-card-stays.svg "In the agent’s output a failure scrolls out of view. A card in a second pane stays.")
+
 Можна запускати тести самостійно після кожної зміни або спостерігати за запусками агента.
 
 ## Повторний запуск тестів після кожної зміни
@@ -56,6 +58,8 @@ zoshyt test pytest -q       # команда, яку запускає агент
 Картка показує `✓ passed` для коду завершення 0 і `✗ failed` для решти кодів. Так можна запускати тести, лінтери й збирання. Після `Ctrl+C` картка показує `interrupted`. Наступний запуск тієї самої команди в тій самій теці замінює картку внизу стрічки.
 
 Для pytest, cargo test, go test, vitest і jest картка зі збоєм показує назви до 10 тестів, що не пройшли, і до 60 рядків про перший збій. Вона також підраховує тести, якщо це можна однозначно зробити за виводом. `go test` повідомляє кількість успішних тестів лише з `-v`. Для інших команд картка показує до 60 рядків.
+
+![A test card that says failed, 2 of 4 tests, with the names of both tests and the failed assert. Below it, the card after the next run: passed, 4 tests.](/images/test-results-beside-your-agent/pytest-result-card-failed-then-passed.webp "The card of `pytest -q` with two failed tests, and the card that replaced it after the fix.")
 
 Натисніть `z`, щоб відкрити весь вивід. Якщо вивід більший за 1 МБ, зберігаються лише початок і кінець, а в картці немає підрахунків.
 

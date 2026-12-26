@@ -47,7 +47,11 @@ print("hello")
 EOF
 ```
 
+![A notebook cell in the Zoshyt pane: Python code that makes a table with pandas, and the table with seven rows below it.](/images/jupyter-in-the-terminal/jupyter-notebook-in-the-terminal.webp "A cell and its output in the pane, from the data analysis example.")
+
 Du und der Agent teilt euch einen Python-Kernel. Du kannst eine Zelle mit `r` ausführen, aber im Pane keine Zellen bearbeiten. Es führt nur Python-Kernel aus, unter macOS und Linux. Plots zeichnet es in Terminals mit dem Protokoll Kitty graphics. Widgets, HTML- und LaTeX-Ausgaben gibt es nicht.
+
+![The agent and the Zoshyt pane both point to one kernel, and the kernel points to the file notes.ipynb.](/images/jupyter-in-the-terminal/agent-and-notebook-share-one-python-kernel.svg "The agent and you use the same kernel, so you see the same variables. Outputs are saved in the notebook file.")
 
 Nimm es, wenn du sehen willst, was ein Agent in einem Notebook tut. Alle Tasten stehen unter [das Live-Notebook](/docs/notebook/).
 
@@ -65,6 +69,8 @@ nbtui ist ein Betrachter, der in kitty Plots zeichnet. Sein Repository ist archi
 ## Jupyter über SSH
 
 Liegt dein Code auf einem Server, erspart dir ein Terminal-Werkzeug die Portweiterleitung, die ein Browser braucht. Installiere das Werkzeug auf dem Server, neben deiner Python-Umgebung. Bilder reisen als Terminalgrafik, also muss dein lokales Terminal sie unterstützen.
+
+![A server holds the notebook and the kernel. Data goes over SSH to a terminal, which shows a plot.](/images/jupyter-in-the-terminal/jupyter-over-ssh-terminal-draws-the-plot.svg "The notebook and its kernel stay on the server. Your own terminal draws the plot.")
 
 In tmux hängt die Bildunterstützung vom Werkzeug und deinen tmux-Einstellungen ab. Das README von netbook führt tmux als funktionierend mit Konfiguration.
 

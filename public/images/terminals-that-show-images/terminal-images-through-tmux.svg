@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="656" height="350" viewBox="0 0 656 350"><style>@font-face{font-family:J;src:url(data:font/woff2;base64,d09GMgABAAAAAAOsAA8AAAAABmAAAANTAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhobIBwqBmA/U1RBVDYAZBEICoUkhDEBNgIkAxQLFAAEIAWBDgcgG9IEIB6D425rMRnKYt61x9eDEg/F8t3bvUvr3f2JqkUF8HhwfCzGoGyMz3iM447Pe5u0zquQUvhonQLUbSXdtv8BxMtO3dTfdR5gmniGcTSmht2DRQsTSzCBsQTG8sQCSzgATbcZmPR4rGaM8unsJgLtgBBKgRACrcZNinNHd39gU0IlINBq0bKUVOP6TmalACHsgjLpDHRgJv9QCVzWxzvohjVA0gLq0HpRA/ABin4W///fBcFDHcjWkosMj4FpDUJolugXmJc/YuOyMOD/ywTGDSEVQgbPRRDMfIF+haDvlu6Abt0KLDrzRaxk2fIqmyjrWXfFnAHdWjWHwf4hKnUhtIBetOETILoAKAEp3Mox1xSXMj8fwcTFpIwoGGo8xTAarlZ2F2+4j2HlD1DjPVBtoyImCwMb73jvbbzhJkD9FmJG0DZcfkfk6XJNhlbG8gW8YS7R0XAfY8QxNAGIt2YZQvDNDJTxW6jxjm1+FwUFIkp3v2DvoDAN0QNwas+AUFefgD8lCNHDGk6w8lOEGo+h7AinYJzwXF7kRKzcD73Mq+4B/nvlAG/YW4KydRUKDflTcOpdauMNNerUEkD9uH8zcka1V1EHixattfF0saOQaeHJ4RFQ7PLLbWpFsLgsNZ+4kGBhE51Cg0iDQh29BMNIwwQwWiSdBf5oLapoaDtakPJvtAzV9EzdrSdjRyVaCWJEYow6KjnCQcmFEHdN8XeT6I3vHcwavB9/X8LIsCceVFticjKj6Nk0o0Qd3UIjWjY9Ki8TlD7ENtmrA1sSnxorP03sLdWb+KlodfRw4jMTk2+FrRtGRr0M+8oNxdXln8nJfZcTWH5G7pk8nNXjXsbBB3Y6GU6NsrbyWRz/LOWppKvp4q9iYk5T1/IyTBGxjxQlfGUIIt+9/appckbipbThHF1HR+9AUtJWo+EiJloySuUQAL/qgCEPmYSKXkaFcZv/Y2Nk/Aj4vD0zAMA/SvQBKFXuac7wFmiUIHgrQb4JROMlENASSYdA7oxsuiET/0LNpkCLPQcVYKpBDaMo2SGMk8qp07gCA+1WITc9/LY80KrGVbQstjKQ4qXIJO1aqhSpfEWLlS0JKQNNtHix4mRxkYWUJF4kX6mSkVIwAtXoFgwAAA==)}text{font:600 24px J,"JetBrains Mono",ui-monospace,monospace;stroke:none}</style><defs><pattern id="g" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#ead9bd" stroke-opacity=".45"/></pattern></defs>
+<rect width="656" height="350" fill="#fef4e7"/><rect width="656" height="350" fill="url(#g)"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M25.4 53.3Q65.1 55.8 106.8 55.3Q109.8 93.4 109.2 128.9Q66.0 128.0 24.7 127.2Q24.0 88.4 25.4 53.3Z" stroke="#141414" stroke-width="3.4" fill="#fffdf9"/>
+<text x="66" y="100" font-size="26" text-anchor="middle" fill="#141414">&gt;_</text>
+<path d="M120 91Q169.3 89.8 222 91" stroke="#ff9500" stroke-width="5" fill="none"/>
+<path d="M211.4 83.4L222 91L211.4 98.6" stroke="#ff9500" stroke-width="5" fill="none"/>
+<path d="M236.4 46.3Q294.8 45.6 354.9 47.5Q353.4 92.0 353.7 137.1Q297.6 136.3 238.7 137.3Q237.3 90.2 236.4 46.3Z" stroke="#8e9cbd" stroke-width="3.4" fill="#fffdf9"/>
+<text x="296" y="100" font-size="24" text-anchor="middle" fill="#141414">tmux</text>
+<path d="M366 91Q390.0 90.6 418 91" stroke="#ff9500" stroke-width="5" fill="none"/>
+<path d="M407.4 83.4L418 91L407.4 98.6" stroke="#ff9500" stroke-width="5" fill="none"/>
+<path d="M436.5 25.5Q534.5 24.3 631.1 24.5Q632.7 92.5 633.0 158.5Q533.6 160.7 435.0 160.2Q434.2 93.9 436.5 25.5Z" stroke="#141414" stroke-width="3.4" fill="#fffdf9"/>
+<circle cx="452" cy="39" r="3.6" fill="#9b9486"/>
+<circle cx="465" cy="39" r="3.6" fill="#9b9486"/>
+<circle cx="478" cy="39" r="3.6" fill="#9b9486"/>
+<path d="M436 53Q534.2 51.5 632 53" stroke="#141414" stroke-width="2.4" fill="none"/>
+<path d="M466 70Q465.1 106.8 466 142Q532.6 141.7 602 142" stroke="#141414" stroke-width="2.8" fill="none"/>
+<circle cx="485.0" cy="129.0" r="5.2" fill="#c4162a"/>
+<circle cx="509.5" cy="120.4" r="5.2" fill="#c4162a"/>
+<circle cx="534.0" cy="104.6" r="5.2" fill="#c4162a"/>
+<circle cx="558.5" cy="98.8" r="5.2" fill="#c4162a"/>
+<circle cx="583.0" cy="80.1" r="5.2" fill="#c4162a"/>
+<path d="M474.16 134.8Q537.3 104.8 596.56 75.76" stroke="#1f77b4" stroke-width="3" fill="none"/>
+<path d="M23.5 218.8Q65.5 220.6 107.8 219.2Q106.2 256.1 107.6 293.9Q64.1 292.3 24.0 293.8Q24.0 256.9 23.5 218.8Z" stroke="#141414" stroke-width="3.4" fill="#fffdf9"/>
+<text x="66" y="266" font-size="26" text-anchor="middle" fill="#141414">&gt;_</text>
+<path d="M120 257Q170.6 256.6 222 257" stroke="#ff9500" stroke-width="5" fill="none"/>
+<path d="M211.4 249.4L222 257L211.4 264.6" stroke="#ff9500" stroke-width="5" fill="none"/>
+<path d="M238.0 212.6Q297.0 212.1 353.6 212.4Q352.1 257.7 352.6 302.8Q295.1 303.6 238.3 302.7Q237.5 259.0 238.0 212.6Z" stroke="#8e9cbd" stroke-width="3.4" fill="#fffdf9"/>
+<text x="296" y="266" font-size="24" text-anchor="middle" fill="#141414">tmux</text>
+<path d="M379 246L401 268M401 246L379 268" stroke="#c4162a" stroke-width="6" fill="none"/>
+<path d="M437.0 190.6Q535.6 188.2 631.1 188.7Q631.5 257.5 632.8 325.1Q533.3 328.0 434.9 327.2Q435.8 257.2 437.0 190.6Z" stroke="#141414" stroke-width="3.4" fill="#fffdf9"/>
+<circle cx="452" cy="205" r="3.6" fill="#9b9486"/>
+<circle cx="465" cy="205" r="3.6" fill="#9b9486"/>
+<circle cx="478" cy="205" r="3.6" fill="#9b9486"/>
+<path d="M436 219Q534.1 219.5 632 219" stroke="#141414" stroke-width="2.4" fill="none"/>
+</g></svg>

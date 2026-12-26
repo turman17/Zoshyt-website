@@ -1,7 +1,8 @@
-import { existsSync } from 'node:fs';
+import { existsSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import { expect, test } from '@playwright/test';
 import { getArticle, getSite, missingFiles, parseArticle, questionsOf, readText } from '../app/content';
+import { figureOf, imageSize } from '../app/content/images';
 import { ENGLISH_FALLBACK } from '../app/content/fallback';
 import { PAGES, sourceFile } from '../app/content/pages';
 import { LOCALES } from '../app/i18n/locales';
@@ -40,6 +41,28 @@ for (const locale of LOCALES) {
     }
   });
 }
+
+test('every guide and article has two or three pictures, the same ones in all languages', () => {
+  for (const page of PAGES.filter((p) => p.kind === 'guides' || p.kind === 'articles')) {
+    // The place of each picture among the blocks of the page
+    const pictures = (l: (typeof LOCALES)[number]) => getArticle(l, page).tokens.flatMap((t, i) => (figureOf(t) ? [`${i} ${figureOf(t)!.href}`] : []));
+    const english = pictures('en');
+    expect(english.length, page.path).toBeGreaterThanOrEqual(2);
+    expect(english.length, page.path).toBeLessThanOrEqual(3);
+    for (const locale of LOCALES) expect(pictures(locale), `${locale} ${page.path}`).toEqual(english);
+    for (const picture of english) {
+      const src = picture.split(' ')[1];
+      expect(src).toContain(`/images/${page.path.split('/')[1]}/`);
+      expect(statSync(join('public', src)).size, src).toBeLessThan(80_000);
+    }
+  }
+});
+
+test('a picture has a size, and a missing one stops the build', () => {
+  expect(imageSize('/images/mermaid-in-the-terminal/mermaid-flowchart-drawn-in-the-terminal.webp')).toEqual({ width: 640, height: 168 });
+  expect(imageSize('/images/terminals-that-show-images/terminal-images-through-tmux.svg')).toEqual({ width: 656, height: 350 });
+  expect(() => imageSize('/images/no-such.webp')).toThrow('No picture public/images/no-such.webp');
+});
 
 test('front matter, heading ids and questions are read from Markdown', () => {
   const source = '---\ntitle: One: two\ndescription: "D"\nh1: H\nupdated: 2026-12-26\n---\n\nIntro.\n\n## Set `up` it\n\n## Set up it\n\n## Questions\n\n### Is it **free**?\n\nYes, [MIT](https://x.y).\n';
