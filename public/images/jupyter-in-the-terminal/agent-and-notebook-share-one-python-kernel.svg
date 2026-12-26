@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="656" height="330" viewBox="0 0 656 330"><style>@font-face{font-family:J;src:url(data:font/woff2;base64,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)}text{font:600 24px J,"JetBrains Mono",ui-monospace,monospace;stroke:none}</style><defs><pattern id="g" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#ead9bd" stroke-opacity=".45"/></pattern></defs>
+<rect width="656" height="330" fill="#fef4e7"/><rect width="656" height="330" fill="url(#g)"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M22.8 61.1Q107.9 62.3 195.5 60.5Q193.8 130.4 192.6 199.9Q109.2 201.3 24.8 200.8Q21.9 132.5 22.8 61.1Z" stroke="#141414" stroke-width="3.4" fill="#fffdf9"/>
+<circle cx="40" cy="75" r="3.6" fill="#9b9486"/>
+<circle cx="53" cy="75" r="3.6" fill="#9b9486"/>
+<circle cx="66" cy="75" r="3.6" fill="#9b9486"/>
+<path d="M24 89Q108.8 87.4 194 89" stroke="#141414" stroke-width="2.4" fill="none"/>
+<text x="42" y="122" font-size="24" text-anchor="start" fill="#ff9500">&gt;</text>
+<path d="M66 114Q111.9 115.1 156 114" stroke="#9b9486" stroke-width="3" fill="none"/>
+<path d="M42 146Q100.0 147.8 162 146" stroke="#9b9486" stroke-width="3" fill="none"/>
+<path d="M42 163Q84.1 161.6 126 163" stroke="#9b9486" stroke-width="3" fill="none"/>
+<text x="109" y="236" font-size="24" text-anchor="middle" fill="#141414">agent</text>
+<path d="M463.1 59.4Q548.2 58.0 630.9 59.0Q628.9 130.9 630.4 199.8Q545.9 201.4 462.7 201.3Q463.3 128.9 463.1 59.4Z" stroke="#141414" stroke-width="3.4" fill="#fffdf9"/>
+<circle cx="478" cy="75" r="3.6" fill="#9b9486"/>
+<circle cx="491" cy="75" r="3.6" fill="#9b9486"/>
+<circle cx="504" cy="75" r="3.6" fill="#9b9486"/>
+<path d="M462 89Q547.9 89.8 632 89" stroke="#141414" stroke-width="2.4" fill="none"/>
+<path d="M480 106Q531.7 105.3 580 106" stroke="#9b9486" stroke-width="3" fill="none"/>
+<path d="M480 121Q515.2 120.7 550 121" stroke="#9b9486" stroke-width="3" fill="none"/>
+<path d="M484 134Q485.8 159.0 484 184Q530.5 185.9 576 184" stroke="#141414" stroke-width="2.8" fill="none"/>
+<circle cx="496.9" cy="175.0" r="3.5" fill="#c4162a"/>
+<circle cx="513.4" cy="169.0" r="3.5" fill="#c4162a"/>
+<circle cx="530.0" cy="158.0" r="3.5" fill="#c4162a"/>
+<circle cx="546.6" cy="154.0" r="3.5" fill="#c4162a"/>
+<circle cx="563.1" cy="141.0" r="3.5" fill="#c4162a"/>
+<path d="M489.52 179.0Q531.6 158.7 572.3199999999999 138.0" stroke="#1f77b4" stroke-width="3" fill="none"/>
+<text x="547" y="236" font-size="24" text-anchor="middle" fill="#141414">zoshyt</text>
+<path d="M261.1 83.2Q326.9 82.6 394.5 83.4Q395.0 124.5 392.5 166.6Q328.7 166.6 263.1 166.8Q262.8 123.7 261.1 83.2Z" stroke="#ff9500" stroke-width="3.4" fill="#fffdf9"/>
+<text x="328" y="134" font-size="26" text-anchor="middle" fill="#141414">kernel</text>
+<path d="M204 126Q228.5 126.9 252 126" stroke="#ff9500" stroke-width="5" fill="none"/>
+<path d="M241.4 118.4L252 126L241.4 133.6" stroke="#ff9500" stroke-width="5" fill="none"/>
+<path d="M452 126Q428.2 124.5 404 126" stroke="#ff9500" stroke-width="5" fill="none"/>
+<path d="M414.6 133.6L404 126L414.6 118.4" stroke="#ff9500" stroke-width="5" fill="none"/>
+<path d="M328 176Q326.4 203.4 328 232" stroke="#141414" stroke-width="3.4" fill="none"/>
+<path d="M320 222L328 233L336 222" stroke="#141414" stroke-width="3.4" fill="none"/>
+<path d="M236.4 242.2Q327.5 242.4 418.5 241.3Q418.0 266.5 420.5 294.5Q327.9 294.9 234.7 296.6Q233.8 269.1 236.4 242.2Z" stroke="#141414" stroke-width="3.4" fill="#fffdf9"/>
+<text x="328" y="277" font-size="24" text-anchor="middle" fill="#141414">notes.ipynb</text>
+</g></svg>

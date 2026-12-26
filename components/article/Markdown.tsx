@@ -1,7 +1,9 @@
 import { marked, type Token, type Tokens } from 'marked';
 import { Fragment } from 'react';
 import { decodeEntities, getSite, type Article } from '@/app/content';
+import { figureOf, imageSize } from '@/app/content/images';
 import { localeHref, type Locale } from '@/app/i18n/locales';
+import { BASE_PATH } from '@/app/site';
 import CodeBox from '@/components/site/CodeBox';
 
 /** Inline Markdown: **bold**, *italic*, `code`, [link](/docs/install/). */
@@ -17,9 +19,13 @@ export default function Markdown({ article, locale, part }: { article: Article; 
   const first = article.tokens.findIndex((t) => t.type === 'heading');
   const end = first < 0 ? article.tokens.length : first;
   let heading = 0;
+  // A picture before the second section can be in view at once, so it does not wait
+  const second = article.tokens.findIndex((t, i) => i > first && t.type === 'heading');
   return (part === 'intro' ? article.tokens.slice(0, end) : article.tokens.slice(end)).map((token, i) =>
     token.type === 'heading' ? (
       <Heading key={i} token={token as Tokens.Heading} id={article.headings[heading++].id} locale={locale} />
+    ) : figureOf(token) ? (
+      <Figure key={i} image={figureOf(token)!} locale={locale} lazy={second >= 0 && article.tokens.indexOf(token) > second} />
     ) : (
       <Block key={i} token={token} locale={locale} />
     ),
@@ -34,6 +40,21 @@ function Heading({ token, id, locale }: { token: Tokens.Heading; id: string; loc
         <TokenList tokens={token.tokens} locale={locale} />
       </a>
     </Tag>
+  );
+}
+
+function Figure({ image, locale, lazy }: { image: Tokens.Image; locale: Locale; lazy: boolean }) {
+  const { href, text, title } = image;
+  if (!text.trim() || !title) throw new Error(`A picture needs a text and a caption (docs/content.md): ${image.raw}`);
+  return (
+    <figure>
+      <div className="picture">
+        <img src={`${BASE_PATH}${href}`} alt={decodeEntities(text)} {...imageSize(href)} loading={lazy ? 'lazy' : undefined} decoding="async" />
+      </div>
+      <figcaption>
+        <Inline text={title} locale={locale} />
+      </figcaption>
+    </figure>
   );
 }
 

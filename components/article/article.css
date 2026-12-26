@@ -193,6 +193,29 @@
   margin-bottom: 0;
 }
 
+/* Pictures of the pane lie on a card, drawings bring their own light ground. The same in both themes. */
+.prose figure {
+  margin-block: 1.9em;
+}
+.picture {
+  overflow: hidden;
+  border-radius: 12px;
+  background: var(--card);
+}
+.picture img {
+  display: block;
+  margin-inline: auto;
+}
+.picture:has([src$=".webp"]) {
+  padding: 24px;
+}
+.prose figcaption {
+  margin-top: 12px;
+  color: var(--soft);
+  font-size: 15px;
+  line-height: calc(var(--leading) - 0.05);
+}
+
 /* Tables scroll inside their box when they are wider than the page */
 .table {
   overflow-x: auto;
@@ -380,6 +403,9 @@
   }
   .reading > article > .prose {
     margin-top: 44px;
+  }
+  .picture:has([src$=".webp"]) {
+    padding: 0;
   }
   .table code {
     white-space: nowrap;

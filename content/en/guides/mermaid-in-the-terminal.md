@@ -19,6 +19,8 @@ flowchart LR
     D --> C
 ```
 
+![A flowchart from left to right: Order leads to the question Milk left?. Yes leads to Make drink, no leads to Buy milk and then to Make drink.](/images/mermaid-in-the-terminal/mermaid-flowchart-drawn-in-the-terminal.webp "The sample as Zoshyt draws it, in the colors of a dark terminal.")
+
 ## Way 1: draw it with characters
 
 [mermaid-ascii](https://github.com/AlexanderGrooff/mermaid-ascii) renders diagrams as box characters.
@@ -65,6 +67,8 @@ flowchart LR
 EOF
 ````
 
+![A note in the Zoshyt pane with two boxes, Order and Make drink, joined by an arrow.](/images/mermaid-in-the-terminal/mermaid-diagram-in-a-zoshyt-note.webp "The note from this command: the pane shows the diagram, not its code.")
+
 Press `z` to see the text with its diagram over the whole pane. A broken diagram stays as code, with a line that says why.
 
 The checked kinds are flowchart, sequence, class, state, ER, Gantt and mind map. You need a terminal with the Kitty graphics protocol, such as Ghostty, kitty or WezTerm. Without images, diagrams stay as code. On Linux you also need a common font such as DejaVu Sans, and the pictures there have not been looked at in a terminal yet. There is no Windows version.
@@ -72,6 +76,8 @@ The checked kinds are flowchart, sequence, class, state, ER, Gantt and mind map.
 ## Which diagram size works
 
 A terminal pane is small, so keep diagrams small. A flowchart with a few boxes reads well. A wide sequence with many participants may shrink until its labels are hard to read. Split a large design into two or three diagrams, one per question. Try `flowchart TD` for a top to bottom layout when your pane is narrow. Short labels help too, because long text makes every box wider and the whole picture smaller.
+
+![The sample flowchart from top to bottom in a narrow pane, with labels that are easy to read.](/images/mermaid-in-the-terminal/mermaid-flowchart-top-to-bottom-in-a-narrow-pane.webp "The same sample with `flowchart TD`, in a pane only 26 characters wide.")
 
 ## When a browser is better
 

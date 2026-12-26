@@ -47,7 +47,11 @@ print("hello")
 EOF
 ```
 
+![A notebook cell in the Zoshyt pane: Python code that makes a table with pandas, and the table with seven rows below it.](/images/jupyter-in-the-terminal/jupyter-notebook-in-the-terminal.webp "A cell and its output in the pane, from the data analysis example.")
+
 사용자와 에이전트는 Python 커널 하나를 공유합니다. `r`로 셀을 실행할 수 있지만 패널 안에서는 편집할 수 없습니다. macOS와 Linux에서 Python 커널만 실행합니다. Kitty graphics 프로토콜을 지원하는 터미널에서 그래프를 표시합니다. 위젯과 HTML, LaTeX 출력은 지원하지 않습니다.
+
+![The agent and the Zoshyt pane both point to one kernel, and the kernel points to the file notes.ipynb.](/images/jupyter-in-the-terminal/agent-and-notebook-share-one-python-kernel.svg "The agent and you use the same kernel, so you see the same variables. Outputs are saved in the notebook file.")
 
 에이전트가 노트북에서 하는 일을 보려면 Zoshyt를 선택하세요. 모든 키는 [실행 중인 노트북](/docs/notebook/) 문서에서 확인할 수 있습니다.
 
@@ -65,6 +69,8 @@ nbtui는 kitty에서 그래프를 표시할 수 있는 뷰어입니다. 저장�
 ## SSH에서 Jupyter 사용하기
 
 코드가 서버에 있다면 터미널 도구를 쓰면 브라우저에 필요한 포트 포워딩을 생략할 수 있습니다. 서버의 Python 환경과 함께 도구를 설치하세요. 이미지는 터미널 그래픽으로 전송되므로 로컬 터미널에서 이 그래픽을 지원해야 합니다.
+
+![A server holds the notebook and the kernel. Data goes over SSH to a terminal, which shows a plot.](/images/jupyter-in-the-terminal/jupyter-over-ssh-terminal-draws-the-plot.svg "The notebook and its kernel stay on the server. Your own terminal draws the plot.")
 
 tmux 안에서 이미지를 볼 수 있는지는 도구와 tmux 설정에 따라 다릅니다. netbook README에 따르면 설정을 거쳐 tmux에서 사용할 수 있습니다.
 

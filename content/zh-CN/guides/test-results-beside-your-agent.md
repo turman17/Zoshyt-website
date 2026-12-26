@@ -11,6 +11,8 @@ updated: 2026-12-26
 
 智能体运行测试时，会把结果写到自己的输出中。随着工作继续，结果会滚出屏幕。先前的失败已经到了很多行之前，你也可能没发现之后根本没再跑测试。
 
+![Two terminal windows. In the first, a line with a red cross has moved up out of view. In the second, a card with the red cross stays in view.](/images/test-results-beside-your-agent/failed-test-scrolls-away-card-stays.svg "In the agent’s output a failure scrolls out of view. A card in a second pane stays.")
+
 有两种做法：每次改动后自己跑测试，或查看智能体的实际运行结果。
 
 ## 每次改动后重新运行测试
@@ -56,6 +58,8 @@ zoshyt test pytest -q       # 智能体运行的命令
 退出码为 0 时，卡片显示 `✓ passed`，否则显示 `✗ failed`。因此它也适用于代码检查和构建。按 `Ctrl+C` 后会显示 `interrupted`。下次在同一目录运行同一条命令时，新卡片会在信息流底部替换旧卡片。
 
 对 pytest、cargo test、go test、vitest 和 jest，失败卡片最多显示 10 个失败的测试名称，以及首次失败的最多 60 行详情。如果输出足以确认数量，也会统计测试数。`go test` 只有在加 `-v` 时才会输出通过的数量。其他命令的卡片最多显示 60 行。
+
+![A test card that says failed, 2 of 4 tests, with the names of both tests and the failed assert. Below it, the card after the next run: passed, 4 tests.](/images/test-results-beside-your-agent/pytest-result-card-failed-then-passed.webp "The card of `pytest -q` with two failed tests, and the card that replaced it after the fix.")
 
 按 `z` 打开完整输出。如果输出超过 1 MB，只保留开头和结尾，卡片不显示数量。
 

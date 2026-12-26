@@ -19,6 +19,8 @@ flowchart LR
     D --> C
 ```
 
+![A flowchart from left to right: Order leads to the question Milk left?. Yes leads to Make drink, no leads to Buy milk and then to Make drink.](/images/mermaid-in-the-terminal/mermaid-flowchart-drawn-in-the-terminal.webp "The sample as Zoshyt draws it, in the colors of a dark terminal.")
+
 ## Caminho 1: desenhar com caracteres
 
 O [mermaid-ascii](https://github.com/AlexanderGrooff/mermaid-ascii) desenha diagramas com caracteres de caixa.
@@ -65,6 +67,8 @@ flowchart LR
 EOF
 ````
 
+![A note in the Zoshyt pane with two boxes, Order and Make drink, joined by an arrow.](/images/mermaid-in-the-terminal/mermaid-diagram-in-a-zoshyt-note.webp "The note from this command: the pane shows the diagram, not its code.")
+
 Aperte `z` para ver o texto com o diagrama no painel inteiro. Um diagrama quebrado continua como código, com uma linha que diz o motivo.
 
 Os tipos verificados são fluxograma, sequência, classes, estados, ER, Gantt e mapa mental. Você precisa de um terminal com o protocolo Kitty graphics, como Ghostty, kitty ou WezTerm. Sem imagens, os diagramas continuam como código. No Linux você também precisa de uma fonte comum como DejaVu Sans, e lá ainda não conferimos como as imagens aparecem no terminal. Não há versão para Windows.
@@ -72,6 +76,8 @@ Os tipos verificados são fluxograma, sequência, classes, estados, ER, Gantt e 
 ## Que tamanho de diagrama funciona
 
 Um painel de terminal é pequeno, então faça diagramas pequenos. Um fluxograma com poucas caixas se lê bem. Uma sequência larga com muitos participantes pode encolher até os rótulos ficarem difíceis de ler. Divida um design grande em dois ou três diagramas, um por pergunta. Experimente `flowchart TD` para um layout de cima para baixo quando o painel for estreito. Rótulos curtos também ajudam, porque texto longo alarga todas as caixas e diminui a imagem inteira.
+
+![The sample flowchart from top to bottom in a narrow pane, with labels that are easy to read.](/images/mermaid-in-the-terminal/mermaid-flowchart-top-to-bottom-in-a-narrow-pane.webp "The same sample with `flowchart TD`, in a pane only 26 characters wide.")
 
 ## Quando o navegador é melhor
 

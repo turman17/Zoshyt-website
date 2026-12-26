@@ -19,6 +19,8 @@ flowchart LR
     D --> C
 ```
 
+![A flowchart from left to right: Order leads to the question Milk left?. Yes leads to Make drink, no leads to Buy milk and then to Make drink.](/images/mermaid-in-the-terminal/mermaid-flowchart-drawn-in-the-terminal.webp "The sample as Zoshyt draws it, in the colors of a dark terminal.")
+
 ## Спосіб 1. Діаграма із символів
 
 [mermaid-ascii](https://github.com/AlexanderGrooff/mermaid-ascii) малює діаграми символами псевдографіки.
@@ -65,6 +67,8 @@ flowchart LR
 EOF
 ````
 
+![A note in the Zoshyt pane with two boxes, Order and Make drink, joined by an arrow.](/images/mermaid-in-the-terminal/mermaid-diagram-in-a-zoshyt-note.webp "The note from this command: the pane shows the diagram, not its code.")
+
 Натисніть `z`, щоб розгорнути текст із діаграмою на всю панель. Некоректна діаграма залишається кодом із рядком про причину.
 
 Перевірено блок-схеми, діаграми послідовностей, класів і станів, ER-діаграми, діаграми Ганта й мапи думок. Потрібен термінал із протоколом Kitty graphics, наприклад Ghostty, kitty чи WezTerm. Без підтримки зображень діаграми залишаються кодом. У Linux також потрібен поширений шрифт, наприклад DejaVu Sans. Зображення в терміналі Linux ще не перевіряли. Версії для Windows немає.
@@ -72,6 +76,8 @@ EOF
 ## Який розмір діаграми підходить
 
 Панель термінала невелика, тому й діаграми краще робити невеликими. Блок-схему з кількома блоками легко читати. Широка діаграма послідовності з багатьма учасниками може зменшитися так, що підписи важко розібрати. Розбийте великий задум на дві-три діаграми за окремими питаннями. Вузькій панелі пасує `flowchart TD`, який розташовує блоки згори вниз. Короткі підписи теж допомагають, бо довгий текст розширює кожен блок і зменшує всю діаграму.
+
+![The sample flowchart from top to bottom in a narrow pane, with labels that are easy to read.](/images/mermaid-in-the-terminal/mermaid-flowchart-top-to-bottom-in-a-narrow-pane.webp "The same sample with `flowchart TD`, in a pane only 26 characters wide.")
 
 ## Коли краще скористатися браузером
 

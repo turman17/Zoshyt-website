@@ -11,6 +11,8 @@ updated: 2026-12-26
 
 エージェントは自身の出力欄でテストを実行します。作業が続くとテスト結果が流れていきます。前の失敗は何行も上にあり、そのあとテストを再実行していないことにも気づかない場合があります。
 
+![Two terminal windows. In the first, a line with a red cross has moved up out of view. In the second, a card with the red cross stays in view.](/images/test-results-beside-your-agent/failed-test-scrolls-away-card-stays.svg "In the agent’s output a failure scrolls out of view. A card in a second pane stays.")
+
 変更のたびに自分でテストを実行する方法と、エージェントが実行したテストを確認する方法があります。
 
 ## 変更のたびにテストを実行する
@@ -56,6 +58,8 @@ zoshyt test pytest -q       # エージェントが実行するコマンド
 終了コードが 0 ならカードに `✓ passed`、それ以外なら `✗ failed` と表示されます。テスト、リンター、ビルドに使えます。`Ctrl+C` で中断すると `interrupted` と表示されます。同じディレクトリで同じコマンドを再実行すると、フィードの末尾でカードが置き換わります。
 
 pytest、cargo test、go test、vitest、jest の場合、失敗カードには失敗したテスト名が最大 10 件、最初の失敗の内容が最大 60 行表示されます。出力から確実に分かる場合は件数も表示します。`go test` が成功件数を出力するのは `-v` を指定したときだけです。ほかのコマンドでは最大 60 行を表示します。
+
+![A test card that says failed, 2 of 4 tests, with the names of both tests and the failed assert. Below it, the card after the next run: passed, 4 tests.](/images/test-results-beside-your-agent/pytest-result-card-failed-then-passed.webp "The card of `pytest -q` with two failed tests, and the card that replaced it after the fix.")
 
 `z` を押すと出力全体を開けます。1 MB を超える出力は先頭と末尾だけが保存され、カードに件数は表示されません。
 

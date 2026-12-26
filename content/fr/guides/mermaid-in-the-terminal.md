@@ -19,6 +19,8 @@ flowchart LR
     D --> C
 ```
 
+![A flowchart from left to right: Order leads to the question Milk left?. Yes leads to Make drink, no leads to Buy milk and then to Make drink.](/images/mermaid-in-the-terminal/mermaid-flowchart-drawn-in-the-terminal.webp "The sample as Zoshyt draws it, in the colors of a dark terminal.")
+
 ## Méthode 1 : le dessiner avec des caractères
 
 [mermaid-ascii](https://github.com/AlexanderGrooff/mermaid-ascii) rend les diagrammes avec des caractères de tracé.
@@ -65,6 +67,8 @@ flowchart LR
 EOF
 ````
 
+![A note in the Zoshyt pane with two boxes, Order and Make drink, joined by an arrow.](/images/mermaid-in-the-terminal/mermaid-diagram-in-a-zoshyt-note.webp "The note from this command: the pane shows the diagram, not its code.")
+
 Appuyez sur `z` pour voir le texte et son diagramme sur tout le volet. Un diagramme cassé reste du code, avec une ligne qui dit pourquoi.
 
 Les types vérifiés sont organigramme, séquence, classes, états, ER, Gantt et carte mentale. Il faut un terminal avec le protocole Kitty graphics, comme Ghostty, kitty ou WezTerm. Sans images, les diagrammes restent du code. Sous Linux, il faut aussi une police courante comme DejaVu Sans, et l'affichage des images dans un terminal n'y a pas encore été vérifié. Il n'y a pas de version Windows.
@@ -72,6 +76,8 @@ Les types vérifiés sont organigramme, séquence, classes, états, ER, Gantt et
 ## Quelle taille de diagramme fonctionne
 
 Un volet de terminal est petit, faites donc de petits diagrammes. Un organigramme de quelques boîtes se lit bien. Une large séquence avec beaucoup de participants peut rétrécir jusqu'à rendre les libellés difficiles à lire. Divisez une grande conception en deux ou trois diagrammes, un par question. Essayez `flowchart TD` pour une disposition de haut en bas quand votre volet est étroit. Des libellés courts aident aussi, car un long texte élargit chaque boîte et rapetisse toute l'image.
+
+![The sample flowchart from top to bottom in a narrow pane, with labels that are easy to read.](/images/mermaid-in-the-terminal/mermaid-flowchart-top-to-bottom-in-a-narrow-pane.webp "The same sample with `flowchart TD`, in a pane only 26 characters wide.")
 
 ## Quand un navigateur est préférable
 

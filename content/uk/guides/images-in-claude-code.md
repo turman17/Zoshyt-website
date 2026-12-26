@@ -19,6 +19,8 @@ updated: 2026-12-26
 
 Якщо вам цього достатньо, додаткові засоби не потрібні. Вони знадобляться, якщо термінала немає в списку, ви користуєтеся tmux з iTerm2 або хочете, щоб зображення, створені скриптом, залишалися на екрані поруч із розмовою.
 
+![Three terminal windows: a small plot inside the chat, a plot printed below a viewer command, and a side pane with two plots beside the chat.](/images/images-in-claude-code/three-ways-to-see-images-in-claude-code.svg "Three places for a picture: inside the chat, below a viewer command, or in a pane beside the agent.")
+
 ## Спосіб 1. Команда перегляду
 
 Термінальна програма перегляду виводить зображення в оболонці. Запускайте її в окремій панелі, поза чатом агента.
@@ -49,6 +51,8 @@ zoshyt watch                   # у вашому проєкті, у другій
 ```
 
 Попросіть Claude зробити графік і зберегти його у файлі. Графік зʼявиться в панелі, найновіші будуть унизу. Натисніть `z`, щоб розгорнути зображення на всю панель.
+
+![A card named plot.png in the Zoshyt pane, with a line plot that rises from 2 to 9.](/images/images-in-claude-code/new-plot-in-zoshyt-watch-pane.webp "The plot from the Python example below, in the pane a moment after the script saved it.")
 
 Git часто ігнорує деякі теки, наприклад `build/`. Їхні файли не зʼявляються в Zoshyt автоматично. Додайте такий файл окремо.
 

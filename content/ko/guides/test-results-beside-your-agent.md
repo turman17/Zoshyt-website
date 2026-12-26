@@ -11,6 +11,8 @@ updated: 2026-12-26
 
 에이전트는 자체 출력 영역에서 테스트를 실행합니다. 작업을 계속하는 동안 결과가 위로 밀려납니다. 이전 실패는 한참 위에 있어서 이후에 다시 실행되지 않았다는 사실을 놓칠 수 있습니다.
 
+![Two terminal windows. In the first, a line with a red cross has moved up out of view. In the second, a card with the red cross stays in view.](/images/test-results-beside-your-agent/failed-test-scrolls-away-card-stays.svg "In the agent’s output a failure scrolls out of view. A card in a second pane stays.")
+
 변경할 때마다 직접 테스트를 실행하거나 에이전트가 실행한 결과를 확인하는 두 가지 방법이 있습니다.
 
 ## 변경할 때마다 테스트 다시 실행하기
@@ -56,6 +58,8 @@ zoshyt test pytest -q       # 에이전트가 실행하는 명령
 종료 코드가 0이면 `✓ passed`, 아니면 `✗ failed`가 카드에 표시됩니다. 테스트, 린터, 빌드에 사용할 수 있습니다. `Ctrl+C`를 누르면 `interrupted`로 표시됩니다. 같은 폴더에서 같은 명령을 재실행하면 피드 맨 아래에서 카드가 교체됩니다.
 
 pytest, cargo test, go test, vitest, jest의 실패 카드에는 실패한 테스트 이름을 최대 10개, 첫 실패의 내용을 최대 60줄 표시합니다. 출력만으로 정확히 알 수 있으면 테스트 개수도 표시합니다. `go test`는 `-v`를 지정한 경우에만 통과 개수를 알려 줍니다. 다른 명령은 카드에 최대 60줄을 표시합니다.
+
+![A test card that says failed, 2 of 4 tests, with the names of both tests and the failed assert. Below it, the card after the next run: passed, 4 tests.](/images/test-results-beside-your-agent/pytest-result-card-failed-then-passed.webp "The card of `pytest -q` with two failed tests, and the card that replaced it after the fix.")
 
 `z`를 누르면 출력 전체를 열 수 있습니다. 출력이 1 MB를 넘으면 처음과 끝만 저장하고 카드에 개수는 표시하지 않습니다.
 

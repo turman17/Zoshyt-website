@@ -11,6 +11,8 @@ Um Testergebnisse neben deinem Coding-Agenten zu behalten, führe die Tests in e
 
 Ein Agent führt Tests in seiner eigenen Ausgabe aus. Das Ergebnis scrollt weg, während er weiterarbeitet. Ein Fehler von vorhin liegt viele Zeilen weiter oben, und vielleicht merkst du nicht, dass es nie einen späteren Lauf gab.
 
+![Two terminal windows. In the first, a line with a red cross has moved up out of view. In the second, a card with the red cross stays in view.](/images/test-results-beside-your-agent/failed-test-scrolls-away-card-stays.svg "In the agent’s output a failure scrolls out of view. A card in a second pane stays.")
+
 Es gibt zwei Ansätze. Du führst die Tests selbst bei jeder Änderung aus, oder du beobachtest die Läufe des Agenten.
 
 ## Tests bei jeder Änderung neu ausführen
@@ -56,6 +58,8 @@ zoshyt test pytest -q       # was der Agent ausführt
 Die Karte zeigt `✓ passed`, wenn der Exit-Code 0 ist, und `✗ failed`, wenn nicht. Das funktioniert also für Tests, Linter und Builds. Nach `Ctrl+C` zeigt sie `interrupted`. Der nächste Lauf desselben Befehls im selben Ordner ersetzt die Karte, unten im Feed.
 
 Bei pytest, cargo test, go test, vitest und jest zeigt die Karte zu einem fehlgeschlagenen Lauf die Namen von bis zu 10 fehlgeschlagenen Tests und bis zu 60 Zeilen zum ersten Fehler. Sie zählt die Tests auch, außer die Ausgabe lässt Zweifel. `go test` sagt nur mit `-v`, wie viele bestanden haben. Bei anderen Befehlen zeigt die Karte bis zu 60 Zeilen.
+
+![A test card that says failed, 2 of 4 tests, with the names of both tests and the failed assert. Below it, the card after the next run: passed, 4 tests.](/images/test-results-beside-your-agent/pytest-result-card-failed-then-passed.webp "The card of `pytest -q` with two failed tests, and the card that replaced it after the fix.")
 
 Drücke `z`, um die ganze Ausgabe zu öffnen. Ist eine Ausgabe größer als 1 MB, bleiben nur Anfang und Ende erhalten, und die Karte hat keine Zahlen.
 

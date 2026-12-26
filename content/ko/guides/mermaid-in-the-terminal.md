@@ -19,6 +19,8 @@ flowchart LR
     D --> C
 ```
 
+![A flowchart from left to right: Order leads to the question Milk left?. Yes leads to Make drink, no leads to Buy milk and then to Make drink.](/images/mermaid-in-the-terminal/mermaid-flowchart-drawn-in-the-terminal.webp "The sample as Zoshyt draws it, in the colors of a dark terminal.")
+
 ## 방법 1. 문자로 그리기
 
 [mermaid-ascii](https://github.com/AlexanderGrooff/mermaid-ascii)는 상자 그리기 문자로 다이어그램을 표시합니다.
@@ -65,6 +67,8 @@ flowchart LR
 EOF
 ````
 
+![A note in the Zoshyt pane with two boxes, Order and Make drink, joined by an arrow.](/images/mermaid-in-the-terminal/mermaid-diagram-in-a-zoshyt-note.webp "The note from this command: the pane shows the diagram, not its code.")
+
 `z`를 누르면 텍스트와 다이어그램이 패널 전체에 표시됩니다. 문법이 잘못된 다이어그램은 코드로 남고 이유가 한 줄로 표시됩니다.
 
 확인한 유형은 순서도, 시퀀스, 클래스, 상태, ER, 간트, 마인드맵입니다. Ghostty, kitty, WezTerm처럼 Kitty graphics 프로토콜을 지원하는 터미널이 필요합니다. 이미지 지원이 없으면 다이어그램이 코드로 남습니다. Linux에서는 DejaVu Sans 같은 일반 글꼴이 필요하며 터미널의 이미지 표시는 아직 확인하지 않았습니다. Windows 버전은 없습니다.
@@ -72,6 +76,8 @@ EOF
 ## 적당한 다이어그램 크기
 
 터미널 패널은 작으므로 다이어그램도 작게 유지하세요. 상자가 몇 개뿐인 순서도는 읽기 쉽습니다. 참여자가 많은 가로형 시퀀스 다이어그램은 글자를 읽기 어려울 정도로 작아질 수 있습니다. 큰 설계는 질문별로 다이어그램 두세 개로 나누세요. 패널이 좁으면 `flowchart TD`로 위에서 아래로 배치해 보세요. 텍스트가 길면 상자가 넓어져 전체 그림이 작아지므로 짧은 레이블이 좋습니다.
+
+![The sample flowchart from top to bottom in a narrow pane, with labels that are easy to read.](/images/mermaid-in-the-terminal/mermaid-flowchart-top-to-bottom-in-a-narrow-pane.webp "The same sample with `flowchart TD`, in a pane only 26 characters wide.")
 
 ## 브라우저가 더 적합한 경우
 

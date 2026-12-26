@@ -11,6 +11,8 @@ To keep test results beside your coding agent, run them in a second pane. A watc
 
 An agent runs tests in its own output. The result scrolls away while it keeps working. A failure from a while ago is many lines up, and you may not notice that a later run was never made.
 
+![Two terminal windows. In the first, a line with a red cross has moved up out of view. In the second, a card with the red cross stays in view.](/images/test-results-beside-your-agent/failed-test-scrolls-away-card-stays.svg "In the agent’s output a failure scrolls out of view. A card in a second pane stays.")
+
 There are two approaches. Run the tests yourself on every change, or watch the runs the agent makes.
 
 ## Run tests again on every change
@@ -56,6 +58,8 @@ zoshyt test pytest -q       # what the agent runs
 The card says `✓ passed` when the exit code is 0 and `✗ failed` when it is not. So it works for tests, linters and builds. After `Ctrl+C` it says `interrupted`. The next run of the same command in the same folder replaces the card, at the bottom of the feed.
 
 For pytest, cargo test, go test, vitest and jest, a failed card shows the names of up to 10 failed tests and up to 60 lines about the first failure. It also counts the tests, unless the output leaves a doubt. `go test` tells how many passed only with `-v`. For other commands the card shows up to 60 lines.
+
+![A test card that says failed, 2 of 4 tests, with the names of both tests and the failed assert. Below it, the card after the next run: passed, 4 tests.](/images/test-results-beside-your-agent/pytest-result-card-failed-then-passed.webp "The card of `pytest -q` with two failed tests, and the card that replaced it after the fix.")
 
 Press `z` to open the whole output. If an output is over 1 MB, only its start and end are kept, and the card has no counts.
 

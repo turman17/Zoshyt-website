@@ -19,6 +19,8 @@ flowchart LR
     D --> C
 ```
 
+![A flowchart from left to right: Order leads to the question Milk left?. Yes leads to Make drink, no leads to Buy milk and then to Make drink.](/images/mermaid-in-the-terminal/mermaid-flowchart-drawn-in-the-terminal.webp "The sample as Zoshyt draws it, in the colors of a dark terminal.")
+
 ## 方法 1：文字で描く
 
 [mermaid-ascii](https://github.com/AlexanderGrooff/mermaid-ascii) は罫線文字を使って図を表示します。
@@ -65,6 +67,8 @@ flowchart LR
 EOF
 ````
 
+![A note in the Zoshyt pane with two boxes, Order and Make drink, joined by an arrow.](/images/mermaid-in-the-terminal/mermaid-diagram-in-a-zoshyt-note.webp "The note from this command: the pane shows the diagram, not its code.")
+
 `z` を押すと、テキストと図をペイン全体に表示できます。壊れている図はコードのままとなり、理由が一行で表示されます。
 
 フローチャート、シーケンス図、クラス図、状態図、ER 図、ガントチャート、マインドマップは確認済みです。Ghostty、kitty、WezTerm など、Kitty graphics プロトコル対応のターミナルが必要です。画像非対応の場合はコードのままです。Linux では DejaVu Sans などの一般的なフォントも必要で、ターミナルの画像表示は未確認です。Windows 版はありません。
@@ -72,6 +76,8 @@ EOF
 ## 図のサイズ
 
 ターミナルのペインは小さいため、図は小さくまとめます。箱が数個のフローチャートは読みやすく、登場要素が多い横長のシーケンス図はラベルが読みづらいほど縮むことがあります。大きな設計は、問いごとに二枚か三枚の図に分けます。幅が狭いペインでは `flowchart TD` で上から下に並べると収まりやすくなります。長いラベルは箱を広げ、画像全体を縮めるため、短いラベルも有効です。
+
+![The sample flowchart from top to bottom in a narrow pane, with labels that are easy to read.](/images/mermaid-in-the-terminal/mermaid-flowchart-top-to-bottom-in-a-narrow-pane.webp "The same sample with `flowchart TD`, in a pane only 26 characters wide.")
 
 ## ブラウザーが向いている場合
 

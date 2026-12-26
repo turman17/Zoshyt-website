@@ -19,6 +19,8 @@ Run `/tui fullscreen` at the prompt to switch to fullscreen rendering. `CLAUDE_C
 
 If that covers your case, you need nothing else. It may not if your terminal is not on the list, you use tmux with iTerm2, or you want the pictures a script writes to stay on screen beside the conversation.
 
+![Three terminal windows: a small plot inside the chat, a plot printed below a viewer command, and a side pane with two plots beside the chat.](/images/images-in-claude-code/three-ways-to-see-images-in-claude-code.svg "Three places for a picture: inside the chat, below a viewer command, or in a pane beside the agent.")
+
 ## Option 1: a viewer command
 
 A terminal image viewer prints a picture at your shell prompt. Run it in another pane, not inside the agent's chat.
@@ -49,6 +51,8 @@ zoshyt watch                   # in your project, in a second pane
 ```
 
 Ask Claude to make a plot and save it as a file. It appears in the pane, newest at the bottom. Press `z` to open it over the whole pane.
+
+![A card named plot.png in the Zoshyt pane, with a line plot that rises from 2 to 9.](/images/images-in-claude-code/new-plot-in-zoshyt-watch-pane.webp "The plot from the Python example below, in the pane a moment after the script saved it.")
 
 Some folders, such as `build/`, are often ignored by git, and Zoshyt does not show their files by itself. Post such a file:
 

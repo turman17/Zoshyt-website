@@ -19,6 +19,8 @@ flowchart LR
     D --> C
 ```
 
+![A flowchart from left to right: Order leads to the question Milk left?. Yes leads to Make drink, no leads to Buy milk and then to Make drink.](/images/mermaid-in-the-terminal/mermaid-flowchart-drawn-in-the-terminal.webp "The sample as Zoshyt draws it, in the colors of a dark terminal.")
+
 ## 方法一：用字符画图
 
 [mermaid-ascii](https://github.com/AlexanderGrooff/mermaid-ascii) 使用制表字符渲染图表。
@@ -65,6 +67,8 @@ flowchart LR
 EOF
 ````
 
+![A note in the Zoshyt pane with two boxes, Order and Make drink, joined by an arrow.](/images/mermaid-in-the-terminal/mermaid-diagram-in-a-zoshyt-note.webp "The note from this command: the pane shows the diagram, not its code.")
+
 按 `z` 就能让文字和图表铺满窗格。有错误的图表会保留为代码，并附一行说明原因。
 
 已验证的类型有流程图、时序图、类图、状态图、ER 图、甘特图和思维导图。你需要支持 Kitty graphics 协议的终端，例如 Ghostty、kitty 或 WezTerm。终端无法显示图片时，图表会保留为代码。在 Linux 上还需要 DejaVu Sans 等常用字体，且尚未在终端内检查过图片显示效果。没有 Windows 版。
@@ -72,6 +76,8 @@ EOF
 ## 图表多大合适
 
 终端窗格通常不大，图表也应尽量小巧。只有几个方框的流程图很好读。参与者很多的横向时序图缩小后，标签可能很难辨认。可以把复杂设计分成两三张图，每张图回答一个问题。如果窗格很窄，试试用 `flowchart TD` 从上到下布局。标签也可以写短一点，因为长文字会撑宽方框，让整张图缩得更小。
+
+![The sample flowchart from top to bottom in a narrow pane, with labels that are easy to read.](/images/mermaid-in-the-terminal/mermaid-flowchart-top-to-bottom-in-a-narrow-pane.webp "The same sample with `flowchart TD`, in a pane only 26 characters wide.")
 
 ## 什么时候用浏览器更方便
 
