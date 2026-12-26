@@ -7,7 +7,7 @@ export default function Contents({ article, locale }: { article: Article; locale
   if (sections.length < 2) return null;
   const { contents } = getSite(locale).common;
   return (
-    <nav aria-label={contents}>
+    <nav className="contents" aria-label={contents}>
       <p>{contents}</p>
       <ol>
         {sections.map((h) => (
