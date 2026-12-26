@@ -2,7 +2,12 @@ node_modules/
 .next/
 out/
 test-results/
+playwright-report/
 .DS_Store
+.worktree
+# Written by the build: star count and share pictures
+.generated/
+public/og/
 docs/plans/*.status/
 *.tsbuildinfo
 CLAUDE.md
