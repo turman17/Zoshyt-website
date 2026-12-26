@@ -9,7 +9,7 @@ macOS または Linux に Homebrew か uv で Zoshyt をインストールしま
 
 ## 必要なもの
 
-- macOS または Linux。Windows 版はありません。Linux では Debian 12 でテストを実行しましたが、ターミナルでの画像表示は未確認です。試した結果をお寄せください。
+- macOS または Linux。Windows 版はありません。Linux では Debian 12 で動作を、kitty で画像表示を確認しました。試した結果をお寄せください。
 - グラフの表示には Ghostty、kitty、WezTerm など、[Kitty graphics プロトコル](https://sw.kovidgoyal.net/kitty/graphics-protocol/)対応のターミナルが必要です。ほかのターミナルでは、グラフは一行のプレースホルダーになります。
 - ノートブックを使う場合は、プロジェクトに `ipykernel` を入れた Python 環境が必要です。
 
@@ -27,8 +27,10 @@ brew install turman17/tap/zoshyt
 [uv](https://docs.astral.sh/uv/) は、Python がなければ取得してくれます。
 
 ```sh
-uv tool install git+https://github.com/turman17/zoshyt
+uv tool install zoshyt
 ```
+
+インストールせずに試すには、プロジェクト内で `uvx zoshyt watch` を実行します。エージェントから使うにはインストールが必要です。
 
 リポジトリをクローンした場合は、その中で `uv tool install .` を実行します。
 

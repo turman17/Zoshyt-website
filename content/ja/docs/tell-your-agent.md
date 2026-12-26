@@ -1,9 +1,24 @@
 ---
 title: "Zoshyt の指示を AGENTS.md に追加"
-description: "AGENTS.md や CLAUDE.md に指示を追加し、メモ、テスト結果、セルを Zoshyt に表示します。"
+description: "Claude Code のプラグインを入れるか、AGENTS.md に指示を追加し、メモやテスト結果を Zoshyt に表示します。"
 h1: "エージェントに Zoshyt の使い方を伝える"
 updated: 2026-12-26
 ---
+
+Claude Code では Zoshyt のプラグインをインストールします。ほかのエージェントでは、プロジェクトに短い指示を一度貼り付けます。
+
+## Claude Code: プラグインをインストールする
+
+プラグインが Claude に Zoshyt のコマンドを教えるので、何も貼り付ける必要はありません。次のコマンドを一度だけ実行します。
+
+```sh
+claude plugin marketplace add turman17/zoshyt
+claude plugin install zoshyt@zoshyt
+```
+
+次に、各プロジェクトで最初に一度 `/zoshyt:watch` と入力します。Claude が最初のメモを投稿し、それ以降はそのプロジェクトでセッションを始めるたびにペインがあることを把握します。ノートブックには `/zoshyt:notebook` と入力します。プラグインの中身は[テキストと小さなスクリプト一つ](https://github.com/turman17/zoshyt/tree/main/claude-plugin)です。
+
+## ほかのエージェント: 指示文を貼り付ける
 
 プロジェクトの `AGENTS.md` または `CLAUDE.md` に短い指示を一度貼り付けます。使う Zoshyt コマンドをエージェントに伝えると、メモ、テスト結果、ノートブックのセルがペインに表示されます。git の無視対象でない画像と Markdown ファイルは、この指示がなくても表示されます。
 

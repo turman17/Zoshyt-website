@@ -9,7 +9,7 @@ updated: 2026-12-26
 
 ## Що потрібно
 
-- macOS або Linux. Версії для Windows немає. У Linux тести запускали на Debian 12, але зображення в терміналі ще не перевіряли. Будемо вдячні за повідомлення про результати.
+- macOS або Linux. Версії для Windows немає. У Linux програму перевірили на Debian 12, а зображення в терміналі kitty. Будемо вдячні за повідомлення про результати.
 - Для графіків потрібен термінал із [протоколом Kitty graphics](https://sw.kovidgoyal.net/kitty/graphics-protocol/), наприклад Ghostty, kitty чи WezTerm. В інших терміналах замість графіка буде однорядкова заглушка.
 - Для блокнотів потрібен Python із `ipykernel` у вашому проєкті.
 
@@ -27,8 +27,10 @@ brew install turman17/tap/zoshyt
 [uv](https://docs.astral.sh/uv/) також встановить Python, якщо у вас його немає.
 
 ```sh
-uv tool install git+https://github.com/turman17/zoshyt
+uv tool install zoshyt
 ```
+
+Щоб спробувати без встановлення, виконайте `uvx zoshyt watch` у своєму проєкті. Агент зможе користуватися Zoshyt лише після встановлення.
 
 Якщо ви клонували репозиторій, виконайте в ньому `uv tool install .`.
 

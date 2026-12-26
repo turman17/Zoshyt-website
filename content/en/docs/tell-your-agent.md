@@ -1,9 +1,24 @@
 ---
 title: "Tell your agent about Zoshyt: AGENTS.md text"
-description: "Copy this text into AGENTS.md or CLAUDE.md so your coding agent posts notes, tests and notebook cells to Zoshyt."
+description: "Install the Claude Code plugin, or copy a text into AGENTS.md, so your coding agent posts notes, tests and cells to Zoshyt."
 h1: "Tell your agent"
 updated: 2026-12-26
 ---
+
+In Claude Code, install the Zoshyt plugin. For any other agent, paste a short text into your project once.
+
+## Claude Code: install the plugin
+
+The plugin teaches Claude the Zoshyt commands, so there is nothing to paste. Run this once:
+
+```sh
+claude plugin marketplace add turman17/zoshyt
+claude plugin install zoshyt@zoshyt
+```
+
+Then type `/zoshyt:watch` the first time in a project. Claude posts a first note, and from then on it knows about the pane whenever a session starts there. For a notebook, type `/zoshyt:notebook`. The plugin is [text and one small script](https://github.com/turman17/zoshyt/tree/main/claude-plugin).
+
+## Other agents: paste a text
 
 Paste a short text into your project's `AGENTS.md` or `CLAUDE.md`, once. It tells your coding agent which Zoshyt commands to use, so notes, test results and notebook cells show up in your pane. Images and Markdown files that git does not ignore appear without it.
 

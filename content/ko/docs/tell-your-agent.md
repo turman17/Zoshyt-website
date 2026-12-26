@@ -1,9 +1,24 @@
 ---
 title: "AGENTS.md에 Zoshyt 지침 추가하기"
-description: "AGENTS.md나 CLAUDE.md에 지침을 넣어 에이전트가 Zoshyt에 메모, 테스트, 노트북 셀을 올리게 합니다."
+description: "Claude Code 플러그인을 설치하거나 AGENTS.md에 지침을 넣어 에이전트가 Zoshyt에 메모와 테스트를 올리게 합니다."
 h1: "에이전트에게 Zoshyt 사용법 알리기"
 updated: 2026-12-26
 ---
+
+Claude Code에서는 Zoshyt 플러그인을 설치하세요. 다른 에이전트라면 프로젝트에 짧은 지침을 한 번 붙여 넣으세요.
+
+## Claude Code: 플러그인 설치하기
+
+플러그인이 Claude에게 Zoshyt 명령을 알려 주므로 붙여 넣을 것이 없습니다. 다음 명령을 한 번 실행하세요.
+
+```sh
+claude plugin marketplace add turman17/zoshyt
+claude plugin install zoshyt@zoshyt
+```
+
+그런 다음 각 프로젝트에서 처음 한 번 `/zoshyt:watch`를 입력하세요. Claude가 첫 메모를 올리고, 그 뒤로는 그 프로젝트에서 세션을 시작할 때마다 패널이 있다는 것을 압니다. 노트북에는 `/zoshyt:notebook`을 입력하세요. 플러그인은 [텍스트와 작은 스크립트 하나](https://github.com/turman17/zoshyt/tree/main/claude-plugin)로 이루어져 있습니다.
+
+## 다른 에이전트: 지침 붙여 넣기
 
 프로젝트의 `AGENTS.md`나 `CLAUDE.md`에 짧은 지침을 한 번 붙여 넣으세요. 에이전트가 사용할 Zoshyt 명령을 알면 메모, 테스트 결과, 노트북 셀이 패널에 표시됩니다. git이 무시하지 않는 이미지와 Markdown 파일은 지침 없이도 표시됩니다.
 

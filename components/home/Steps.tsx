@@ -5,7 +5,7 @@ import Tabs from './Tabs';
 
 export default function Steps({ locale }: { locale: Locale }) {
   const { title, items } = getSite(locale).home.steps;
-  const { install, watch, agentText } = getShared();
+  const { install, watch, plugin, agentFile, agentText } = getShared();
   const code = [
     <Tabs
       key="install"
@@ -13,7 +13,14 @@ export default function Steps({ locale }: { locale: Locale }) {
       tabs={install.map(({ name, commands }) => ({ name, panel: <CodeBox locale={locale} code={commands.join('\n')} lang="sh" prompt /> }))}
     />,
     <CodeBox key="watch" locale={locale} code={watch} lang="sh" prompt />,
-    <CodeBox key="agent" locale={locale} code={agentText} lang="md" />,
+    <Tabs
+      key="agent"
+      label={items[2].title}
+      tabs={[
+        { name: plugin.name, panel: <CodeBox locale={locale} code={plugin.commands.join('\n')} lang="sh" prompt /> },
+        { name: agentFile, panel: <CodeBox locale={locale} code={agentText} lang="md" /> },
+      ]}
+    />,
   ];
   return (
     <section id="start" className="steps">

@@ -118,7 +118,7 @@
         },
         {
           "title": "에이전트에게 사용법 알리기",
-          "text": "프로젝트의 AGENTS.md나 CLAUDE.md에 이 지침을 한 번 붙여 넣으세요."
+          "text": "Claude Code에서는 플러그인을 설치하고 프로젝트마다 한 번 /zoshyt:watch를 입력하세요. 다른 에이전트는 AGENTS.md에 지침을 붙여 넣으세요."
         }
       ]
     },
@@ -172,7 +172,7 @@
         },
         {
           "q": "Windows에서도 작동하나요?",
-          "a": "macOS와 Linux에서만 작동합니다. Linux는 Debian 12에서 테스트를 실행했지만 터미널의 이미지 표시는 아직 확인하지 않았습니다. 사용해 보셨다면 [GitHub에 결과를 알려 주세요](https://github.com/turman17/zoshyt/issues)."
+          "a": "macOS와 Linux에서만 작동합니다. Linux에서는 Debian 12에서 작동을, kitty에서 이미지 표시를 확인했습니다. 사용해 보셨다면 [GitHub에 결과를 알려 주세요](https://github.com/turman17/zoshyt/issues)."
         },
         {
           "q": "어떻게 업데이트하거나 삭제하나요?",

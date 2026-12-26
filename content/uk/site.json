@@ -118,7 +118,7 @@
         },
         {
           "title": "Розкажіть агенту про Zoshyt",
-          "text": "Один раз вставте текст у AGENTS.md або CLAUDE.md проєкту."
+          "text": "У Claude Code встановіть плагін і один раз у кожному проєкті введіть /zoshyt:watch. Для інших агентів вставте текст у AGENTS.md."
         }
       ]
     },
@@ -172,7 +172,7 @@
         },
         {
           "q": "Чи працює це у Windows?",
-          "a": "Лише в macOS і Linux. У Linux тести запускали на Debian 12, але зображення там ще не перевіряли в терміналі. Якщо спробуєте, [повідомте про результат на GitHub](https://github.com/turman17/zoshyt/issues)."
+          "a": "Лише в macOS і Linux. У Linux програму перевірили на Debian 12, а зображення в терміналі kitty. Якщо спробуєте, [повідомте про результат на GitHub](https://github.com/turman17/zoshyt/issues)."
         },
         {
           "q": "Як оновити або видалити Zoshyt?",

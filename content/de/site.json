@@ -118,7 +118,7 @@
         },
         {
           "title": "Sag es deinem Agenten",
-          "text": "Füge diesen Text einmal in die AGENTS.md oder CLAUDE.md des Projekts ein."
+          "text": "Installiere in Claude Code das Plugin und gib einmal pro Projekt /zoshyt:watch ein. Für andere Agenten füge den Text in die AGENTS.md ein."
         }
       ]
     },
@@ -172,7 +172,7 @@
         },
         {
           "q": "Läuft es unter Windows?",
-          "a": "Nein, nur unter macOS und Linux. Unter Linux liefen die Tests auf Debian 12, aber wie die Bilder dort in einem Terminal aussehen, wurde noch nicht geprüft. Wenn du es ausprobierst, hilft [ein Bericht auf GitHub](https://github.com/turman17/zoshyt/issues)."
+          "a": "Nein, nur unter macOS und Linux. Unter Linux wurde es auf Debian 12 geprüft, die Bilder in kitty. Wenn du es ausprobierst, hilft [ein Bericht auf GitHub](https://github.com/turman17/zoshyt/issues)."
         },
         {
           "q": "Wie aktualisiere oder entferne ich es?",

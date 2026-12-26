@@ -1,9 +1,24 @@
 ---
 title: "Deinem Agenten Zoshyt erklären: Text für AGENTS.md"
-description: "Kopiere diesen Text in AGENTS.md oder CLAUDE.md, damit dein Coding-Agent Notizen, Tests und Zellen an Zoshyt sendet."
+description: "Installiere das Plugin für Claude Code oder kopiere einen Text in AGENTS.md, damit dein Agent Notizen und Tests zeigt."
 h1: "Sag es deinem Agenten"
 updated: 2026-12-26
 ---
+
+Installiere in Claude Code das Zoshyt-Plugin. Für jeden anderen Agenten fügst du einmal einen kurzen Text in dein Projekt ein.
+
+## Claude Code: das Plugin installieren
+
+Das Plugin bringt Claude die Zoshyt-Befehle bei, du musst also nichts einfügen. Führe das einmal aus:
+
+```sh
+claude plugin marketplace add turman17/zoshyt
+claude plugin install zoshyt@zoshyt
+```
+
+Gib dann beim ersten Mal in einem Projekt `/zoshyt:watch` ein. Claude sendet eine erste Notiz und weiß von da an bei jedem Sitzungsstart in diesem Projekt von dem Pane. Für ein Notebook gibst du `/zoshyt:notebook` ein. Das Plugin besteht aus [Text und einem kleinen Skript](https://github.com/turman17/zoshyt/tree/main/claude-plugin).
+
+## Andere Agenten: einen Text einfügen
 
 Füge einmal einen kurzen Text in die `AGENTS.md` oder `CLAUDE.md` deines Projekts ein. Er sagt deinem Coding-Agenten, welche Zoshyt-Befehle er nutzen soll, damit Notizen, Testergebnisse und Notebook-Zellen in deinem Pane erscheinen. Bilder und Markdown-Dateien, die git nicht ignoriert, erscheinen auch ohne ihn.
 
