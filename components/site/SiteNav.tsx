@@ -14,10 +14,10 @@ export default function SiteNav({ locale, path }: { locale: Locale; path: string
         <a href={localeHref(locale, '/#how-it-works')}>{nav.how}</a>
       </li>
       <li>
-        <PageLink locale={locale} path="articles/" current={path}>{nav.guides}</PageLink>
+        <PageLink locale={locale} path="articles/" current={path} inside={/^(guides|articles)\//.test(path)}>{nav.guides}</PageLink>
       </li>
       <li>
-        <PageLink locale={locale} path="docs/install/">{nav.docs}</PageLink>
+        <PageLink locale={locale} path="docs/install/" current={path} inside={path.startsWith('docs/')}>{nav.docs}</PageLink>
       </li>
       <li>
         <StarLink locale={locale} />
@@ -25,19 +25,26 @@ export default function SiteNav({ locale, path }: { locale: Locale; path: string
     </ul>
   );
   return (
-    <header>
-      <a href={localeHref(locale, '/')}>
-        <img src={`${BASE_PATH}/favicon.svg`} alt="" width="34" height="34" />
-        {SITE_NAME}
-      </a>
-      <nav aria-label={nav.label}>{links}</nav>
-      <LanguageSwitch locale={locale} path={path} />
-      <PageLink locale={locale} path="docs/install/">{nav.install}</PageLink>
-      {/* For phones: the design shows either this menu or the links above */}
-      <details data-menu="site">
-        <summary>{nav.menu}</summary>
-        {links}
-      </details>
+    <header className="site-nav" data-home={path === '' ? '' : undefined}>
+      <div className="wrap">
+        {/* The wordmark starts with the З of «зошит» */}
+        <a className="brand" href={localeHref(locale, '/')}>
+          <img src={`${BASE_PATH}/favicon.svg`} alt="" width="34" height="34" />
+          <span>
+            <span aria-hidden="true">З</span>
+            <span className="sr-only">{SITE_NAME[0]}</span>
+            {SITE_NAME.slice(1)}
+          </span>
+        </a>
+        <nav className="site-links" aria-label={nav.label}>{links}</nav>
+        <LanguageSwitch locale={locale} path={path} />
+        <PageLink className="btn btn-ink" locale={locale} path="docs/install/">{nav.install}</PageLink>
+        {/* On narrow screens this menu replaces the links above */}
+        <details className="site-menu" data-menu="site">
+          <summary>{nav.menu}</summary>
+          <nav aria-label={nav.menu}>{links}</nav>
+        </details>
+      </div>
       <MenuCloser />
     </header>
   );

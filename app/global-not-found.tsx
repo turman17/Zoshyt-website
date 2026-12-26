@@ -14,11 +14,11 @@ export default function NotFound() {
   return (
     <RootDocument locale={DEFAULT_LOCALE}>
       <PageShell locale={DEFAULT_LOCALE} path="">
-        <h1>{title}</h1>
-        <p>{text}</p>
-        <p>
-          <a href={localeHref(DEFAULT_LOCALE, '/')}>{back}</a>
-        </p>
+        <div className="wrap not-found">
+          <h1>{title}</h1>
+          <p>{text}</p>
+          <a className="btn btn-ink" href={localeHref(DEFAULT_LOCALE, '/')}>{back}</a>
+        </div>
       </PageShell>
     </RootDocument>
   );
