@@ -3,10 +3,10 @@ import { getSite } from '@/app/content';
 import type { Locale } from '@/app/i18n/locales';
 import { REPO_URL } from '@/app/site';
 
-/** Read by scripts/stars.mjs before the build; null while there are none. `next dev` works without the file. */
+/** Read by scripts/stars.mjs before the build; null while there are none. `next dev` works without the file. Tests give their own STARS_FILE. */
 function readStars(): number | null {
   try {
-    return JSON.parse(readFileSync('.generated/stars.json', 'utf8')).stars;
+    return JSON.parse(readFileSync(process.env.STARS_FILE ?? '.generated/stars.json', 'utf8')).stars;
   } catch {
     return null;
   }
