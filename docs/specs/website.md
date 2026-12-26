@@ -2,7 +2,8 @@
 Goal: a calm, professional site that gets a developer from a search or an AI answer to a running
 `zoshyt watch`, in their own language.
 Users / context: people who use Claude Code, Codex or another terminal agent, and data people who
-work in notebooks. Many ask for images in Claude Code's terminal, which it does not show by itself.
+work in notebooks. Many ask for images in Claude Code's terminal. Since 2.1.353
+(December 2026) it shows small previews in Ghostty, kitty and iTerm2, so the texts must not say it shows none.
 
 ## Design
 - The preview in `docs/plans/website.status/mock/` sets the look: warm paper, large serif headings,
