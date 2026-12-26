@@ -23,6 +23,8 @@ test('the film starts after the page has loaded, and Pause stops all that moves'
   await expect.poll(() => page.locator('video').evaluate((v: HTMLVideoElement) => v.currentTime)).toBeGreaterThan(0);
   expect(new Set(asked).size).toBe(1);
   expect(asked[0]).toContain(FILM.src);
+  // Chrome lists a film only when its download has ended, and it can play before that
+  await page.waitForFunction(() => performance.getEntriesByType('resource').some((e) => e.name.endsWith('.mp4')));
   const [loaded, film] = await page.evaluate(() => [
     performance.getEntriesByType('navigation').map((e) => (e as PerformanceNavigationTiming).loadEventStart)[0],
     performance.getEntriesByType('resource').find((e) => e.name.endsWith('.mp4'))!.startTime,
