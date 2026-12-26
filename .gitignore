@@ -1,0 +1,9 @@
+node_modules/
+.next/
+out/
+test-results/
+.DS_Store
+docs/plans/*.status/
+*.tsbuildinfo
+CLAUDE.md
+.claude/
