@@ -1,26 +1,112 @@
 ---
-title: Data analysis with Claude Code
-description: A worked example of data analysis with Claude Code and a live notebook in the terminal, with plots you can see as they appear.
-h1: Data analysis with Claude Code
+title: "Data analysis with Claude Code: a worked example"
+description: "Analyze data with Claude Code in a live notebook: a small example with a table, a correlation and a plot."
+h1: "Data analysis with Claude Code"
 updated: 2026-12-26
 ---
 
-Claude Code can analyse data in a live notebook. You see each cell, table and plot in a pane beside it.
+For data analysis with Claude Code, give the agent a shared notebook. It adds cells, runs them and keeps variables, while you check tables and plots as they appear. This example uses made-up sales data and Zoshyt, but the same habits work with any notebook tool.
 
-## Start
+## Why a notebook
 
-[Install Zoshyt](/docs/install/), then open the pane:
+A script runs from the start every time, and its plot is a file you must open. A notebook keeps the loaded data in memory and puts each result under the code that made it. You can check a step before the next one builds on it.
+
+## Set up
+
+You need macOS or Linux, a terminal with the Kitty graphics protocol, and [Zoshyt](/docs/install/).
 
 ```sh
-zoshyt watch
+uv add --dev ipykernel pandas matplotlib
+zoshyt open shop.ipynb
 ```
+
+Run the second command in a pane beside Claude Code. Then add the [notebook text](/docs/tell-your-agent/) to your project's instructions, with `shop.ipynb` as the file name.
+
+## The example
+
+The data is invented: one week of temperatures and iced drink sales in an imaginary café. You could ask: "Make this data and tell me whether iced drinks follow the temperature."
+
+### Cell 1: the data
+
+```sh
+zoshyt add shop.ipynb --run --about "Makes a small table of made-up daily sales." <<'EOF'
+import pandas as pd
+
+sales = pd.DataFrame({
+    "day": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+    "temperature": [12, 15, 19, 23, 18, 26, 21],
+    "iced": [34, 61, 95, 128, 90, 160, 111],
+})
+sales.to_csv("sales.csv", index=False)
+sales
+EOF
+```
+
+The command prints the cell number and the table. In the pane, you see the same table.
+
+### Cell 2: one number
+
+```sh
+zoshyt add shop.ipynb --run --about "Measures how closely iced drink sales follow the temperature." <<'EOF'
+sales["temperature"].corr(sales["iced"]).round(3)
+EOF
+```
+
+The correlation is 0.998, because the data was invented to look tidy. Real sales are noisier.
+
+### Cell 3: a plot
+
+```sh
+zoshyt add shop.ipynb --run --about "Fits a straight line and plots it with the sales." <<'EOF'
+import numpy as np
+import matplotlib.pyplot as plt
+
+slope, start = np.polyfit(sales["temperature"], sales["iced"], 1)
+fig, ax = plt.subplots()
+ax.scatter(sales["temperature"], sales["iced"])
+ax.plot(sales["temperature"], start + slope * sales["temperature"])
+ax.set_xlabel("temperature, °C")
+ax.set_ylabel("iced drinks")
+plt.show()
+print(f"{slope:.1f} more iced drinks per degree")
+EOF
+```
+
+This printed `8.8 more iced drinks per degree`, and the plot appears in the pane. Press `z` to see it large. The agent can open the picture too:
+
+```sh
+zoshyt show shop.ipynb 3
+```
+
+It prints the source, the output and the path of a PNG file. Claude can then look at the plot instead of guessing what it shows.
+
+## Check the work
+
+- Read the code behind a surprising number. Press `c` for explanations in plain words, but check the code, since they can be wrong.
+- Select a cell and say "why this line?". The agent runs `zoshyt show shop.ipynb --selected` to read it.
+- Fix a cell with `zoshyt edit`, then rerun it with `zoshyt run shop.ipynb 3`.
+- Before you trust a result, run `zoshyt run shop.ipynb --all`. It starts a fresh kernel, so leftover variables cannot help.
+
+Seven days of one café prove little. A correlation also does not show that warmth causes the sales. Ask the agent what else could explain it.
+
+## Privacy
+
+The notebook runs on your computer. Claude Code itself is an AI service, so what the agent reads, including cell output, goes to the provider you use. Explanations via `c` send only code, never outputs. Start with `--no-ai` to turn them off. Do not give an agent data that you may not share.
+
+## Other ways
+
+Claude Code can also write scripts and save plots as files; then see [images in Claude Code](/guides/images-in-claude-code/). If you edit cells by hand, [euporie or netbook](/guides/jupyter-in-the-terminal/) may fit better. JupyterLab in the browser is the right tool for interactive widgets.
 
 ## Questions
 
-### Is Zoshyt free?
+### Can Claude read my CSV file?
 
-Yes. It is open source under the MIT licence.
+It can read files in your project with its tools, and code in a cell can load them with pandas. Both may send content to the model provider.
 
-### Does it work on Windows?
+### Does the notebook work later in Jupyter?
 
-No. It runs on macOS and Linux.
+Yes, it is a standard `.ipynb`. Do not keep it open in JupyterLab and Zoshyt at once, since either can overwrite the other.
+
+### Does Zoshyt need a Claude subscription?
+
+No. Only the explanations need the `claude` command. The notebook and the watch pane work without it.

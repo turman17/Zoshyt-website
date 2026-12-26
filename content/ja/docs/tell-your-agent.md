@@ -1,0 +1,83 @@
+---
+title: "Zoshyt の指示を AGENTS.md に追加"
+description: "AGENTS.md や CLAUDE.md に指示を追加し、メモ、テスト結果、セルを Zoshyt に表示します。"
+h1: "エージェントに Zoshyt の使い方を伝える"
+updated: 2026-12-26
+---
+
+プロジェクトの `AGENTS.md` または `CLAUDE.md` に短い指示を一度貼り付けます。使う Zoshyt コマンドをエージェントに伝えると、メモ、テスト結果、ノートブックのセルがペインに表示されます。git の無視対象でない画像と Markdown ファイルは、この指示がなくても表示されます。
+
+エージェントに合わせてファイルを選びます。
+
+- **Codex** は [`AGENTS.md`](https://learn.chatgpt.com/docs/agent-configuration/agents-md) を読みます。
+- **Claude Code** は `CLAUDE.md` を読み、プロジェクトに `CLAUDE.md` がない場合に限り `AGENTS.md` を読みます。両方ある場合は `CLAUDE.md` に `@AGENTS.md` の行を追加すると、一つの指示文を共有できます（[Claude Code のドキュメント](https://code.claude.com/docs/en/memory#agents-md)）。
+- **ほかのエージェント**では、そのエージェントが読むファイルを使います。指示文は通常の Markdown です。
+
+用途に合う部分を使います。前半は `zoshyt watch` 用、後半はノートブック用です。
+
+## 監視ペイン用
+
+以下の指示ブロックはエージェントが読むため、英語のままです。
+
+````markdown
+## Watch pane
+I watch this project in a zoshyt pane. New images, Markdown files and Mermaid files
+(`.mmd`) appear there by themselves.
+- Post a short note when you try something, and when you decide: what, why, and the result. Put a
+  formula where it helps, between `$$` on lines of its own:
+  ```sh
+  zoshyt post <<'EOF'
+  Trying ridge regression, because the features are correlated:
+
+  $$\hat\beta = (X^T X + \lambda I)^{-1} X^T y$$
+  EOF
+  ```
+- Where a picture explains better than words, such as a flow, a design or a plan, put a `mermaid`
+  code block in the note.
+- Show an image, a diagram or a Markdown file that git ignores: `zoshyt post build/plot.png`.
+- Put `zoshyt test` in front of every command that runs tests, a linter or a build, such as
+  `zoshyt test pytest -q`. Its output and exit code stay the same, and I see the result. With `&&`
+  or a pipe: `zoshyt test bash -c '…'`.
+- When I say "this image", "this card", "this note" or "this failure", run
+  `zoshyt show --selected .` first: it prints the text of the note, the path of the file to open, or
+  the result of the run with its failures and the path of the whole output.
+````
+
+## ノートブック用
+
+````markdown
+## Notebook
+I watch `notes.ipynb` in a zoshyt pane. Use these commands and do not edit the file directly.
+- Add and run a cell (prints its number, then its output):
+  ```sh
+  zoshyt add notes.ipynb --run --about "Prints a greeting." <<'EOF'
+  print("hello")
+  EOF
+  ```
+- Add text: `zoshyt add notes.ipynb --markdown`, with the text on stdin. Where a picture explains
+  better, such as a flow or a design, put a `mermaid` code block in it.
+- Fix cell 3: `zoshyt edit notes.ipynb 3` with the new source on stdin, then
+  `zoshyt run notes.ipynb 3`.
+- Whenever you add or edit a code cell, pass `--about` with 1-3 plain sentences, without code, that
+  say what it does.
+- See cell 3 with its plots: `zoshyt show notes.ipynb 3` prints the paths of PNG files; open them.
+- When I say "this cell", "this chart" or "this table", I mean the cell selected in my pane. Run
+  `zoshyt show notes.ipynb --selected` first: it prints that cell with its number and plots.
+- Variables persist between cells. `zoshyt run notes.ipynb --all` starts afresh.
+````
+
+## 動作を確認する
+
+エージェントを再起動して新しい指示を読み込ませます。そのあと、次に何をするかをメモに投稿するように頼みます。ペインにメモが出なければ、以下を確認してください。
+
+- 同じプロジェクトフォルダーでペインが `zoshyt watch` を実行しています。
+- エージェントにシェルコマンドを実行する権限があります。
+- 指示文はエージェントが読むファイルにあります。複数のペインが開いている場合、`--selected` は最後に選択を動かしたペインを使います。
+
+## 指示の意図
+
+`--about` は各セルに短い説明を保存します。`c` を押すと、AI に別途問い合わせずにコードの説明を読めます。`zoshyt test` はコマンドの出力と終了コードをそのまま残すため、エージェントは従来と同じ結果を読み取れます。`--selected` なら、画面上の対象を言葉で説明せずに指し示せます。
+
+プロジェクトに合わせて指示を書き換えてください。独自のテストコマンドを指定したり、不要なら数式のルールを削ったりできます。指示は強制されないため、エージェントが忘れることもあります。メモやテストカードがなければ指示を思い出させてください。
+
+関連項目は [プロジェクトを監視する](/docs/watch/) と [実行中のノートブック](/docs/notebook/) です。
