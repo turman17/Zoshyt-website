@@ -9,10 +9,15 @@ export function Inline({ text, locale }: { text: string; locale: Locale }) {
   return <TokenList tokens={marked.Lexer.lexInline(text)} locale={locale} />;
 }
 
-/** The text of a page. Rendered at build time; the parser never reaches the browser. */
-export default function Markdown({ article, locale }: { article: Article; locale: Locale }) {
+/**
+ * The text of a page: its `intro`, the direct answer before the first heading, or the `rest`.
+ * Rendered at build time; the parser never reaches the browser.
+ */
+export default function Markdown({ article, locale, part }: { article: Article; locale: Locale; part: 'intro' | 'rest' }) {
+  const first = article.tokens.findIndex((t) => t.type === 'heading');
+  const end = first < 0 ? article.tokens.length : first;
   let heading = 0;
-  return article.tokens.map((token, i) =>
+  return (part === 'intro' ? article.tokens.slice(0, end) : article.tokens.slice(end)).map((token, i) =>
     token.type === 'heading' ? (
       <Heading key={i} token={token as Tokens.Heading} id={article.headings[heading++].id} locale={locale} />
     ) : (
@@ -82,7 +87,7 @@ function Block({ token: t, locale }: { token: Token; locale: Locale }) {
 /** The first column names the row, so its cells are row headings. */
 function Table({ table, locale }: { table: Tokens.Table; locale: Locale }) {
   return (
-    <div data-table="" tabIndex={0} role="region" aria-label={getSite(locale).common.table}>
+    <div className="table" data-table="" tabIndex={0} role="region" aria-label={getSite(locale).common.table}>
       <table>
         <thead>
           <tr>

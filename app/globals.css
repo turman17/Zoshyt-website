@@ -1,12 +1,129 @@
-/* Only what keeps the plain pages inside a phone's width; the design replaces this file. */
+/* Tokens, base and the shared parts: buttons, code, menu, footer, 404. Reading pages: components/article/article.css.
+   Fonts: components/site/Fonts.tsx. Two widths matter: 1000px (the menu folds) and 700px (phones). */
+
 :root {
   color-scheme: light dark;
+  --cream: #fef4e7; /* the ground of the film */
+  --orange: #ff9500;
+  --spiral: #b4bfd6;
+  --night: #1f1f28; /* terminal panes, the same in both themes */
+  --night-text: #dcd7ba;
+  --serif: "Source Serif 4", "Source Serif 4 Fallback", Georgia, serif;
+  --sans: Onest, "Onest Fallback", system-ui, sans-serif;
+  --mono: "JetBrains Mono", "JetBrains Mono Fallback", ui-monospace, monospace;
+  --tracking: -0.022em;
+  --leading: 1.55; /* text */
+  --leading-title: 1.07;
+  --gutter: 48px;
+  --nav-h: 76px;
+  --h1: clamp(44px, 6.1vw, 88px);
+  --h2: clamp(34px, 4vw, 56px);
+}
+:root,
+.cream {
+  --paper: #fbf8f2;
+  --card: #f4efe5;
+  --line: #e0d9cb;
+  --ink: #141414;
+  --body: #3b3831;
+  --soft: #5e5a52;
+  --burnt: #a95500; /* the preview's #b25a00 is below AA on cards */
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #141414;
+    --card: #1f1e1b;
+    --line: #37342e;
+    --ink: #f4efe5;
+    --body: #d3ccbe;
+    --soft: #a8a191;
+    --burnt: #ffa733;
+    --logo-edge: #4a463e;
+  }
+}
+/* A part that stays light and cream in both themes, as the film is */
+.cream {
+  color-scheme: light;
+  background: var(--cream);
+  color: var(--ink);
+}
+
+/* System fonts for Chinese, Japanese and Korean. Latin letters inside keep the site's fonts. */
+html[lang="ja"] {
+  --serif: "Source Serif 4", "Hiragino Mincho ProN", "Yu Mincho", YuMincho, "Noto Serif CJK JP", serif;
+  --sans: Onest, "Hiragino Sans", "Yu Gothic UI", "Noto Sans CJK JP", sans-serif;
+}
+html[lang="ko"] {
+  --serif: "Source Serif 4", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans CJK KR", sans-serif;
+  --sans: Onest, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans CJK KR", sans-serif;
+  word-break: keep-all;
+}
+html[lang="zh-CN"] {
+  --serif: "Source Serif 4", "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", "Microsoft YaHei", serif;
+  --sans: Onest, "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+}
+html:is([lang="ja"], [lang="ko"], [lang="zh-CN"]) {
+  --tracking: 0;
+  --leading: 1.8;
+  --leading-title: 1.3;
+  --h1: clamp(36px, 5vw, 72px);
+  --h2: clamp(29px, 3.3vw, 46px);
+}
+html[lang="ja"] :is(h1, h2, h3) {
+  word-break: auto-phrase;
+}
+
+*,
+::before,
+::after {
+  box-sizing: border-box;
+}
+html {
+  scroll-padding-top: calc(var(--nav-h) + 24px);
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
 }
 body {
-  margin: 0 auto;
-  max-width: 70rem;
-  padding: 0 1rem;
-  overflow-wrap: anywhere;
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 400 17px / var(--leading) var(--sans);
+  -webkit-font-smoothing: antialiased;
+  overflow-wrap: break-word;
+}
+h1,
+h2,
+h3,
+p,
+ul,
+ol,
+dl,
+dd,
+figure,
+blockquote,
+pre {
+  margin: 0;
+}
+h1,
+h2,
+h3 {
+  font: 500 var(--h2) / var(--leading-title) var(--serif);
+  letter-spacing: var(--tracking);
+  text-wrap: balance;
+}
+h1 {
+  font-size: var(--h1);
+}
+h3 {
+  font-size: clamp(28px, 2.9vw, 42px);
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+b,
+strong {
+  font-weight: 600;
 }
 img,
 video,
@@ -14,7 +131,386 @@ svg {
   max-width: 100%;
   height: auto;
 }
-pre,
-[data-table] {
+code,
+pre {
+  font-family: var(--mono);
+  font-variant-ligatures: none;
+}
+pre {
   overflow-x: auto;
+}
+:focus-visible {
+  outline: 2px solid var(--burnt);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+main:focus {
+  outline: none;
+}
+::selection {
+  background: var(--orange);
+  color: #141414;
+}
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+/* The column of the page. Sections of the home page get it until they bring their own styles. */
+.wrap,
+:where(main > section) {
+  width: 100%;
+  max-width: 1320px;
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.skip {
+  position: fixed;
+  z-index: 20;
+  top: 12px;
+  left: 12px;
+  padding: 10px 16px;
+  border-radius: 9px;
+  background: var(--ink);
+  color: var(--paper);
+  font-weight: 500;
+}
+.skip:not(:focus) {
+  transform: translateY(-80px);
+}
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 46px;
+  padding: 6px 20px;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: var(--card);
+  color: var(--ink);
+  font-size: 15.5px;
+  font-weight: 500;
+  line-height: 1.3;
+  transition: background-color 0.15s, border-color 0.15s;
+}
+.btn:hover {
+  border-color: var(--soft);
+}
+.btn-ink {
+  border-color: var(--ink);
+  background: var(--ink);
+  color: var(--paper);
+}
+.btn-ink:hover {
+  border-color: var(--body);
+  background: var(--body);
+}
+.star {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+.star svg {
+  flex: none;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.4;
+  stroke-linejoin: round;
+}
+.star:hover svg {
+  fill: var(--orange);
+}
+.star span {
+  color: var(--soft);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Code with a copy button: components/site/CodeBox.tsx */
+.code {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: start;
+  min-width: 0;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--card);
+}
+.code pre {
+  padding: 18px 8px 18px 22px;
+  overflow-x: auto;
+  border-radius: 12px 0 0 12px;
+  font-size: 15px;
+  line-height: 1.75;
+  tab-size: 4;
+}
+.code pre:focus-visible {
+  outline-offset: -2px;
+}
+.code .prompt::before {
+  content: "> ";
+  color: var(--burnt);
+}
+.code button {
+  min-height: 32px;
+  margin: 14px 12px 12px;
+  padding: 4px 12px;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  background: var(--paper);
+  color: var(--ink);
+  font: 500 13.5px/1.3 var(--sans);
+  cursor: pointer;
+}
+.code button:hover {
+  border-color: var(--soft);
+}
+
+/* Menu */
+.site-nav {
+  position: sticky;
+  z-index: 10;
+  top: 0;
+  background: color-mix(in srgb, var(--ground) 92%, transparent);
+  backdrop-filter: blur(10px);
+  --ground: var(--paper);
+}
+.site-nav > .wrap {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  height: var(--nav-h);
+  font-size: 15px;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  margin-right: auto;
+  font: 600 21px/1 var(--mono);
+  letter-spacing: -0.04em;
+}
+.brand img {
+  border-radius: 9px;
+  box-shadow: 0 0 0 1px var(--logo-edge, transparent);
+}
+.site-nav ul,
+.site-footer ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.site-links ul {
+  display: flex;
+  gap: 30px;
+}
+.site-nav :is(ul a, summary) {
+  text-underline-offset: 7px;
+  text-decoration-thickness: 1.5px;
+}
+.site-nav ul a:hover,
+.site-nav ul a[aria-current] {
+  text-decoration-line: underline;
+  text-decoration-color: var(--orange);
+}
+.site-nav .btn {
+  min-height: 38px;
+  padding: 4px 15px;
+  font-size: 14.5px;
+  white-space: nowrap;
+}
+.site-nav summary {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 38px;
+  cursor: pointer;
+  list-style: none;
+  white-space: nowrap;
+}
+.site-nav summary::-webkit-details-marker {
+  display: none;
+}
+.site-nav summary::after {
+  content: "";
+  width: 6px;
+  height: 6px;
+  margin: -3px 2px 0;
+  border: solid currentColor;
+  border-width: 0 1.5px 1.5px 0;
+  transform: rotate(45deg);
+}
+.site-nav details[open] > summary::after {
+  margin-top: 4px;
+  transform: rotate(225deg);
+}
+.language {
+  position: relative;
+}
+.language svg {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.2;
+}
+.language ul {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: -14px;
+  width: max-content;
+  padding: 8px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--paper);
+  box-shadow: 0 18px 40px -18px #0006;
+}
+.language li a {
+  display: block;
+  padding: 7px 28px 7px 12px;
+  border-radius: 7px;
+}
+.site-nav .language li a:is(:hover, [aria-current]) {
+  background: var(--card);
+  text-decoration: none;
+}
+.site-menu {
+  display: none;
+}
+@media (prefers-color-scheme: light) {
+  body:not(:has(.not-found)) > .site-nav[data-home] {
+    --ground: var(--cream);
+  }
+}
+
+/* Footer */
+.site-footer {
+  padding: 56px 0 40px;
+  border-top: 1px solid var(--line);
+  font-size: 15px;
+}
+.site-footer .columns {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 40px;
+}
+.site-footer :is(p, a) {
+  color: var(--soft);
+}
+.site-footer p b {
+  display: block;
+  margin-bottom: 10px;
+  color: var(--ink);
+}
+.site-footer h2 {
+  margin-bottom: 10px;
+  font: 600 15px/1.55 var(--sans);
+  letter-spacing: 0;
+}
+.site-footer li a {
+  display: inline-block;
+  padding: 4px 0;
+}
+.site-footer a:is(:hover, [aria-current]) {
+  color: var(--ink);
+}
+.site-footer a:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.site-footer .word {
+  display: block;
+  width: min(100%, 58.3%);
+  margin: 88px 0 30px;
+  fill: currentColor;
+}
+.languages {
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+}
+.languages ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 18px;
+}
+
+/* 404 */
+.not-found {
+  padding-block: clamp(72px, 14vh, 160px);
+}
+.not-found h1 {
+  max-width: 12ch;
+}
+.not-found p {
+  margin: 26px 0 28px;
+  color: var(--body);
+  font-size: 20px;
+}
+
+@media (max-width: 1000px) {
+  .site-links {
+    display: none;
+  }
+  .site-nav > .wrap {
+    gap: 18px;
+  }
+  .site-menu {
+    display: block;
+  }
+  .site-menu nav {
+    position: absolute;
+    inset: 100% 0 auto;
+    max-height: calc(100dvh - var(--nav-h));
+    padding: 4px var(--gutter) 20px;
+    overflow-y: auto;
+    border-block: 1px solid var(--line);
+    background: var(--ground);
+    box-shadow: 0 24px 40px -24px #0005;
+  }
+  .site-menu li + li {
+    border-top: 1px solid var(--line);
+  }
+  .site-menu li a {
+    display: flex;
+    padding: 14px 0;
+    font-size: 18px;
+  }
+}
+@media (max-width: 700px) {
+  :root {
+    --gutter: 20px;
+  }
+  .site-nav > .wrap {
+    gap: 14px;
+  }
+  .language summary span {
+    display: none;
+  }
+  .language ul {
+    right: -90px;
+  }
+  .site-footer .columns {
+    grid-template-columns: 1fr 1fr;
+    gap: 32px 20px;
+  }
+  .site-footer .columns > p {
+    grid-column: 1 / -1;
+  }
+  .site-footer .word {
+    width: 100%;
+    margin-top: 56px;
+  }
+  .code pre {
+    padding-left: 16px;
+    font-size: 13px;
+  }
 }

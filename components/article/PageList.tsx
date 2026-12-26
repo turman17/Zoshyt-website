@@ -6,7 +6,7 @@ import PageLink from '@/components/site/PageLink';
 /** The guides and articles with their descriptions, for /articles/. */
 export default function PageList({ locale }: { locale: Locale }) {
   return (['guides', 'articles'] as const).map((kind) => (
-    <section key={kind} aria-labelledby={kind}>
+    <section className="page-list" key={kind} aria-labelledby={kind}>
       <h2 id={kind}>{getSite(locale).list[kind]}</h2>
       <ul>
         {pagesOf(kind).map((page) => {

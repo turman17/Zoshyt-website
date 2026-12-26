@@ -7,7 +7,7 @@ import SiteNav from './SiteNav';
 export default function PageShell({ locale, path, children }: { locale: Locale; path: string; children: React.ReactNode }) {
   return (
     <>
-      <a href="#main">{getSite(locale).nav.skip}</a>
+      <a className="skip" href="#main">{getSite(locale).nav.skip}</a>
       <SiteNav locale={locale} path={path} />
       <main id="main" tabIndex={-1}>
         {children}
