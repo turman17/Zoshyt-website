@@ -38,8 +38,8 @@ function homeNodes(locale: Locale): Node[] {
     },
     {
       '@type': 'VideoObject',
-      name: home.hero.film,
-      description: home.hero.text,
+      name: home.title,
+      description: home.hero.film,
       thumbnailUrl: asset(FILM.poster),
       contentUrl: asset(FILM.src),
       uploadDate: `${FILM.uploadDate}T00:00:00Z`,

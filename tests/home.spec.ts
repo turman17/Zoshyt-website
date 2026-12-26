@@ -60,12 +60,37 @@ test.describe('with reduced motion', () => {
   });
 });
 
-test('with data saving there is only the picture', async ({ page }) => {
+test('with data saving nothing moves until Play', async ({ page }) => {
   await page.addInitScript(() => Object.defineProperty(navigator, 'connection', { value: { saveData: true } }));
   const asked = films(page);
   await page.goto('', { waitUntil: 'networkidle' });
   await expect(page.locator('.film button')).toHaveAccessibleName(hero.play);
   expect(asked).toEqual([]);
+  expect(await states(page)).toEqual([]);
+});
+
+test('a browser that refuses the film still gets a switch for all that moves', async ({ page }) => {
+  await page.addInitScript(() => (HTMLMediaElement.prototype.play = () => Promise.reject(new DOMException('no', 'NotAllowedError'))));
+  await page.goto('', { waitUntil: 'networkidle' });
+  const button = page.locator('.film button');
+  await expect(button).toHaveAccessibleName(hero.play);
+  expect(await states(page)).toEqual([]);
+  await button.click();
+  await expect(button).toHaveAccessibleName(hero.pause);
+  expect(await states(page)).toContain('running');
+  await button.click();
+  await expect(button).toHaveAccessibleName(hero.play);
+  expect(new Set(await states(page))).toEqual(new Set(['paused']));
+});
+
+test('what happens in the film can be read beside it, once', async ({ page }) => {
+  await page.goto('');
+  await expect(page.locator('.film p')).toHaveText(hero.film);
+  await expect(page.locator('.film img')).toHaveAttribute('alt', '');
+  const graph = JSON.parse((await page.locator('script[type="application/ld+json"]').textContent())!)['@graph'];
+  const video = graph.find((n: { '@type': string }) => n['@type'] === 'VideoObject');
+  expect(video.description).toBe(hero.film);
+  expect(video.name).toBe(getSite('en').home.title);
 });
 
 test('tabs work by mouse and keyboard, and each copies its own commands', async ({ page, context }) => {
@@ -93,18 +118,34 @@ test('tabs work by mouse and keyboard, and each copies its own commands', async 
   await expect.poll(clipboard).toBe(agentText);
 });
 
+/** All commands can be read, nothing moves, and no control is there that does nothing. */
+async function worksWithoutScripts(page: Page) {
+  for (const { name, commands } of install) {
+    await expect(page.locator('.tab-name', { hasText: name })).toBeVisible();
+    for (const command of commands) await expect(page.getByText(command, { exact: true })).toBeVisible();
+  }
+  await expect(page.getByRole('tab')).toHaveCount(0);
+  await expect(page.locator('main').getByRole('button')).toHaveCount(0);
+  await expect(page.locator('.film img')).toBeVisible();
+  await expect(page.locator('.film video')).toBeHidden();
+  // The drawings are whole, not stuck before their first line
+  await expect(page.locator('.draw').first()).toHaveCSS('opacity', '1', { timeout: 8000 });
+  await expect(page.locator('.pop').first()).toHaveCSS('opacity', '1');
+  expect(await states(page)).toEqual([]);
+}
+
 test.describe('without JavaScript', () => {
   test.use({ javaScriptEnabled: false });
-  test('all commands show, and there are no dead buttons for tabs and film', async ({ page }) => {
+  test('all commands show, nothing moves, and there are no dead buttons', async ({ page }) => {
     await page.goto('');
-    for (const { name, commands } of install) {
-      await expect(page.locator('.tab-name', { hasText: name })).toBeVisible();
-      for (const command of commands) await expect(page.getByText(command, { exact: true })).toBeVisible();
-    }
-    await expect(page.getByRole('tab')).toHaveCount(0);
-    await expect(page.locator('.film button')).toHaveCount(0);
-    await expect(page.locator('.film img')).toBeVisible();
+    await worksWithoutScripts(page);
   });
+});
+
+test('the same when the scripts do not arrive', async ({ page }) => {
+  await page.route('**/*.js', (route) => route.abort());
+  await page.goto('');
+  await worksWithoutScripts(page);
 });
 
 for (const width of [390, 1440]) {

@@ -18,6 +18,21 @@ test.describe('phone without JavaScript', () => {
     await menu.getByRole('link', { name: site.nav.docs, exact: true }).click();
     await expect(page).toHaveURL(new RegExp(`${BASE_PATH}/docs/install/$`));
   });
+
+  test('the open menu does not cover the part of the page it leads to', async ({ page }) => {
+    await page.goto('');
+    const menu = page.locator('details[data-menu="site"]');
+    await menu.locator('summary').click();
+    await menu.getByRole('link', { name: site.nav.how }).click();
+    await expect(page.locator('#how-it-works')).toBeInViewport();
+    await expect(menu.locator('nav')).not.toBeInViewport();
+  });
+});
+
+test('the menu bar stays on the screen while the page scrolls', async ({ page }) => {
+  await page.goto('');
+  await page.evaluate(() => scrollTo({ top: 2000, behavior: 'instant' }));
+  await expect(page.locator('.site-nav')).toBeInViewport();
 });
 
 test('the phone menu closes after a link to a part of the same page', async ({ page }) => {
