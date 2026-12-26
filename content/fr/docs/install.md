@@ -9,7 +9,7 @@ Installez Zoshyt sur macOS ou Linux avec Homebrew ou uv. Lancez ensuite `zoshyt 
 
 ## Ce qu'il vous faut
 
-- macOS ou Linux. Il n'y a pas de version Windows. Sous Linux, les tests ont tourné sur Debian 12, mais l'affichage des images dans un terminal n'y a pas encore été vérifié. Les retours sont bienvenus.
+- macOS ou Linux. Il n'y a pas de version Windows. Sous Linux, il a été vérifié sur Debian 12, avec les images dans kitty. Les retours sont bienvenus.
 - Un terminal avec le [protocole Kitty graphics](https://sw.kovidgoyal.net/kitty/graphics-protocol/) pour voir les graphiques, comme Ghostty, kitty ou WezTerm. Dans les autres terminaux, un graphique est un simple repère d'une ligne.
 - Pour les notebooks, Python avec `ipykernel` dans votre projet.
 
@@ -27,8 +27,10 @@ brew install turman17/tap/zoshyt
 [uv](https://docs.astral.sh/uv/) télécharge aussi Python si vous n'en avez pas.
 
 ```sh
-uv tool install git+https://github.com/turman17/zoshyt
+uv tool install zoshyt
 ```
+
+Pour l'essayer sans rien installer, lancez `uvx zoshyt watch` dans votre projet. Votre agent ne pourra l'utiliser qu'une fois Zoshyt installé.
 
 Depuis un clone du dépôt, exécutez plutôt `uv tool install .`.
 

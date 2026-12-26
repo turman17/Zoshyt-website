@@ -19,8 +19,9 @@ const link = (locale: Locale, page: Page) => {
 
 function homeMarkdown(locale: Locale): string {
   const { home, footer } = getSite(locale);
-  const { install, watch, agentText } = getShared();
-  const commands = [install.map((i) => `${i.name}:\n\n${code(i.commands.join('\n'))}`).join('\n\n'), code(watch), code(agentText, 'md')];
+  const { install, watch, plugin, agentFile, agentText } = getShared();
+  const named = ({ name, commands }: { name: string; commands: string[] }) => `${name}:\n\n${code(commands.join('\n'))}`;
+  const commands = [install.map(named).join('\n\n'), code(watch), `${named(plugin)}\n\n${agentFile}:\n\n${code(agentText, 'md')}`];
   return [
     `# ${home.hero.title}`,
     `${footer.word}: ${footer.meaning}`,
@@ -61,7 +62,7 @@ export function llmsIndex(): string {
     `> ${home.hero.text}`,
     home.facts.map((f) => `- ${inlineText(f)}`).join('\n'),
     `Website: ${SITE_URL}. Source: ${REPO_URL}. Licence: ${LICENSE_URL}.`,
-    section(nav.install, getShared().install.map((i) => `- ${i.name}: \`${i.commands.join(' && ')}\``)),
+    section(nav.install, [...getShared().install, { ...getShared().plugin, name: `${getShared().plugin.name} (plugin)` }].map((i) => `- ${i.name}: \`${i.commands.join(' && ')}\``)),
     section(nav.docs, [`- [${home.title}](${SITE_URL}${markdownPath(homePage.path)}): ${home.description}`, ...pagesOf('docs').map(mdLink)]),
     section(list.guides, pagesOf('guides').map(mdLink)),
     section(list.articles, pagesOf('articles').map(mdLink)),

@@ -3,7 +3,7 @@ import { getShared, getSite } from '../app/content';
 import { FILM } from '../app/site';
 
 const { hero, steps, questions } = getSite('en').home;
-const { install, agentText } = getShared();
+const { install, plugin, agentFile, agentText } = getShared();
 
 /** Collects the addresses of the films that the page asks for. */
 function films(page: Page) {
@@ -98,7 +98,8 @@ test('what happens in the film can be read beside it, once', async ({ page }) =>
 test('tabs work by mouse and keyboard, and each copies its own commands', async ({ page, context }) => {
   await context.grantPermissions(['clipboard-read', 'clipboard-write']);
   await page.goto('');
-  const start = page.locator('#start');
+  const start = page.locator('#start li').first();
+  const agent = page.locator('#start li').last();
   const clipboard = () => page.evaluate(() => navigator.clipboard.readText());
   const copy = () => start.getByRole('tabpanel').getByRole('button').click();
   const [brew, uv] = install.map(({ name }) => start.getByRole('tab', { name }));
@@ -116,13 +117,16 @@ test('tabs work by mouse and keyboard, and each copies its own commands', async 
   await expect(brew).toHaveAttribute('aria-selected', 'true');
   await expect(start.getByText(install[0].commands[0])).toBeVisible();
 
-  await start.locator('[data-code="md"] button').click();
+  await agent.getByRole('tabpanel').getByRole('button').click();
+  await expect.poll(clipboard).toBe(plugin.commands.join('\n'));
+  await agent.getByRole('tab', { name: agentFile }).click();
+  await agent.getByRole('tabpanel').getByRole('button').click();
   await expect.poll(clipboard).toBe(agentText);
 });
 
 /** All commands can be read, nothing moves, and no control is there that does nothing. */
 async function worksWithoutScripts(page: Page) {
-  for (const { name, commands } of install) {
+  for (const { name, commands } of [...install, plugin]) {
     await expect(page.locator('.tab-name', { hasText: name })).toBeVisible();
     for (const command of commands) await expect(page.getByText(command, { exact: true })).toBeVisible();
   }

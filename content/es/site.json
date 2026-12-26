@@ -118,7 +118,7 @@
         },
         {
           "title": "Explícaselo a tu agente",
-          "text": "Pega este texto en el AGENTS.md o CLAUDE.md del proyecto, una sola vez."
+          "text": "En Claude Code, instala el plugin y escribe /zoshyt:watch una vez en cada proyecto. Para otros agentes, pega el texto en AGENTS.md."
         }
       ]
     },
@@ -172,7 +172,7 @@
         },
         {
           "q": "¿Funciona en Windows?",
-          "a": "No, solo en macOS y Linux. En Linux las pruebas se ejecutaron en Debian 12, pero todavía no hemos comprobado cómo se ven las imágenes en una terminal allí. Si lo pruebas, [un informe en GitHub](https://github.com/turman17/zoshyt/issues) ayuda."
+          "a": "No, solo en macOS y Linux. En Linux se comprobó en Debian 12, con las imágenes en kitty. Si lo pruebas, [un informe en GitHub](https://github.com/turman17/zoshyt/issues) ayuda."
         },
         {
           "q": "¿Cómo lo actualizo o lo elimino?",

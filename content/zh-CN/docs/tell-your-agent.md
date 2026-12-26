@@ -1,9 +1,24 @@
 ---
 title: "在 AGENTS.md 中添加 Zoshyt 说明"
-description: "将说明复制到 AGENTS.md 或 CLAUDE.md，让智能体把笔记、测试结果和笔记本单元格发布到 Zoshyt。"
+description: "安装 Claude Code 插件，或将说明复制到 AGENTS.md，让智能体把笔记和测试结果发布到 Zoshyt。"
 h1: "告诉智能体如何使用 Zoshyt"
 updated: 2026-12-26
 ---
+
+在 Claude Code 中，安装 Zoshyt 插件即可。使用其他智能体时，把一段简短的说明粘贴到项目中，一次即可。
+
+## Claude Code：安装插件
+
+插件会教 Claude 使用 Zoshyt 命令，因此无需粘贴任何内容。运行一次以下命令：
+
+```sh
+claude plugin marketplace add turman17/zoshyt
+claude plugin install zoshyt@zoshyt
+```
+
+然后在每个项目中首次使用时输入 `/zoshyt:watch`。Claude 会发布第一条笔记，此后每次在该项目中开始会话时，它都知道有这个窗格。使用笔记本时，输入 `/zoshyt:notebook`。插件只包含[文本和一个小脚本](https://github.com/turman17/zoshyt/tree/main/claude-plugin)。
+
+## 其他智能体：粘贴说明
 
 把一段简短的说明粘贴到项目的 `AGENTS.md` 或 `CLAUDE.md`，一次即可。说明会告诉编程智能体该用哪些 Zoshyt 命令，让你在窗格里看到笔记、测试结果和笔记本单元格。git 未忽略的图片和 Markdown 文件会自动显示。
 

@@ -9,7 +9,7 @@ updated: 2026-12-26
 
 ## 安装条件
 
-- macOS 或 Linux。没有 Windows 版。Linux 上在 Debian 12 跑过测试，还未在终端中检查过图片显示效果。欢迎反馈使用结果。
+- macOS 或 Linux。没有 Windows 版。Linux 上已在 Debian 12 检查过，并在 kitty 中检查了图片显示。欢迎反馈使用结果。
 - 要查看绘图，你需要支持 [Kitty graphics 协议](https://sw.kovidgoyal.net/kitty/graphics-protocol/)的终端，例如 Ghostty、kitty 或 WezTerm。其他终端会用一行占位文字代替绘图。
 - 要使用笔记本，项目中需要带 `ipykernel` 的 Python 环境。
 
@@ -27,8 +27,10 @@ brew install turman17/tap/zoshyt
 如果还没有 Python，[uv](https://docs.astral.sh/uv/) 也会帮你安装。
 
 ```sh
-uv tool install git+https://github.com/turman17/zoshyt
+uv tool install zoshyt
 ```
+
+想先试用而不安装，可在项目中运行 `uvx zoshyt watch`。安装之后，智能体才能使用它。
 
 如果你克隆了仓库，请在仓库中改用 `uv tool install .`。
 

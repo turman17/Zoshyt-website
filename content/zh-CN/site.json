@@ -118,7 +118,7 @@
         },
         {
           "title": "告诉智能体使用方法",
-          "text": "将这段说明粘贴到项目的 AGENTS.md 或 CLAUDE.md，一次即可。"
+          "text": "在 Claude Code 中安装插件，然后在每个项目里输入一次 /zoshyt:watch。使用其他智能体时，将说明粘贴到 AGENTS.md。"
         }
       ]
     },
@@ -172,7 +172,7 @@
         },
         {
           "q": "支持 Windows 吗？",
-          "a": "只支持 macOS 和 Linux。Linux 上在 Debian 12 跑过测试，还未在终端中检查过图片显示效果。如果你试过，欢迎[在 GitHub 上反馈](https://github.com/turman17/zoshyt/issues)。"
+          "a": "只支持 macOS 和 Linux。Linux 上已在 Debian 12 检查过，并在 kitty 中检查了图片显示。如果你试过，欢迎[在 GitHub 上反馈](https://github.com/turman17/zoshyt/issues)。"
         },
         {
           "q": "怎么更新或卸载？",

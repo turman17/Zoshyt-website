@@ -1,9 +1,24 @@
 ---
 title: "Conte ao agente sobre o Zoshyt: texto para AGENTS.md"
-description: "Copie este texto no AGENTS.md ou CLAUDE.md para o seu agente de código enviar notas, testes e células ao Zoshyt."
+description: "Instale o plugin do Claude Code ou copie um texto no AGENTS.md para o seu agente enviar notas e testes ao Zoshyt."
 h1: "Conte ao seu agente"
 updated: 2026-12-26
 ---
+
+No Claude Code, instale o plugin do Zoshyt. Para qualquer outro agente, cole um texto curto no seu projeto, uma vez só.
+
+## Claude Code: instale o plugin
+
+O plugin ensina ao Claude os comandos do Zoshyt, então não há nada para colar. Execute isto uma vez só:
+
+```sh
+claude plugin marketplace add turman17/zoshyt
+claude plugin install zoshyt@zoshyt
+```
+
+Depois digite `/zoshyt:watch` na primeira vez em um projeto. O Claude publica uma primeira nota e, a partir daí, conhece o painel sempre que uma sessão começa nesse projeto. Para um notebook, digite `/zoshyt:notebook`. O plugin é [texto e um pequeno script](https://github.com/turman17/zoshyt/tree/main/claude-plugin).
+
+## Outros agentes: cole um texto
 
 Cole um texto curto no `AGENTS.md` ou `CLAUDE.md` do seu projeto, uma vez só. Ele diz ao seu agente de código quais comandos do Zoshyt usar, para que notas, resultados de testes e células do notebook apareçam no seu painel. Imagens e arquivos Markdown que o git não ignora aparecem sem ele.
 
