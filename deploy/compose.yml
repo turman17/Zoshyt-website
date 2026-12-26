@@ -1,0 +1,17 @@
+name: zoshyt-website
+
+services:
+  site:
+    container_name: zoshyt-website
+    # Built on the server by scripts/deploy.sh; there is no registry.
+    image: zoshyt-website:${IMAGE_TAG:?set IMAGE_TAG}
+    pull_policy: never
+    restart: unless-stopped
+    mem_limit: 64m
+    ports:
+      - "127.0.0.1:3040:80"
+    logging:
+      driver: json-file
+      options:
+        max-size: 10m
+        max-file: "3"

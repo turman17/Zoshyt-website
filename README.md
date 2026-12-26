@@ -13,7 +13,6 @@ npm start            # serves the built out/ on PORT, or 3005
 - Address and base path: `app/site.ts`. List of pages: `app/content/pages.ts`.
 - `npm run build` reads the star count, draws the share pictures that changed (`public/og/`, not in git), exports
   `out/` and adds the Markdown version of each page, `llms.txt` and `llms-full.txt`.
-- `.github/workflows/deploy.yml` tests and deploys `main`, and rebuilds it once a day for the star count.
-  GitHub switches the daily run off after 60 days without activity in the repository, and the number then stays as it
-  is. To switch it on again: Actions → Deploy to GitHub Pages → Enable workflow, or `gh workflow enable deploy.yml`,
-  then `gh workflow run deploy.yml` for a new number at once.
+- `.github/workflows/check.yml` runs all checks for `main` and pull requests. It does not deploy.
+- Deploy: `scripts/deploy.sh <ssh host>` runs the checks and starts this commit in a container on the server
+  (`deploy/`). The star count is the one of that moment, so deploy again for a new number.
