@@ -2,9 +2,9 @@ import type { CSSProperties } from 'react';
 import PointerDrift from './PointerDrift';
 
 /** Seconds until a line or a dot appears, in a loop of 17 s. */
-const at = (delay: number) => ({ '--d': `${delay.toFixed(2)}s` }) as CSSProperties;
+export const at = (delay: number) => ({ '--d': `${delay.toFixed(2)}s` }) as CSSProperties;
 /** How many pixels a drawing moves with the pointer. */
-const drift = (pixels: number) => ({ '--k': `${pixels}px` }) as CSSProperties;
+export const drift = (pixels: number) => ({ '--k': `${pixels}px` }) as CSSProperties;
 
 const HOT = [[119, 138], [168, 177], [150, 155], [79, 96], [76, 96], [80, 111], [134, 127], [89, 113], [164, 146], [157, 158], [216, 214], [199, 193], [92, 118], [116, 115], [97, 108]];
 const ICED = [[166, 143], [152, 164], [79, 222], [172, 136], [117, 177], [138, 169], [189, 112], [107, 186], [149, 141], [179, 134], [217, 107], [133, 158], [93, 201], [76, 210], [185, 120]];
@@ -15,7 +15,7 @@ const BOXES = [
   { word: 'Test', y: 240, delay: 3.6 },
 ];
 
-function Line({ d, delay, className = '' }: { d: string; delay: number; className?: string }) {
+export function Line({ d, delay, className = '' }: { d: string; delay: number; className?: string }) {
   return <path pathLength="1" className={`draw ${className}`.trim()} style={at(delay)} d={d} />;
 }
 

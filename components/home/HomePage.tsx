@@ -3,6 +3,7 @@ import type { Locale } from '@/app/i18n/locales';
 import { Inline } from '@/components/article/Markdown';
 import StarLink from '@/components/site/StarLink';
 import Hero from './Hero';
+import { EndSketches } from './MoreSketches';
 import { NotebookPane, TestsPane, WatchPane } from './Panes';
 import Questions from './Questions';
 import Steps from './Steps';
@@ -51,8 +52,9 @@ export default function HomePage({ locale }: { locale: Locale }) {
         </div>
       </section>
       <Questions locale={locale} />
-      <section className="end rise">
-        <div>
+      <section className="end">
+        <EndSketches />
+        <div className="end-card rise">
           <h2>
             {end.title}
             <span className="cursor" aria-hidden="true" />

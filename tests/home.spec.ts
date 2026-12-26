@@ -197,3 +197,44 @@ test('the first question is open and the panes have one description each', async
   for (const pane of await page.locator('.term').all()) await expect(pane).toHaveAccessibleName(/\S/);
   await expect(page.getByRole('heading', { name: steps.title })).toBeVisible();
 });
+
+test('the drawings at the end start when they come into view, and Pause shows them whole', async ({ page }) => {
+  await page.goto('');
+  const button = page.locator('.film button');
+  await expect(button).toHaveAccessibleName(hero.pause);
+  const terminal = page.locator('.terminal');
+  const word = terminal.locator('text');
+  await expect(word).toHaveCSS('opacity', '0');
+  const state = () => terminal.locator('.draw').first().evaluate((e) => e.getAnimations()[0].playState);
+  expect(await state()).toBe('paused');
+  await terminal.scrollIntoViewIfNeeded();
+  await expect.poll(state).toBe('running');
+  await expect(word).toHaveCSS('opacity', '1', { timeout: 8000 });
+  await button.click();
+  // This one has never been in view
+  await expect(page.locator('.coffee .draw').first()).toHaveCSS('opacity', '1');
+  expect(new Set(await states(page))).toEqual(new Set(['paused']));
+});
+
+for (const width of [390, 901, 1100, 1440, 1920]) {
+  test(`the drawings at the end stay off the texts and inside the page, ${width} px`, async ({ page }) => {
+    await page.setViewportSize({ width, height: 900 });
+    for (const locale of ['', 'de/', 'uk/']) {
+      await page.goto(locale);
+      const { shown, bad } = await page.evaluate(() => {
+        const visible = (selector: string) => [...document.querySelectorAll(selector)].map((e) => [e, e.getBoundingClientRect()] as const).filter(([, r]) => r.width > 0);
+        const drawings = visible('.sketch-more');
+        const others = [...drawings, ...visible('#questions :is(h2, details), .end-card')];
+        const bad = drawings.flatMap(([e, a]) => [
+          ...(a.left < 0 || a.right > innerWidth ? [`${e.classList} leaves the page`] : []),
+          ...others
+            .filter(([o, b]) => o !== e && a.left < b.right && b.left < a.right && a.top < b.bottom && b.top < a.bottom)
+            .map(([o]) => `${e.classList} over ${o.tagName} ${o.classList}`),
+        ]);
+        return { shown: drawings.length, bad };
+      });
+      expect(bad, locale).toEqual([]);
+      expect(shown).toBe(width === 390 ? 3 : 9);
+    }
+  });
+}

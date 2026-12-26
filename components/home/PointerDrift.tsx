@@ -2,9 +2,25 @@
 
 import { useEffect, useRef } from 'react';
 
-/** Lets its children follow the pointer a little: --x and --y go from -0.5 to 0.5 across the window. */
-export default function PointerDrift({ children }: { children: React.ReactNode }) {
+/**
+ * Lets its drawings follow the pointer a little: --x and --y go from -0.5 to 0.5 across the window.
+ * Marks each one with data-seen while it is on the screen.
+ */
+export default function PointerDrift({ className, children }: { className?: string; children: React.ReactNode }) {
   const box = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    const seen = new IntersectionObserver(
+      (entries) => {
+        for (const { target, isIntersecting, intersectionRatio } of entries) {
+          if (!isIntersecting) target.removeAttribute('data-seen');
+          else if (intersectionRatio >= 0.4) target.setAttribute('data-seen', '');
+        }
+      },
+      { threshold: [0, 0.4] },
+    );
+    for (const drawing of box.current!.children) seen.observe(drawing);
+    return () => seen.disconnect();
+  }, []);
   useEffect(() => {
     if (!matchMedia('(hover: hover) and (min-width: 901px) and (prefers-reduced-motion: no-preference)').matches) return;
     const move = (e: PointerEvent) => {
@@ -15,7 +31,7 @@ export default function PointerDrift({ children }: { children: React.ReactNode }
     return () => removeEventListener('pointermove', move);
   }, []);
   return (
-    <div ref={box} aria-hidden="true">
+    <div ref={box} className={className} aria-hidden="true">
       {children}
     </div>
   );
