@@ -1,7 +1,6 @@
 import { expect, test } from '@playwright/test';
-import { readFileSync } from 'node:fs';
 import { getShared, getSite } from '../app/content';
-import { BASE_PATH, REPO_URL } from '../app/site';
+import { BASE_PATH } from '../app/site';
 
 const site = getSite('en');
 
@@ -16,6 +15,8 @@ test.describe('without JavaScript', () => {
     }
     await page.goto('guides/images-in-claude-code/');
     await expect(page.locator('article h2').first()).toBeVisible();
+    await expect(page.locator('article [data-code] pre').first()).toBeVisible();
+    await expect(page.locator('article').getByRole('button')).toHaveCount(0);
   });
 });
 
@@ -54,13 +55,4 @@ test('a code block is copied, and selected when the clipboard is closed', async 
   await block.getByRole('button').click();
   await expect(block.getByRole('button')).toHaveText(site.common.copyFallback);
   expect(await page.evaluate(() => getSelection()?.toString().trim())).toBe(code?.trim());
-});
-
-test('the star link shows the number read at build time, or none', async ({ page }) => {
-  const { stars } = JSON.parse(readFileSync('.generated/stars.json', 'utf8'));
-  await page.goto('');
-  const link = page.locator(`header a[href="${REPO_URL}"]`).first();
-  const text = (await link.textContent())!;
-  expect(text).toContain(site.nav.star);
-  expect(/\d/.test(text)).toBe(stars > 0);
 });

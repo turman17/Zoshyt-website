@@ -279,12 +279,15 @@ main:focus {
 
 /* Menu */
 .site-nav {
-  position: sticky;
+  position: relative;
   z-index: 10;
   top: 0;
   background: color-mix(in srgb, var(--ground) 92%, transparent);
   backdrop-filter: blur(10px);
   --ground: var(--paper);
+}
+.site-nav[data-sticky] {
+  position: sticky; /* set by MenuCloser: an open menu that nothing closes must not stay over the page */
 }
 .site-nav > .wrap {
   display: flex;

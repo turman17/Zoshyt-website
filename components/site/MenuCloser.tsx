@@ -2,9 +2,13 @@
 
 import { useEffect } from 'react';
 
-/** Closes the open menus (details[data-menu]) on Escape, a click outside or a click on one of their links. Without it they still open and close. */
+/**
+ * Closes the open menus (details[data-menu]) on Escape, a click outside or a click on one of their links, and lets
+ * the menu bar stay on the screen. Without it menus still open and close, and the bar scrolls away with an open one.
+ */
 export default function MenuCloser() {
   useEffect(() => {
+    document.querySelector('.site-nav')?.setAttribute('data-sticky', '');
     const open = () => document.querySelectorAll<HTMLDetailsElement>('details[data-menu][open]');
     const onClick = (e: MouseEvent) => {
       const target = e.target as Element;
