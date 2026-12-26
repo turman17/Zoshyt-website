@@ -1,11 +1,13 @@
 'use client';
 
 import { useId, useRef, useState } from 'react';
+import { useReady } from '@/components/site/useReady';
 
 type Props = { label: string; tabs: { name: string; panel: React.ReactNode }[] };
 
-/** Tabs with arrow keys. Every panel is in the page; home.css hides the others only where scripts run. */
+/** Tabs with arrow keys. Until the scripts run there are no tabs: all panels show, each with its name. */
 export default function Tabs({ label, tabs }: Props) {
+  const ready = useReady();
   const id = useId();
   const list = useRef<HTMLDivElement>(null);
   const [active, setActive] = useState(0);
@@ -19,6 +21,18 @@ export default function Tabs({ label, tabs }: Props) {
     (list.current!.children[next] as HTMLElement).focus();
   }
 
+  if (!ready) {
+    return (
+      <div className="tabs">
+        {tabs.map(({ name, panel }) => (
+          <div key={name}>
+            <p className="tab-name">{name}</p>
+            {panel}
+          </div>
+        ))}
+      </div>
+    );
+  }
   return (
     <div className="tabs">
       <div ref={list} role="tablist" aria-label={label} onKeyDown={onKeyDown}>
@@ -29,8 +43,7 @@ export default function Tabs({ label, tabs }: Props) {
         ))}
       </div>
       {tabs.map(({ name, panel }, i) => (
-        <div key={name} role="tabpanel" id={`${id}p${i}`} aria-labelledby={`${id}t${i}`} data-active={i === active}>
-          <p className="tab-name">{name}</p>
+        <div key={name} role="tabpanel" id={`${id}p${i}`} aria-labelledby={`${id}t${i}`} hidden={i !== active}>
           {panel}
         </div>
       ))}

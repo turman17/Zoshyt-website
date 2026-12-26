@@ -540,29 +540,14 @@
   font-weight: 500;
 }
 .steps .tab-name {
-  display: none;
   padding: 16px 22px 0;
 }
-@media (scripting: enabled) {
-  /* Beside the tabs, so that it leaves the commands their full width */
-  .tabs .code button {
-    position: absolute;
-    top: 7px;
-    right: 12px;
-    margin: 0;
-  }
-  .tabs [data-active="false"] {
-    display: none;
-  }
-}
-/* Without scripts all panels show, each with its name */
-@media (scripting: none) {
-  .tabs [role="tablist"] {
-    display: none;
-  }
-  .steps .tab-name {
-    display: block;
-  }
+/* Beside the tabs, so that it leaves the commands their full width */
+.tabs [role="tabpanel"] .code button {
+  position: absolute;
+  top: 7px;
+  right: 12px;
+  margin: 0;
 }
 
 /* Privacy: a dark band in the light theme, a card in the dark one */
@@ -715,10 +700,26 @@
   }
 }
 
-/* The pause button of the film stops everything that moves by itself */
-main:has(.film[data-stopped]) .hero-paper::before,
-main:has(.film[data-stopped]) :is(.draw, .pop, .flip > *, .cursor) {
+/* The button of the film stops everything that moves by itself, and without the button nothing moves.
+   Film.tsx sets data-motion: none before the scripts run, then still, playing or paused. */
+main:not(:has(.film:is([data-motion="playing"], [data-motion="paused"]))) .hero-paper::before,
+main:not(:has(.film:is([data-motion="playing"], [data-motion="paused"]))) :is(.draw, .pop, .flip > *, .cursor) {
+  animation: none;
+}
+main:has(.film[data-motion="paused"]) .hero-paper::before,
+main:has(.film[data-motion="paused"]) :is(.draw, .pop, .flip > *, .cursor) {
   animation-play-state: paused;
+}
+/* The drawings wait for the scripts that draw them, and show whole if none come in 4 s */
+@media (scripting: enabled) and (prefers-reduced-motion: no-preference) {
+  main:has(.film:not([data-motion])) :is(.draw, .pop) {
+    animation: wait 1ms 4s backwards;
+  }
+}
+@keyframes wait {
+  from {
+    opacity: 0;
+  }
 }
 @media (prefers-reduced-motion: reduce) {
   .hero-paper::before,
