@@ -1,7 +1,7 @@
 ---
 title: "Guides and articles for terminal coding agents"
 description: "Guides and articles about images, notebooks, diagrams and test results when you work with a coding agent."
-h1: "Guides"
+h1: "Guides and articles"
 updated: 2026-12-26
 ---
 

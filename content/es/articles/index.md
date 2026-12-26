@@ -1,7 +1,7 @@
 ---
 title: "Guías y artículos sobre agentes de código en terminal"
 description: "Guías y artículos sobre imágenes, notebooks, diagramas y resultados de pruebas al trabajar con un agente de código."
-h1: "Guías"
+h1: "Guías y artículos"
 updated: 2026-12-26
 ---
 

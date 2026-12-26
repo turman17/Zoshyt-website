@@ -1,7 +1,7 @@
 ---
 title: "Anleitungen und Artikel zu Coding-Agenten im Terminal"
 description: "Anleitungen und Artikel zu Bildern, Notebooks, Diagrammen und Testergebnissen bei der Arbeit mit Coding-Agenten."
-h1: "Anleitungen"
+h1: "Anleitungen und Artikel"
 updated: 2026-12-26
 ---
 

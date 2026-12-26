@@ -490,7 +490,20 @@ main:focus {
     --gutter: 20px;
   }
   .site-nav > .wrap {
-    gap: 14px;
+    gap: 13px;
+    font-size: 14px;
+  }
+  .brand {
+    gap: 8px;
+    font-size: 18px;
+  }
+  .brand img {
+    width: 30px;
+    height: 30px;
+  }
+  .site-nav .btn {
+    padding: 4px 11px;
+    font-size: 13.5px;
   }
   .language summary span {
     display: none;
@@ -512,5 +525,17 @@ main:focus {
   .code pre {
     padding-left: 16px;
     font-size: 13px;
+  }
+}
+@media (max-width: 380px) {
+  .site-nav > .wrap {
+    gap: 10px;
+  }
+  .brand {
+    gap: 7px;
+    font-size: 16px;
+  }
+  .site-nav .btn {
+    padding: 4px 8px;
   }
 }
