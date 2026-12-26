@@ -75,6 +75,10 @@
   width: 100%;
   height: 100%;
 }
+/* Without scripts a browser puts its own empty player over the picture */
+.film:not([data-motion]) video {
+  visibility: hidden;
+}
 .film button {
   position: absolute;
   right: 2%;

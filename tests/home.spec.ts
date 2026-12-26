@@ -127,6 +127,7 @@ async function worksWithoutScripts(page: Page) {
   await expect(page.getByRole('tab')).toHaveCount(0);
   await expect(page.locator('main').getByRole('button')).toHaveCount(0);
   await expect(page.locator('.film img')).toBeVisible();
+  await expect(page.locator('.film video')).toBeHidden();
   // The drawings are whole, not stuck before their first line
   await expect(page.locator('.draw').first()).toHaveCSS('opacity', '1', { timeout: 8000 });
   await expect(page.locator('.pop').first()).toHaveCSS('opacity', '1');
