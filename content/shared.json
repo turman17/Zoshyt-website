@@ -1,0 +1,51 @@
+{
+  "install": [
+    {
+      "name": "Homebrew",
+      "commands": [
+        "brew trust turman17/tap",
+        "brew install turman17/tap/zoshyt"
+      ]
+    },
+    {
+      "name": "uv",
+      "commands": [
+        "uv tool install git+https://github.com/turman17/zoshyt"
+      ]
+    }
+  ],
+  "watch": "zoshyt watch",
+  "agentText": "## Watch pane\nI watch this project in a zoshyt pane. New images, Markdown files and Mermaid files (`.mmd`) appear there by themselves.\n- Post a short note when you try something, and when you decide: what, why, and the result. Put a formula where it helps, between `$$` on lines of its own:\n  ```sh\n  zoshyt post <<'EOF'\n  Trying ridge regression, because the features are correlated:\n\n  $$\\hat\\beta = (X^T X + \\lambda I)^{-1} X^T y$$\n  EOF\n  ```\n- Where a picture explains better than words, such as a flow, a design or a plan, put a `mermaid` code block in the note.\n- Show an image, a diagram or a Markdown file that git ignores: `zoshyt post build/plot.png`.\n- Put `zoshyt test` in front of every command that runs tests, a linter or a build, such as `zoshyt test pytest -q`. Its output and exit code stay the same, and I see the result. With `&&` or a pipe: `zoshyt test bash -c '…'`.\n- When I say \"this image\", \"this card\", \"this note\" or \"this failure\", run `zoshyt show --selected .` first: it prints the text of the note, the path of the file to open, or the result of the run with its failures and the path of the whole output.",
+  "panes": {
+    "watch": {
+      "time": "note · 23:28",
+      "status": "coffee · card 2/2 · z open",
+      "keys": "j/k card  q quit"
+    },
+    "tests": {
+      "failedHead": "pytest -q · 23:28",
+      "failed": "✗ failed · 2 of 6 tests · 0.2 s",
+      "names": [
+        "tests/test_orders.py::test_a_started_carton_is_a_whole_one",
+        "tests/test_orders.py::test_nothing_to_order_when_the_fridge_is_full"
+      ],
+      "trace": "    def test_a_started_carton_is_a_whole_one():\n>       assert cartons({\"hot\": 10}) == 2\nE       AssertionError: assert 1 == 2\nE        +  where 1 = cartons({'hot': 10})",
+      "where": "tests/test_orders.py:16: AssertionError",
+      "passedHead": "pytest -q · 23:29",
+      "passed": "✓ passed · 6 tests · 0.1 s",
+      "noteHead": "note · 23:29",
+      "failedStatus": "coffee · card 3/3 · z open",
+      "passedStatus": "coffee · card 4/4 · z open",
+      "keys": "j/k card  q quit"
+    },
+    "notebook": {
+      "code": "for kind in (\"hot\", \"iced\"):\n    ax.scatter(temp, sales[kind])\n    ax.plot(temp, fit[kind])",
+      "output": [
+        "hot: 263.6 -5.69 * temperature, R² = 0.80",
+        "iced: -67.3 +8.62 * temperature, R² = 0.88"
+      ],
+      "status": "sales.ipynb · cell 3/4 · z open",
+      "keys": "c code  j/k cell"
+    }
+  }
+}

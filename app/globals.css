@@ -1,0 +1,20 @@
+/* Only what keeps the plain pages inside a phone's width; the design replaces this file. */
+:root {
+  color-scheme: light dark;
+}
+body {
+  margin: 0 auto;
+  max-width: 70rem;
+  padding: 0 1rem;
+  overflow-wrap: anywhere;
+}
+img,
+video,
+svg {
+  max-width: 100%;
+  height: auto;
+}
+pre,
+[data-table] {
+  overflow-x: auto;
+}

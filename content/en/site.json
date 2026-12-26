@@ -1,0 +1,157 @@
+{
+  "nav": {
+    "label": "Main menu",
+    "skip": "Skip to the content",
+    "menu": "Menu",
+    "how": "How it works",
+    "guides": "Guides",
+    "docs": "Docs",
+    "star": "Star on GitHub",
+    "install": "Install",
+    "language": "Language"
+  },
+  "labels": {
+    "": "Home",
+    "docs/install/": "Install",
+    "docs/watch/": "Watch a project",
+    "docs/notebook/": "Notebook",
+    "docs/tell-your-agent/": "Tell your agent",
+    "articles/": "Guides and articles",
+    "guides/images-in-claude-code/": "Images in Claude Code",
+    "guides/jupyter-in-the-terminal/": "Jupyter in the terminal",
+    "guides/mermaid-in-the-terminal/": "Mermaid in the terminal",
+    "guides/test-results-beside-your-agent/": "Test results",
+    "articles/terminals-that-show-images/": "Terminals that show images",
+    "articles/data-analysis-with-claude-code/": "Data analysis with Claude Code",
+    "articles/follow-what-your-coding-agent-does/": "Follow your coding agent"
+  },
+  "footer": {
+    "word": "Зошит [zoˈʃɪt]",
+    "meaning": "Ukrainian for \"notebook\".",
+    "product": "Product",
+    "guides": "Guides",
+    "project": "Project",
+    "github": "GitHub",
+    "releases": "Releases",
+    "film": "Film"
+  },
+  "common": {
+    "copy": "Copy",
+    "copied": "Copied",
+    "copyFallback": "Press Ctrl+C or ⌘C",
+    "updated": "Updated",
+    "contents": "On this page",
+    "breadcrumbs": "Breadcrumbs",
+    "table": "Table",
+    "code": "Code"
+  },
+  "list": {
+    "guides": "Guides",
+    "articles": "Articles"
+  },
+  "notFound": {
+    "title": "This page does not exist",
+    "text": "The address may be old or mistyped.",
+    "back": "Go to the home page"
+  },
+  "home": {
+    "title": "Zoshyt: see what your coding agent makes",
+    "description": "A pane beside Claude Code, or any agent in your terminal. Plots, diagrams, formulas and test results appear there while it works.",
+    "updated": "2026-12-26",
+    "hero": {
+      "title": "See what your coding agent makes",
+      "text": "Zoshyt is a pane beside Claude Code, or any agent in your terminal. Plots, diagrams, formulas and test results appear there while it works.",
+      "install": "Install Zoshyt",
+      "film": "Real Claude Code sessions with a zoshyt pane",
+      "play": "Play",
+      "pause": "Pause"
+    },
+    "facts": [
+      "Works beside **Claude Code, Codex, Gemini CLI** and any other terminal agent",
+      "Draws in **Ghostty, kitty, WezTerm**",
+      "**macOS and Linux**",
+      "**Free, MIT licence**"
+    ],
+    "why": {
+      "label": "Why it exists",
+      "title": "Agents work in text. What they make often isn't.",
+      "text": "A plot is a file you have to go and open. A diagram is a block of code. A failed test is forty lines up. Zoshyt puts each one in front of you, in the terminal you already have open."
+    },
+    "watch": {
+      "title": "Every diagram and note, as it happens",
+      "text": "Leave `zoshyt watch` open. New images, Mermaid diagrams, Markdown files and formulas are drawn as soon as the agent saves them.",
+      "pane": {
+        "todo": "To do: some days we run **out of milk**. Find out why.",
+        "title": "How an order is made",
+        "flow": ["Count cups", "Work out milk", "Subtract fridge"],
+        "text": "The number of cartons, with h hot cups, i iced cups and f cartons in the fridge:",
+        "result": "cartons"
+      }
+    },
+    "tests": {
+      "title": "Red until it's green",
+      "text": "Put `zoshyt test` in front of any command. You see which tests failed and why, in one card that is replaced by the next run.",
+      "pane": {
+        "fixed": "**Fixed `cartons` in `orders.py`**: it now rounds up and stops at zero.",
+        "why": "`round` turned 1.2 cartons into 1, and a full fridge gave -4. All 6 tests pass."
+      }
+    },
+    "notebook": {
+      "title": "A notebook you both write in",
+      "text": "`zoshyt open notes.ipynb` is a live Jupyter notebook. You and the agent share one Python kernel, and the file stays a normal `.ipynb`.",
+      "plot": "Hot drinks fall and iced drinks rise with the temperature"
+    },
+    "steps": {
+      "title": "Start in three steps",
+      "items": [
+        { "title": "Install it", "text": "On macOS or Linux." },
+        { "title": "Open a pane beside your agent", "text": "Run it in the folder of your project." },
+        { "title": "Tell your agent about it", "text": "Paste this text into the project's AGENTS.md or CLAUDE.md, once." }
+      ]
+    },
+    "privacy": {
+      "title": "Your work stays on your computer",
+      "items": [
+        { "name": "Watching", "text": "Uses no AI and sends nothing from your project." },
+        { "name": "Updates", "text": "Asks GitHub for the newest version. You can turn it off." },
+        { "name": "Explanations", "text": "Only when you press c: the code of those cells goes to Claude. --no-ai turns it off." },
+        { "name": "Source", "text": "Open, under the MIT licence." }
+      ]
+    },
+    "questions": {
+      "title": "Questions",
+      "items": [
+        {
+          "q": "Can Claude Code show images in the terminal?",
+          "a": "Not by itself: it shows a text placeholder. Zoshyt draws them in a pane beside it, in any terminal that supports the Kitty graphics protocol."
+        },
+        {
+          "q": "Which terminals work?",
+          "a": "Plots need a terminal with the Kitty graphics protocol, such as Ghostty, kitty or WezTerm. In other terminals a plot is a one-line placeholder."
+        },
+        {
+          "q": "Is it a replacement for Jupyter?",
+          "a": "No. It opens and runs normal `.ipynb` files with a Python kernel, but it has no widgets and no editing inside the pane. See [the notebook](/docs/notebook/)."
+        },
+        {
+          "q": "Does it work with Codex and other agents?",
+          "a": "Yes. Any agent that can run a command in your terminal can use it. [Tell your agent](/docs/tell-your-agent/) about it once per project."
+        },
+        {
+          "q": "Does anything leave my computer?",
+          "a": "Watching sends nothing from your project. Zoshyt asks GitHub for the newest version, and explanations send the code of cells to Claude when you press `c`. You can turn both off."
+        },
+        { "q": "Is it free?", "a": "Yes. It is open source under the MIT licence." },
+        { "q": "Does it work on Windows?", "a": "No. It runs on macOS and Linux." },
+        {
+          "q": "How do I update or remove it?",
+          "a": "With Homebrew: `brew upgrade zoshyt` and `brew uninstall zoshyt`. With uv: `uv tool upgrade zoshyt` and `uv tool uninstall zoshyt`."
+        }
+      ]
+    },
+    "end": {
+      "title": "Open a pane.\nKeep your terminal.",
+      "install": "Install Zoshyt"
+    }
+  }
+}
