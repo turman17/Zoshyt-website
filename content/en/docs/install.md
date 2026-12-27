@@ -2,7 +2,7 @@
 title: "Install Zoshyt on macOS or Linux (Homebrew or uv)"
 description: "Install Zoshyt with Homebrew or uv, open a pane beside your coding agent, then update or remove it with one command."
 h1: "Install Zoshyt"
-updated: 2026-12-26
+updated: 2026-12-27
 ---
 
 Install Zoshyt on macOS or Linux with Homebrew or uv. Then run `zoshyt watch` in your project, in a pane beside your agent. You need a terminal with the Kitty graphics protocol to see plots, and `ipykernel` in your project if you want to run notebooks.
@@ -10,7 +10,7 @@ Install Zoshyt on macOS or Linux with Homebrew or uv. Then run `zoshyt watch` in
 ## What you need
 
 - macOS or Linux. There is no Windows version. On Linux it was checked on Debian 12, with the pictures in kitty. Reports are welcome.
-- A terminal with the [Kitty graphics protocol](https://sw.kovidgoyal.net/kitty/graphics-protocol/) to see plots, such as Ghostty, kitty or WezTerm. In other terminals a plot is a one-line placeholder.
+- A terminal with the [Kitty graphics protocol](https://sw.kovidgoyal.net/kitty/graphics-protocol/) to see plots, such as Ghostty, kitty or WezTerm. In other terminals, such as the Terminal of macOS, a plot is one line, and `z` or a click opens it in Preview, or on Linux in your image viewer. Over SSH there is only the line.
 - For notebooks, Python with `ipykernel` in your project.
 
 ## Install with Homebrew

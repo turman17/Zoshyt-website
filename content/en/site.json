@@ -152,11 +152,11 @@
         },
         {
           "q": "Which terminals work?",
-          "a": "Pictures need a terminal with the Kitty graphics protocol, such as Ghostty, kitty or WezTerm. In other terminals a plot is a one-line placeholder and a diagram stays as code, while notes and test results work as usual. [Terminals that show images](/articles/terminals-that-show-images/)"
+          "a": "Pictures need a terminal with the Kitty graphics protocol, such as Ghostty, kitty or WezTerm. In other terminals a plot is one line and a diagram stays as code, and `z` or a click opens the picture in Preview, or on Linux in your image viewer. Over SSH that is not possible. Notes and test results work as usual. [Terminals that show images](/articles/terminals-that-show-images/)"
         },
         {
           "q": "Is it a replacement for Jupyter?",
-          "a": "Not for everything. Zoshyt opens standard `.ipynb` files and runs Python cells on a live kernel that you share with your agent. You cannot edit inside the pane, and widgets and HTML output do not work, so keep JupyterLab for those. [Compare the tools](/guides/jupyter-in-the-terminal/)"
+          "a": "Not for everything. Zoshyt opens standard `.ipynb` files and runs Python cells on a live kernel that you share with your agent. `e` opens a cell in your own editor, but you cannot type in the pane itself or add cells there, and widgets and HTML output do not work, so keep JupyterLab for those. [Compare the tools](/guides/jupyter-in-the-terminal/)"
         },
         {
           "q": "Does it work with Codex and other agents?",

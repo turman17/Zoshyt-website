@@ -2,7 +2,7 @@
 title: "How to see images in Claude Code's terminal"
 description: "Claude Code shows thumbnails in some terminals. Elsewhere, open plots in a side pane or with a terminal image viewer."
 h1: "See images in Claude Code"
-updated: 2026-12-26
+updated: 2026-12-27
 ---
 
 To see images in Claude Code, first check your terminal. Recent versions show thumbnails in fullscreen mode in Ghostty, kitty and iTerm2. Elsewhere, or to keep every new plot in view, use a second pane with `zoshyt watch`, or print the file with a terminal image viewer.
@@ -60,7 +60,7 @@ Some folders, such as `build/`, are often ignored by git, and Zoshyt does not sh
 zoshyt post build/plot.png
 ```
 
-Zoshyt needs a terminal with the Kitty graphics protocol, such as Ghostty, kitty or WezTerm. It runs on macOS and Linux, not Windows. On Linux, nobody has looked at the pictures in a terminal yet. See [watch a project](/docs/watch/).
+Zoshyt draws pictures in terminals with the Kitty graphics protocol, such as Ghostty, kitty or WezTerm. In others, `z` or a click opens a picture in Preview, or on Linux in your image viewer. It runs on macOS and Linux, not Windows. On Linux the pictures were checked in kitty. See [watch a project](/docs/watch/).
 
 ## Option 3: open the file outside the terminal
 
