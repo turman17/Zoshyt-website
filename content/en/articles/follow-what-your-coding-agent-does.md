@@ -2,7 +2,7 @@
 title: "How to follow what your coding agent is doing"
 description: "Follow a coding agent with its transcript, git diff, plan mode, hooks and a side pane for notes and tests."
 h1: "Follow what your coding agent does"
-updated: 2026-12-26
+updated: 2026-12-27
 ---
 
 To follow what a coding agent does, watch three things: what it plans, what it changes and whether checks pass. Plan mode and the transcript cover the first, git covers the second, and test results cover the third. A side pane can show notes, diagrams and results as they arrive.
@@ -63,7 +63,7 @@ A card shows `✓ passed` or `✗ failed`. A new run of the same command replace
 
 ![The Zoshyt pane with a note, Trying a smaller step: the loss jumps, and a test card that says passed, 3 tests.](/images/follow-what-your-coding-agent-does/agent-note-and-test-card-in-a-side-pane.webp "A note and a test card from the two commands above.")
 
-Know what it does not do. It shows what the agent posts and saves, not every action. It is not a diff viewer and not a log. Notes are written by the agent, so check important claims against git and tests. It runs on macOS and Linux, not Windows. Pictures need the Kitty graphics protocol, and on Linux nobody has looked at them in a terminal yet.
+Know what it does not do. It shows what the agent posts and saves, not every action. It is not a diff viewer and not a log. Notes are written by the agent, so check important claims against git and tests. It runs on macOS and Linux, not Windows. Pictures need the Kitty graphics protocol; on Linux they were checked in kitty.
 
 ## Diagrams for design
 

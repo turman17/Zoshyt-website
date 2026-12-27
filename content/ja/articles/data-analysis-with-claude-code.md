@@ -2,7 +2,7 @@
 title: "Claude Code でデータ分析する実例"
 description: "Claude Code とノートブックを共有してデータを分析します。表、相関、グラフを使った小さな例を紹介します。"
 h1: "Claude Code でデータを分析する"
-updated: 2026-12-26
+updated: 2026-12-27
 ---
 
 Claude Code でデータを分析するときは、エージェントとノートブックを共有します。エージェントがセルを追加・実行して変数を保持し、あなたは表やグラフをその場で確認できます。ここでは架空の売上データと Zoshyt を使いますが、同じ進め方はほかのノートブックツールにも応用できます。
@@ -102,7 +102,7 @@ zoshyt show shop.ipynb 3
 
 ## ほかの方法
 
-Claude Code にスクリプトを書かせ、グラフをファイルに保存する方法もあります。詳しくは [Claude Code で画像を見る](/guides/images-in-claude-code/) を参照してください。セルを手で編集するなら、[euporie や netbook](/guides/jupyter-in-the-terminal/) が向いている場合があります。対話型ウィジェットにはブラウザーの JupyterLab が向いています。
+Claude Code にスクリプトを書かせ、グラフをファイルに保存する方法もあります。詳しくは [Claude Code で画像を見る](/guides/images-in-claude-code/) を参照してください。主に自分の手でセルを書くなら、[euporie や netbook](/guides/jupyter-in-the-terminal/) が向いている場合があります。対話型ウィジェットにはブラウザーの JupyterLab が向いています。
 
 ## よくある質問
 

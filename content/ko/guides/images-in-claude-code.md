@@ -2,7 +2,7 @@
 title: "Claude Code에서 이미지 보는 방법"
 description: "Claude Code는 일부 터미널에서 썸네일을 표시합니다. 다른 환경에서는 옆 패널이나 터미널 이미지 뷰어로 그래프를 봅니다."
 h1: "Claude Code에서 이미지 보기"
-updated: 2026-12-26
+updated: 2026-12-27
 ---
 
 먼저 사용 중인 터미널을 확인하세요. 최근 버전은 Ghostty, kitty, iTerm2의 전체 화면 모드에서 썸네일을 표시합니다. 다른 환경에서 보거나 새 그래프를 모두 화면에 유지하려면 두 번째 패널에서 `zoshyt watch`를 쓰거나 터미널 이미지 뷰어로 파일을 표시하세요.
@@ -60,7 +60,7 @@ git은 `build/` 같은 폴더를 무시하는 경우가 많습니다. Zoshyt는 
 zoshyt post build/plot.png
 ```
 
-Zoshyt는 Ghostty, kitty, WezTerm처럼 Kitty graphics 프로토콜을 지원하는 터미널이 필요합니다. macOS와 Linux에서 실행되며 Windows 버전은 없습니다. Linux 터미널의 이미지 표시는 아직 확인하지 않았습니다. [프로젝트 감시하기](/docs/watch/)를 참고하세요.
+Zoshyt는 Ghostty, kitty, WezTerm처럼 Kitty graphics 프로토콜을 지원하는 터미널에 이미지를 그립니다. 다른 터미널에서는 `z`를 누르거나 클릭하면 이미지가 미리보기로, Linux에서는 사용 중인 이미지 뷰어로 열립니다. macOS와 Linux에서 실행되며 Windows 버전은 없습니다. Linux의 이미지 표시는 kitty에서 확인했습니다. [프로젝트 감시하기](/docs/watch/)를 참고하세요.
 
 ## 방법 3. 터미널 밖에서 파일 열기
 

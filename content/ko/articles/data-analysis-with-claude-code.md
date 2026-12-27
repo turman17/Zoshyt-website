@@ -2,7 +2,7 @@
 title: "Claude Code로 데이터 분석하기"
 description: "Claude Code와 노트북을 공유하며 데이터를 분석합니다. 표, 상관계수, 그래프를 만드는 간단한 예제를 따라갑니다."
 h1: "Claude Code로 데이터 분석하기"
-updated: 2026-12-26
+updated: 2026-12-27
 ---
 
 Claude Code로 데이터를 분석할 때 에이전트와 노트북을 공유합니다. 에이전트는 셀을 추가하고 실행하며 변수를 유지합니다. 표와 그래프는 나타나는 즉시 확인할 수 있습니다. 이 예제는 가상의 판매 데이터와 Zoshyt를 사용합니다. 같은 작업 방식은 어떤 노트북 도구에도 적용할 수 있습니다.
@@ -102,7 +102,7 @@ zoshyt show shop.ipynb 3
 
 ## 다른 방법
 
-Claude Code가 스크립트를 작성하고 그래프를 파일로 저장하게 할 수도 있습니다. 이 경우 [Claude Code에서 이미지 보기](/guides/images-in-claude-code/)를 참고하세요. 셀을 직접 편집한다면 [euporie나 netbook](/guides/jupyter-in-the-terminal/)이 더 잘 맞을 수 있습니다. 대화형 위젯에는 브라우저의 JupyterLab이 적합합니다.
+Claude Code가 스크립트를 작성하고 그래프를 파일로 저장하게 할 수도 있습니다. 이 경우 [Claude Code에서 이미지 보기](/guides/images-in-claude-code/)를 참고하세요. 셀을 주로 직접 작성한다면 [euporie나 netbook](/guides/jupyter-in-the-terminal/)이 더 잘 맞을 수 있습니다. 대화형 위젯에는 브라우저의 JupyterLab이 적합합니다.
 
 ## 자주 묻는 질문
 

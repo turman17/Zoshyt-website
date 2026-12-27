@@ -28,7 +28,7 @@
     "watch": {
       "time": "note · 23:28",
       "status": "coffee · card 2/2 · z open",
-      "keys": "j/k card  q quit"
+      "keys": "↑↓ card  q quit"
     },
     "tests": {
       "failedHead": "pytest -q · 23:28",
@@ -44,7 +44,7 @@
       "noteHead": "note · 23:29",
       "failedStatus": "coffee · card 3/3 · z open",
       "passedStatus": "coffee · card 4/4 · z open",
-      "keys": "j/k card  q quit"
+      "keys": "↑↓ card  q quit"
     },
     "notebook": {
       "code": "for kind in (\"hot\", \"iced\"):\n    ax.scatter(temp, sales[kind])\n    ax.plot(temp, fit[kind])",
@@ -53,7 +53,7 @@
         "iced: -67.3 +8.62 * temperature, R² = 0.88"
       ],
       "status": "sales.ipynb · cell 3/4 · z open",
-      "keys": "c code  j/k cell"
+      "keys": "c code  ↑↓ cell"
     }
   }
 }

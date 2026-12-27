@@ -2,7 +2,7 @@
 title: "Terminals that show images: Kitty, Sixel, iTerm2"
 description: "Which terminals draw pictures, and by which protocol: Kitty graphics, Sixel or iTerm2 inline images."
 h1: "Terminals that can show images"
-updated: 2026-12-26
+updated: 2026-12-27
 ---
 
 Terminals show images through three main protocols: Kitty graphics, Sixel and iTerm2 inline images. Ghostty and kitty use the Kitty protocol, iTerm2 and WezTerm support several, and Windows Terminal supports Sixel. A program must speak a protocol that your terminal understands.
@@ -67,7 +67,7 @@ If pictures vanish inside a multiplexer, test once outside it.
 
 Claude Code added image thumbnails in fullscreen mode in Ghostty, kitty and iTerm2, according to its [changelog](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md). The limits are listed in [see images in Claude Code](/guides/images-in-claude-code/).
 
-[Zoshyt](/docs/install/), a side pane for agents, needs the Kitty graphics protocol to draw plots. We name Ghostty, kitty and WezTerm for it. Other terminals in the Kitty column may work, but we have not confirmed it. Without the protocol, a plot is a one-line placeholder. Zoshyt runs on macOS and Linux, and on Linux the pictures have not been looked at in a terminal yet.
+[Zoshyt](/docs/install/), a side pane for agents, needs the Kitty graphics protocol to draw plots. We name Ghostty, kitty and WezTerm for it. Other terminals in the Kitty column may work, but we have not confirmed it. Without the protocol, a plot is one line, and `z` or a click opens it in Preview on macOS, or in your image viewer on Linux. Zoshyt runs on macOS and Linux; on Linux the pictures were checked in kitty.
 
 ## How to choose a terminal
 

@@ -2,7 +2,7 @@
 title: "在 macOS 或 Linux 上安装 Zoshyt"
 description: "用 Homebrew 或 uv 安装 Zoshyt，在编程智能体旁边打开窗格。更新和卸载也各只需一条命令。"
 h1: "安装 Zoshyt"
-updated: 2026-12-26
+updated: 2026-12-27
 ---
 
 在 macOS 或 Linux 上用 Homebrew 或 uv 安装 Zoshyt。然后在智能体旁边打开一个窗格，进入项目并运行 `zoshyt watch`。查看绘图需要支持 Kitty graphics 协议的终端，运行笔记本则需在项目中安装 `ipykernel`。
@@ -10,7 +10,7 @@ updated: 2026-12-26
 ## 安装条件
 
 - macOS 或 Linux。没有 Windows 版。Linux 上已在 Debian 12 检查过，并在 kitty 中检查了图片显示。欢迎反馈使用结果。
-- 要查看绘图，你需要支持 [Kitty graphics 协议](https://sw.kovidgoyal.net/kitty/graphics-protocol/)的终端，例如 Ghostty、kitty 或 WezTerm。其他终端会用一行占位文字代替绘图。
+- 要查看绘图，你需要支持 [Kitty graphics 协议](https://sw.kovidgoyal.net/kitty/graphics-protocol/)的终端，例如 Ghostty、kitty 或 WezTerm。在其他终端（例如 macOS 自带的“终端”）中，绘图只显示为一行，按 `z` 或点击可在“预览”中打开，Linux 上则用你的图片查看器打开。通过 SSH 连接时只有这一行。
 - 要使用笔记本，项目中需要带 `ipykernel` 的 Python 环境。
 
 ## 用 Homebrew 安装

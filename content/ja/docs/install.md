@@ -2,7 +2,7 @@
 title: "macOS・Linux に Zoshyt をインストール"
 description: "Homebrew または uv で Zoshyt を入れ、エージェントの横にペインを開きます。更新と削除もそれぞれ一つのコマンドでできます。"
 h1: "Zoshyt のインストール"
-updated: 2026-12-26
+updated: 2026-12-27
 ---
 
 macOS または Linux に Homebrew か uv で Zoshyt をインストールします。次にエージェントの横にペインを開き、プロジェクト内で `zoshyt watch` を実行します。グラフの表示には Kitty graphics プロトコル対応のターミナルが必要です。ノートブックを実行する場合は、プロジェクトに `ipykernel` を入れます。
@@ -10,7 +10,7 @@ macOS または Linux に Homebrew か uv で Zoshyt をインストールしま
 ## 必要なもの
 
 - macOS または Linux。Windows 版はありません。Linux では Debian 12 で動作を、kitty で画像表示を確認しました。試した結果をお寄せください。
-- グラフの表示には Ghostty、kitty、WezTerm など、[Kitty graphics プロトコル](https://sw.kovidgoyal.net/kitty/graphics-protocol/)対応のターミナルが必要です。ほかのターミナルでは、グラフは一行のプレースホルダーになります。
+- グラフの表示には Ghostty、kitty、WezTerm など、[Kitty graphics プロトコル](https://sw.kovidgoyal.net/kitty/graphics-protocol/)対応のターミナルが必要です。macOS のターミナルなど、ほかのターミナルではグラフは一行の表示になり、`z` キーかクリックでプレビュー、Linux ではお使いの画像ビューアーで開けます。SSH 経由では、その一行が表示されるだけです。
 - ノートブックを使う場合は、プロジェクトに `ipykernel` を入れた Python 環境が必要です。
 
 ## Homebrew でインストールする

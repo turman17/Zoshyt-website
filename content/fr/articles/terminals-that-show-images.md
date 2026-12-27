@@ -2,7 +2,7 @@
 title: "Terminaux affichant des images : Kitty, Sixel, iTerm2"
 description: "Quels terminaux dessinent des images, et avec quel protocole : Kitty graphics, Sixel ou les images en ligne d'iTerm2."
 h1: "Les terminaux capables d'afficher des images"
-updated: 2026-12-26
+updated: 2026-12-27
 ---
 
 Les terminaux affichent des images par trois protocoles principaux : Kitty graphics, Sixel et les images en ligne d'iTerm2. Ghostty et kitty utilisent le protocole Kitty, iTerm2 et WezTerm en prennent en charge plusieurs, et Windows Terminal prend en charge Sixel. Un programme doit parler un protocole que votre terminal comprend.
@@ -67,7 +67,7 @@ Si les images disparaissent dans un multiplexeur, testez une fois en dehors.
 
 Claude Code a ajouté des vignettes d'images en mode plein écran dans Ghostty, kitty et iTerm2, d'après son [changelog](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md). Les limites sont détaillées dans [voir des images dans Claude Code](/guides/images-in-claude-code/).
 
-[Zoshyt](/docs/install/), un volet latéral pour les agents, a besoin du protocole Kitty graphics pour dessiner les graphiques. Nous citons pour lui Ghostty, kitty et WezTerm. D'autres terminaux de la colonne Kitty peuvent fonctionner, mais nous ne l'avons pas confirmé. Sans le protocole, un graphique est un simple repère d'une ligne. Zoshyt fonctionne sous macOS et Linux, et sous Linux l'affichage des images dans un terminal n'a pas encore été vérifié.
+[Zoshyt](/docs/install/), un volet latéral pour les agents, a besoin du protocole Kitty graphics pour dessiner les graphiques. Nous citons pour lui Ghostty, kitty et WezTerm. D'autres terminaux de la colonne Kitty peuvent fonctionner, mais nous ne l'avons pas confirmé. Sans le protocole, un graphique tient sur une ligne, et `z` ou un clic l'ouvre dans Aperçu sous macOS, ou dans votre visionneuse d'images sous Linux. Zoshyt fonctionne sous macOS et Linux ; sous Linux, les images ont été vérifiées dans kitty.
 
 ## Comment choisir un terminal
 

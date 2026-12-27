@@ -2,7 +2,7 @@
 title: "用 Claude Code 做数据分析：实例"
 description: "和 Claude Code 共用一个运行中的笔记本，通过一个小例子学习如何制作表格、计算相关系数和绘图。"
 h1: "用 Claude Code 做数据分析"
-updated: 2026-12-26
+updated: 2026-12-27
 ---
 
 用 Claude Code 分析数据时，可以和智能体共用一个笔记本。它负责添加和执行单元格并保留变量，表格和绘图一出现，你就能看到。这个例子使用虚构的销售数据和 Zoshyt，同样的做法也适用于其他笔记本工具。
@@ -102,7 +102,7 @@ zoshyt show shop.ipynb 3
 
 ## 其他做法
 
-Claude Code 也可以写脚本、把绘图保存为文件，请参阅[在 Claude Code 中查看图片](/guides/images-in-claude-code/)。如果你手动编辑单元格，[euporie 或 netbook](/guides/jupyter-in-the-terminal/) 可能更合适。需要交互式控件时，可以用浏览器里的 JupyterLab。
+Claude Code 也可以写脚本、把绘图保存为文件，请参阅[在 Claude Code 中查看图片](/guides/images-in-claude-code/)。如果你主要自己动手写单元格，[euporie 或 netbook](/guides/jupyter-in-the-terminal/) 可能更合适。需要交互式控件时，可以用浏览器里的 JupyterLab。
 
 ## 常见问题
 

@@ -2,7 +2,7 @@
 title: "코딩 에이전트의 작업을 확인하는 방법"
 description: "계획 모드, 대화 기록, git diff, 훅과 메모 및 테스트 결과를 표시하는 패널로 에이전트의 작업을 확인합니다."
 h1: "코딩 에이전트의 작업 확인하기"
-updated: 2026-12-26
+updated: 2026-12-27
 ---
 
 에이전트의 작업을 보려면 계획, 변경 사항, 검사 통과 여부를 확인하세요. 계획 모드와 대화 기록으로 계획을 보고, git으로 변경 사항을 확인하고, 테스트 결과로 통과 여부를 판단합니다. 옆 패널에 메모, 다이어그램, 결과를 도착하는 대로 표시할 수도 있습니다.
@@ -63,7 +63,7 @@ zoshyt test pytest -q
 
 ![Zoshyt 패널에 ‘Trying a smaller step: the loss jumps.’라는 메모와 passed 및 3 tests가 표시된 테스트 카드가 있다.](/images/follow-what-your-coding-agent-does/agent-note-and-test-card-in-a-side-pane.webp "위의 두 명령으로 만든 메모와 테스트 카드입니다.")
 
-패널에는 에이전트가 게시하거나 저장한 항목이 표시됩니다. 모든 동작, diff, 로그를 볼 수는 없습니다. 메모는 에이전트가 작성하므로 중요한 주장은 git과 테스트로 확인하세요. macOS와 Linux에서 실행되며 Windows 버전은 없습니다. 이미지에는 Kitty graphics 프로토콜이 필요합니다. Linux 터미널의 이미지 표시는 아직 확인하지 않았습니다.
+패널에는 에이전트가 게시하거나 저장한 항목이 표시됩니다. 모든 동작, diff, 로그를 볼 수는 없습니다. 메모는 에이전트가 작성하므로 중요한 주장은 git과 테스트로 확인하세요. macOS와 Linux에서 실행되며 Windows 버전은 없습니다. 이미지에는 Kitty graphics 프로토콜이 필요합니다. Linux에서는 kitty에서 이미지를 확인했습니다.
 
 ## 설계를 다이어그램으로 확인하기
 

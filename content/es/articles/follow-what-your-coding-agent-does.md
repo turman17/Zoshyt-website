@@ -2,7 +2,7 @@
 title: "Cómo seguir lo que hace tu agente de código"
 description: "Sigue a un agente de código con su transcripción, git diff, modo plan, hooks y un panel lateral para notas y pruebas."
 h1: "Sigue lo que hace tu agente de código"
-updated: 2026-12-26
+updated: 2026-12-27
 ---
 
 Para seguir lo que hace un agente de código, observa tres cosas: qué planea, qué cambia y si las comprobaciones pasan. El modo plan y la transcripción cubren la primera, git cubre la segunda y los resultados de las pruebas cubren la tercera. Un panel lateral puede mostrar notas, diagramas y resultados a medida que llegan.
@@ -63,7 +63,7 @@ Una tarjeta muestra `✓ passed` o `✗ failed`. Una nueva ejecución del mismo 
 
 ![El panel de Zoshyt con una nota, Trying a smaller step: the loss jumps, y una tarjeta de pruebas que dice passed, 3 tests.](/images/follow-what-your-coding-agent-does/agent-note-and-test-card-in-a-side-pane.webp "Una nota y una tarjeta de pruebas de los dos comandos anteriores.")
 
-Conoce lo que no hace. Muestra lo que el agente publica y guarda, no cada acción. No es un visor de diffs ni un registro. Las notas las escribe el agente, así que contrasta las afirmaciones importantes con git y las pruebas. Funciona en macOS y Linux, no en Windows. Las imágenes necesitan el protocolo de Kitty graphics, y en Linux todavía no hemos comprobado cómo se ven en una terminal.
+Conoce lo que no hace. Muestra lo que el agente publica y guarda, no cada acción. No es un visor de diffs ni un registro. Las notas las escribe el agente, así que contrasta las afirmaciones importantes con git y las pruebas. Funciona en macOS y Linux, no en Windows. Las imágenes necesitan el protocolo de Kitty graphics; en Linux se comprobaron en kitty.
 
 ## Diagramas para el diseño
 

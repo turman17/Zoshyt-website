@@ -2,7 +2,7 @@
 title: "Mermaid diagrams in the terminal: how to view them"
 description: "View Mermaid diagrams without a browser: text output with mermaid-ascii, PNG with mermaid-cli, or a live pane."
 h1: "Mermaid diagrams in the terminal"
-updated: 2026-12-26
+updated: 2026-12-27
 ---
 
 To view a Mermaid diagram in the terminal, choose one of three ways. Turn it into text characters with mermaid-ascii, render a PNG with mermaid-cli and display it, or keep a `zoshyt watch` pane open that draws each new diagram. Text needs no graphics; pictures need a terminal with image support.
@@ -71,7 +71,7 @@ EOF
 
 Press `z` to see the text with its diagram over the whole pane. A broken diagram stays as code, with a line that says why.
 
-The checked kinds are flowchart, sequence, class, state, ER, Gantt and mind map. You need a terminal with the Kitty graphics protocol, such as Ghostty, kitty or WezTerm. Without images, diagrams stay as code. On Linux you also need a common font such as DejaVu Sans, and the pictures there have not been looked at in a terminal yet. There is no Windows version.
+The checked kinds are flowchart, sequence, class, state, ER, Gantt and mind map. You need a terminal with the Kitty graphics protocol, such as Ghostty, kitty or WezTerm. Without images, diagrams stay as code, and `z` or a click opens the drawing in Preview, or on Linux in your image viewer. On Linux you also need a common font such as DejaVu Sans; the pictures there were checked in kitty. There is no Windows version.
 
 ## Which diagram size works
 

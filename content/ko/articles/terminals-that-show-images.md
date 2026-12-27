@@ -2,7 +2,7 @@
 title: "이미지를 표시하는 터미널과 지원 프로토콜"
 description: "터미널마다 Kitty graphics, Sixel, iTerm2 인라인 이미지 중 어떤 프로토콜로 이미지를 표시할 수 있는지 확인합니다."
 h1: "이미지를 표시하는 터미널"
-updated: 2026-12-26
+updated: 2026-12-27
 ---
 
 터미널 이미지는 주로 Kitty graphics, Sixel, iTerm2 인라인 이미지의 세 프로토콜을 사용합니다. Ghostty와 kitty는 Kitty 프로토콜을 사용하고 iTerm2와 WezTerm은 여러 프로토콜을 지원합니다. Windows Terminal은 Sixel을 지원합니다. 프로그램이 출력하는 프로토콜을 터미널에서 지원해야 합니다.
@@ -67,7 +67,7 @@ tmux는 프로그램과 터미널 사이에 있습니다. kitty 문서에 따르
 
 [변경 이력](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md)에 따르면 Claude Code는 Ghostty, kitty, iTerm2의 전체 화면 모드에 이미지 썸네일을 추가했습니다. 제약 사항은 [Claude Code에서 이미지 보기](/guides/images-in-claude-code/)에 나와 있습니다.
 
-에이전트 옆 패널인 [Zoshyt](/docs/install/)는 그래프를 그리는 데 Kitty graphics 프로토콜이 필요합니다. 그래프를 표시할 터미널로 Ghostty, kitty, WezTerm을 안내합니다. Kitty 열의 다른 터미널에서도 작동할 수 있지만 확인되지 않았습니다. 프로토콜이 없으면 그래프는 한 줄짜리 자리 표시자로 나옵니다. Zoshyt는 macOS와 Linux에서 실행되며 Linux 터미널의 이미지 표시는 아직 확인하지 않았습니다.
+에이전트 옆 패널인 [Zoshyt](/docs/install/)는 그래프를 그리는 데 Kitty graphics 프로토콜이 필요합니다. 그래프를 표시할 터미널로 Ghostty, kitty, WezTerm을 안내합니다. Kitty 열의 다른 터미널에서도 작동할 수 있지만 확인되지 않았습니다. 프로토콜이 없으면 그래프는 한 줄로 표시되며, `z`를 누르거나 클릭하면 macOS에서는 미리보기로, Linux에서는 사용 중인 이미지 뷰어로 열립니다. Zoshyt는 macOS와 Linux에서 실행되며, Linux의 이미지 표시는 kitty에서 확인했습니다.
 
 ## 터미널 선택하기
 

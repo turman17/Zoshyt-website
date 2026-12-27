@@ -2,7 +2,7 @@
 title: "如何跟踪编程智能体的工作"
 description: "通过计划模式、会话记录、git diff、钩子，以及显示笔记和测试结果的侧边窗格，跟踪编程智能体的工作。"
 h1: "跟踪编程智能体的工作"
-updated: 2026-12-26
+updated: 2026-12-27
 ---
 
 跟踪编程智能体时，可以关注三件事：它打算怎么做、改了什么，以及检查是否通过。计划模式和会话记录能帮你了解思路，git 能帮你看改动，测试结果能告诉你检查是否通过。还可以在旁边开一个窗格，随时看新出现的笔记、图表和结果。
@@ -63,7 +63,7 @@ zoshyt test pytest -q
 
 ![Zoshyt 窗格里有一条笔记“Trying a smaller step: the loss jumps.”和一张显示 passed、3 tests 的测试卡片。](/images/follow-what-your-coding-agent-does/agent-note-and-test-card-in-a-side-pane.webp "上面两条命令生成的一条笔记和一张测试卡片。")
 
-窗格会显示智能体发布和保存的内容，但无法查看每个操作、diff 或日志。笔记由智能体编写，重要结论还要用 git 和测试来核实。它支持 macOS 和 Linux，没有 Windows 版本。图片需要 Kitty graphics 协议。Linux 上还未在终端内检查过图片显示效果。
+窗格会显示智能体发布和保存的内容，但无法查看每个操作、diff 或日志。笔记由智能体编写，重要结论还要用 git 和测试来核实。它支持 macOS 和 Linux，没有 Windows 版本。图片需要 Kitty graphics 协议。Linux 上已在 kitty 中检查过图片显示效果。
 
 ## 用图表检查设计
 

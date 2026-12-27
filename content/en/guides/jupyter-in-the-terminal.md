@@ -2,7 +2,7 @@
 title: "Jupyter in the terminal: tools for .ipynb files"
 description: "Run Jupyter notebooks in a terminal with euporie, netbook or Zoshyt, or just read them. How to pick."
 h1: "Jupyter notebooks in the terminal"
-updated: 2026-12-26
+updated: 2026-12-27
 ---
 
 You can run Jupyter in the terminal without a browser. Use euporie or netbook to edit notebooks by hand. Use Zoshyt when a coding agent writes and runs cells while you watch. Use nbconvert to turn a notebook into a script or Markdown. Plots need a terminal that can draw images.
@@ -49,7 +49,7 @@ EOF
 
 ![A notebook cell in the Zoshyt pane: Python code that makes a table with pandas, and the table with seven rows below it.](/images/jupyter-in-the-terminal/jupyter-notebook-in-the-terminal.webp "A cell and its output in the pane, from the data analysis example.")
 
-You and the agent share one Python kernel. You can run a cell with `r`, but you cannot edit cells inside the pane. It runs Python kernels only, on macOS and Linux. It draws plots in terminals with the Kitty graphics protocol. It has no widgets, HTML or LaTeX output.
+You and the agent share one Python kernel. You can run a cell with `r`, and `e` opens it in your own editor. You cannot type in the pane itself, or add cells there. It runs Python kernels only, on macOS and Linux. It draws plots in terminals with the Kitty graphics protocol. It has no widgets, HTML or LaTeX output.
 
 ![The agent and the Zoshyt pane both point to one kernel, and the kernel points to the file notes.ipynb.](/images/jupyter-in-the-terminal/agent-and-notebook-share-one-python-kernel.svg "The agent and you use the same kernel, so you see the same variables. Outputs are saved in the notebook file.")
 
@@ -80,8 +80,8 @@ A terminal workflow often goes with git. A `.ipynb` file is JSON and can hold ou
 
 ## Before you pick
 
-- Do you need to edit cells by hand? Choose euporie or netbook.
-- Does an agent do the editing? Choose Zoshyt.
+- Do you mostly write cells by hand? Choose euporie or netbook.
+- Does an agent do most of the writing? Choose Zoshyt.
 - Do you need R or Julia? Zoshyt runs only Python, so use another tool.
 - Do you need interactive widgets? Stay in JupyterLab in the browser.
 
@@ -95,7 +95,7 @@ Yes. These tools read standard notebook files. Zoshyt keeps the file as a normal
 
 ### Do plots work in every terminal?
 
-No. You need a terminal that draws images. For Zoshyt that means the Kitty graphics protocol. Without it, a plot is a one-line placeholder. See [which terminals show images](/articles/terminals-that-show-images/).
+No. You need a terminal that draws images. For Zoshyt that means the Kitty graphics protocol. Without it, a plot is one line, and `z` or a click opens it in Preview, or on Linux in your image viewer. See [which terminals show images](/articles/terminals-that-show-images/).
 
 ### Do I still need Jupyter installed?
 

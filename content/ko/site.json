@@ -152,11 +152,11 @@
         },
         {
           "q": "어떤 터미널에서 작동하나요?",
-          "a": "이미지를 보려면 Ghostty, kitty, WezTerm처럼 Kitty graphics 프로토콜을 지원하는 터미널이 필요합니다. 다른 터미널에서는 그래프 대신 한 줄짜리 자리 표시자가 나오고 다이어그램은 코드로 남습니다. 메모와 테스트 결과는 평소대로 표시됩니다. [이미지를 표시하는 터미널](/articles/terminals-that-show-images/)"
+          "a": "이미지를 보려면 Ghostty, kitty, WezTerm처럼 Kitty graphics 프로토콜을 지원하는 터미널이 필요합니다. 다른 터미널에서는 그래프가 한 줄로 표시되고 다이어그램은 코드로 남으며, `z`를 누르거나 클릭하면 이미지가 미리보기로, Linux에서는 사용 중인 이미지 뷰어로 열립니다. SSH에서는 이렇게 할 수 없습니다. 메모와 테스트 결과는 평소대로 표시됩니다. [이미지를 표시하는 터미널](/articles/terminals-that-show-images/)"
         },
         {
           "q": "Jupyter를 대체할 수 있나요?",
-          "a": "일부 용도에서는 가능합니다. Zoshyt는 표준 `.ipynb` 파일을 열고 에이전트와 공유하는 커널에서 Python 셀을 실행합니다. 패널에서는 편집할 수 없고 위젯과 HTML 출력도 지원하지 않으므로, 이런 기능이 필요하다면 JupyterLab을 사용하세요. [도구 비교](/guides/jupyter-in-the-terminal/)"
+          "a": "일부 용도에서는 가능합니다. Zoshyt는 표준 `.ipynb` 파일을 열고 에이전트와 공유하는 커널에서 Python 셀을 실행합니다. `e`를 누르면 셀이 내 편집기에서 열리지만 패널 자체에는 글을 입력하거나 셀을 추가할 수 없고, 위젯과 HTML 출력도 작동하지 않으므로, 이런 기능이 필요하다면 JupyterLab을 사용하세요. [도구 비교](/guides/jupyter-in-the-terminal/)"
         },
         {
           "q": "Codex나 다른 에이전트와 함께 쓸 수 있나요?",

@@ -2,7 +2,7 @@
 title: "터미널에서 Mermaid 다이어그램 보기"
 description: "Mermaid를 브라우저 없이 봅니다. mermaid-ascii 문자 출력, mermaid-cli의 PNG, 감시 패널을 비교합니다."
 h1: "터미널의 Mermaid 다이어그램"
-updated: 2026-12-26
+updated: 2026-12-27
 ---
 
 터미널에서는 세 가지 방법 중 하나로 Mermaid 다이어그램을 볼 수 있습니다. mermaid-ascii로 문자로 바꾸거나, mermaid-cli로 PNG를 렌더링해 표시하거나, `zoshyt watch` 패널을 열어 새 다이어그램을 자동으로 표시합니다. 텍스트에는 그래픽 지원이 필요 없지만 이미지를 보려면 지원되는 터미널이 필요합니다.
@@ -71,7 +71,7 @@ EOF
 
 `z`를 누르면 텍스트와 다이어그램이 패널 전체에 표시됩니다. 문법이 잘못된 다이어그램은 코드로 남고 이유가 한 줄로 표시됩니다.
 
-확인한 유형은 순서도, 시퀀스, 클래스, 상태, ER, 간트, 마인드맵입니다. Ghostty, kitty, WezTerm처럼 Kitty graphics 프로토콜을 지원하는 터미널이 필요합니다. 이미지 지원이 없으면 다이어그램이 코드로 남습니다. Linux에서는 DejaVu Sans 같은 일반 글꼴이 필요하며 터미널의 이미지 표시는 아직 확인하지 않았습니다. Windows 버전은 없습니다.
+확인한 유형은 순서도, 시퀀스, 클래스, 상태, ER, 간트, 마인드맵입니다. Ghostty, kitty, WezTerm처럼 Kitty graphics 프로토콜을 지원하는 터미널이 필요합니다. 이미지 지원이 없으면 다이어그램이 코드로 남고, `z`를 누르거나 클릭하면 그려진 그림이 미리보기로, Linux에서는 사용 중인 이미지 뷰어로 열립니다. Linux에서는 DejaVu Sans 같은 일반 글꼴이 필요합니다. Linux의 이미지 표시는 kitty에서 확인했습니다. Windows 버전은 없습니다.
 
 ## 적당한 다이어그램 크기
 

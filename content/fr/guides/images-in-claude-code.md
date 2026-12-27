@@ -2,7 +2,7 @@
 title: "Comment voir des images dans le terminal de Claude Code"
 description: "Claude Code affiche des vignettes dans certains terminaux. Ailleurs, ouvrez vos graphiques dans un volet ou une visionneuse."
 h1: "Voir des images dans Claude Code"
-updated: 2026-12-26
+updated: 2026-12-27
 ---
 
 Pour voir des images dans Claude Code, vérifiez d'abord votre terminal. Les versions récentes affichent des vignettes en mode plein écran dans Ghostty, kitty et iTerm2. Ailleurs, ou pour garder chaque nouveau graphique sous les yeux, utilisez un second volet avec `zoshyt watch`, ou affichez le fichier avec une visionneuse d'images pour terminal.
@@ -60,7 +60,7 @@ Certains dossiers, comme `build/`, sont souvent ignorés par git, et Zoshyt n'af
 zoshyt post build/plot.png
 ```
 
-Zoshyt a besoin d'un terminal avec le protocole Kitty graphics, comme Ghostty, kitty ou WezTerm. Il fonctionne sous macOS et Linux, pas Windows. Sous Linux, l'affichage des images dans un terminal n'a pas encore été vérifié. Voir [surveiller un projet](/docs/watch/).
+Zoshyt dessine les images dans les terminaux avec le protocole Kitty graphics, comme Ghostty, kitty ou WezTerm. Dans les autres, `z` ou un clic ouvre l'image dans Aperçu, ou sous Linux dans votre visionneuse d'images. Il fonctionne sous macOS et Linux, pas Windows. Sous Linux, les images ont été vérifiées dans kitty. Voir [surveiller un projet](/docs/watch/).
 
 ## Option 3 : ouvrir le fichier hors du terminal
 
