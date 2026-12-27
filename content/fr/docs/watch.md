@@ -2,7 +2,7 @@
 title: "zoshyt watch : le travail de votre agent en direct"
 description: "zoshyt watch affiche dans un volet du terminal les nouvelles images, diagrammes, notes Markdown et résultats de tests."
 h1: "Surveiller un projet"
-updated: 2026-12-26
+updated: 2026-12-27
 ---
 
 `zoshyt watch` est un volet de terminal qui montre ce que votre agent de code crée dans un projet. Images, diagrammes, documents, courtes notes et résultats de tests y apparaissent, les plus récents en bas. Vous le laissez ouvert à côté de l'agent, sans ouvrir les fichiers un par un.
@@ -61,8 +61,9 @@ Plus de détails dans le guide sur les [résultats de tests à côté de votre a
 
 | Touche | Action |
 |---|---|
-| `j` / `k` | carte suivante ou précédente |
-| `↑` `↓` `PgUp` `PgDn` | faire défiler |
+| `↓` / `↑` | carte suivante ou précédente ; une carte plus haute que le volet est d'abord parcourue |
+| `j` / `k` | carte suivante ou précédente, toujours immédiatement |
+| `PgUp` `PgDn` | faire défiler |
 | `g` / `G` | début ou fin |
 | `z` | ouvrir une image, un tableau ou un long texte sur tout le volet |
 | `q` ou `Ctrl+C` | quitter |

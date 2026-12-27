@@ -2,7 +2,7 @@
 title: "ターミナルで Jupyter を使うツール"
 description: "ターミナルで Jupyter ノートブックを実行・閲覧するための euporie、netbook、Zoshyt などの選び方を紹介します。"
 h1: "ターミナルで Jupyter ノートブックを使う"
-updated: 2026-12-26
+updated: 2026-12-27
 ---
 
 Jupyter はブラウザーなしでターミナルでも使えます。手作業でノートブックを編集するなら euporie や netbook を使います。コーディングエージェントによるセルの作成や実行を確認するには Zoshyt が使えます。スクリプトや Markdown に変換するには nbconvert を使います。グラフの表示には画像対応のターミナルが必要です。
@@ -49,7 +49,7 @@ EOF
 
 ![Zoshyt のペインにあるノートブックのセル。pandas で表を作る Python コードと、その下に 7 行の表が表示されている。](/images/jupyter-in-the-terminal/jupyter-notebook-in-the-terminal.webp "データ分析の例から、ペインに表示されたセルとその出力です。")
 
-一つの Python カーネルをエージェントと共有します。`r` でセルを実行できますが、ペイン内でセルを編集することはできません。macOS と Linux で動作し、対応するのは Python カーネルのみです。Kitty graphics プロトコル対応のターミナルでグラフを描画します。ウィジェットや HTML、LaTeX の出力には対応しません。
+一つの Python カーネルをエージェントと共有します。`r` でセルを実行でき、`e` で自分のエディターに開けます。ペイン内で文字を入力したり、セルを追加したりはできません。macOS と Linux で動作し、対応するのは Python カーネルのみです。Kitty graphics プロトコル対応のターミナルでグラフを描画します。ウィジェットや HTML、LaTeX の出力には対応しません。
 
 ![エージェントと Zoshyt のペインから同じカーネルへ、カーネルから notes.ipynb ファイルへ矢印が伸びている。](/images/jupyter-in-the-terminal/agent-and-notebook-share-one-python-kernel.svg "エージェントと自分が同じカーネルを使うので、同じ変数を参照できます。出力はノートブックファイルに保存されます。")
 
@@ -80,8 +80,8 @@ tmux 内で画像を表示できるかは、ツールと tmux の設定次第で
 
 ## 選ぶ前の確認
 
-- セルを手で編集するなら、euporie か netbook を選びます。
-- エージェントが編集するなら、Zoshyt を選びます。
+- 主に自分の手でセルを書くなら、euporie か netbook を選びます。
+- 書くのが主にエージェントなら、Zoshyt を選びます。
 - R や Julia が必要なら別のツールを使います。Zoshyt は Python のみに対応します。
 - 対話型ウィジェットが必要なら、ブラウザーで JupyterLab を使い続けます。
 
@@ -95,7 +95,7 @@ JupyterLab は Zoshyt のファイルロックを認識しません。同じノ�
 
 ### すべてのターミナルでグラフを表示できますか？
 
-画像対応のターミナルが必要です。Zoshyt では Kitty graphics プロトコルを使います。未対応の場合、グラフは一行のプレースホルダーになります。[画像を表示できるターミナル](/articles/terminals-that-show-images/) を参照してください。
+画像対応のターミナルが必要です。Zoshyt では Kitty graphics プロトコルを使います。未対応の場合、グラフは一行の表示になり、`z` キーかクリックでプレビュー、Linux ではお使いの画像ビューアーで開けます。[画像を表示できるターミナル](/articles/terminals-that-show-images/) を参照してください。
 
 ### Jupyter は別途インストールする必要がありますか？
 

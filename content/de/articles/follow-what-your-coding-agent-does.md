@@ -2,7 +2,7 @@
 title: "So verfolgst du, was dein Coding-Agent gerade tut"
 description: "Einen Coding-Agenten verfolgen: mit Transkript, git diff, Plan-Modus, Hooks und einem Seiten-Pane für Notizen und Tests."
 h1: "Verfolge, was dein Coding-Agent tut"
-updated: 2026-12-26
+updated: 2026-12-27
 ---
 
 Um zu verfolgen, was ein Coding-Agent tut, beobachte drei Dinge: was er plant, was er ändert und ob die Prüfungen bestehen. Plan-Modus und Transkript decken das Erste ab, git das Zweite, Testergebnisse das Dritte. Ein Seiten-Pane kann Notizen, Diagramme und Ergebnisse zeigen, sobald sie ankommen.
@@ -63,7 +63,7 @@ Eine Karte zeigt `✓ passed` oder `✗ failed`. Ein neuer Lauf desselben Befehl
 
 ![Das Zoshyt-Pane mit einer Notiz, Trying a smaller step: the loss jumps, und einer Testkarte, auf der passed, 3 tests steht.](/images/follow-what-your-coding-agent-does/agent-note-and-test-card-in-a-side-pane.webp "Eine Notiz und eine Testkarte aus den beiden Befehlen oben.")
 
-Du solltest wissen, was es nicht tut. Es zeigt, was der Agent postet und speichert, nicht jede Aktion. Es ist kein Diff-Betrachter und kein Log. Notizen schreibt der Agent, also prüfe wichtige Aussagen mit git und Tests. Es läuft unter macOS und Linux, nicht unter Windows. Bilder brauchen das Protokoll Kitty graphics, und unter Linux wurde noch nicht geprüft, wie sie in einem Terminal aussehen.
+Du solltest wissen, was es nicht tut. Es zeigt, was der Agent postet und speichert, nicht jede Aktion. Es ist kein Diff-Betrachter und kein Log. Notizen schreibt der Agent, also prüfe wichtige Aussagen mit git und Tests. Es läuft unter macOS und Linux, nicht unter Windows. Bilder brauchen das Protokoll Kitty graphics; unter Linux wurden sie in kitty geprüft.
 
 ## Diagramme für den Entwurf
 

@@ -2,7 +2,7 @@
 title: "在终端运行 Jupyter：.ipynb 工具"
 description: "比较 euporie、netbook、Zoshyt 等工具，看看如何在终端中运行、编辑和阅读 Jupyter 笔记本。"
 h1: "在终端中使用 Jupyter 笔记本"
-updated: 2026-12-26
+updated: 2026-12-27
 ---
 
 你可以直接在终端运行 Jupyter，无需浏览器。手动编辑笔记本可以用 euporie 或 netbook。想看着编程智能体编写和执行单元格，可以用 Zoshyt。需要把笔记本转成脚本或 Markdown 时，可以用 nbconvert。显示绘图需要终端支持图片。
@@ -49,7 +49,7 @@ EOF
 
 ![Zoshyt 窗格里有一个笔记本单元格，上方是用 pandas 创建表格的 Python 代码，下方是七行表格。](/images/jupyter-in-the-terminal/jupyter-notebook-in-the-terminal.webp "数据分析示例中的一个单元格及其输出显示在窗格里。")
 
-你和智能体共用一个 Python 内核。你可以用 `r` 执行单元格，窗格内无法编辑单元格。Zoshyt 在 macOS 和 Linux 上仅支持 Python 内核。在支持 Kitty graphics 协议的终端里，它能显示绘图。不支持交互式控件、HTML 或 LaTeX 输出。
+你和智能体共用一个 Python 内核。你可以用 `r` 执行单元格，按 `e` 则在你自己的编辑器中打开它。不能直接在窗格里输入文字，也不能在那里添加单元格。Zoshyt 在 macOS 和 Linux 上仅支持 Python 内核。在支持 Kitty graphics 协议的终端里，它能显示绘图。不支持交互式控件、HTML 或 LaTeX 输出。
 
 ![智能体和 Zoshyt 窗格都指向同一个内核，内核又指向 notes.ipynb 文件。](/images/jupyter-in-the-terminal/agent-and-notebook-share-one-python-kernel.svg "你和智能体使用同一个内核，因此看到的是同一组变量。输出保存在笔记本文件中。")
 
@@ -80,8 +80,8 @@ nbtui 是一款能在 kitty 中显示绘图的查看器。仓库已归档，最�
 
 ## 选择前先确认需要什么
 
-- 要手动编辑单元格吗？选择 euporie 或 netbook。
-- 由智能体来编辑吗？选择 Zoshyt。
+- 单元格主要靠自己手写吗？选择 euporie 或 netbook。
+- 主要由智能体来写吗？选择 Zoshyt。
 - 要用 R 或 Julia 吗？Zoshyt 只运行 Python，请使用其他工具。
 - 需要交互式控件吗？继续用浏览器中的 JupyterLab。
 
@@ -95,7 +95,7 @@ JupyterLab 无法识别 Zoshyt 的文件锁。如果同时在两个工具里打�
 
 ### 所有终端都能显示绘图吗？
 
-你需要能显示图片的终端。Zoshyt 使用 Kitty graphics 协议。没有该协议时，绘图会用一行占位文字代替。请参阅[能显示图片的终端](/articles/terminals-that-show-images/)。
+你需要能显示图片的终端。Zoshyt 使用 Kitty graphics 协议。没有该协议时，绘图只显示为一行文字，按 `z` 或点击即可在“预览”中打开，在 Linux 上则用你的图片查看器打开。请参阅[能显示图片的终端](/articles/terminals-that-show-images/)。
 
 ### 还需要安装 Jupyter 吗？
 

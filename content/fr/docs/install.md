@@ -2,7 +2,7 @@
 title: "Installer Zoshyt sur macOS ou Linux (Homebrew ou uv)"
 description: "Installez Zoshyt avec Homebrew ou uv, ouvrez un volet à côté de votre agent, puis mettez à jour ou supprimez-le."
 h1: "Installer Zoshyt"
-updated: 2026-12-26
+updated: 2026-12-27
 ---
 
 Installez Zoshyt sur macOS ou Linux avec Homebrew ou uv. Lancez ensuite `zoshyt watch` dans votre projet, dans un volet à côté de votre agent. Il faut un terminal avec le protocole Kitty graphics pour voir les graphiques, et `ipykernel` dans votre projet si vous voulez exécuter des notebooks.
@@ -10,7 +10,7 @@ Installez Zoshyt sur macOS ou Linux avec Homebrew ou uv. Lancez ensuite `zoshyt 
 ## Ce qu'il vous faut
 
 - macOS ou Linux. Il n'y a pas de version Windows. Sous Linux, il a été vérifié sur Debian 12, avec les images dans kitty. Les retours sont bienvenus.
-- Un terminal avec le [protocole Kitty graphics](https://sw.kovidgoyal.net/kitty/graphics-protocol/) pour voir les graphiques, comme Ghostty, kitty ou WezTerm. Dans les autres terminaux, un graphique est un simple repère d'une ligne.
+- Un terminal avec le [protocole Kitty graphics](https://sw.kovidgoyal.net/kitty/graphics-protocol/) pour voir les graphiques, comme Ghostty, kitty ou WezTerm. Dans les autres terminaux, comme le Terminal de macOS, un graphique tient sur une ligne, et `z` ou un clic l'ouvre dans Aperçu, ou sous Linux dans votre visionneuse d'images. Via SSH, il n'y a que la ligne.
 - Pour les notebooks, Python avec `ipykernel` dans votre projet.
 
 ## Installer avec Homebrew

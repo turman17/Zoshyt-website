@@ -2,7 +2,7 @@
 title: "Análisis de datos con Claude Code: un ejemplo práctico"
 description: "Analiza datos con Claude Code en un notebook en vivo: un pequeño ejemplo con una tabla, una correlación y un gráfico."
 h1: "Análisis de datos con Claude Code"
-updated: 2026-12-26
+updated: 2026-12-27
 ---
 
 Para analizar datos con Claude Code, dale al agente un notebook compartido. Él añade celdas, las ejecuta y conserva las variables, mientras tú revisas las tablas y los gráficos según aparecen. Este ejemplo usa datos de ventas inventados y Zoshyt, pero los mismos hábitos sirven con cualquier herramienta de notebooks.
@@ -102,7 +102,7 @@ El notebook se ejecuta en tu ordenador. Claude Code es un servicio de IA, así q
 
 ## Otras formas
 
-Claude Code también puede escribir scripts y guardar los gráficos como archivos; en ese caso, consulta [imágenes en Claude Code](/guides/images-in-claude-code/). Si editas las celdas a mano, [euporie o netbook](/guides/jupyter-in-the-terminal/) pueden encajar mejor. JupyterLab en el navegador es la herramienta adecuada para widgets interactivos.
+Claude Code también puede escribir scripts y guardar los gráficos como archivos; en ese caso, consulta [imágenes en Claude Code](/guides/images-in-claude-code/). Si escribes las celdas sobre todo a mano, [euporie o netbook](/guides/jupyter-in-the-terminal/) pueden encajar mejor. JupyterLab en el navegador es la herramienta adecuada para widgets interactivos.
 
 ## Preguntas
 

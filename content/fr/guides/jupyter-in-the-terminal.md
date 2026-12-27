@@ -2,7 +2,7 @@
 title: "Jupyter dans le terminal : outils pour les .ipynb"
 description: "Exécutez des notebooks Jupyter dans un terminal avec euporie, netbook ou Zoshyt, ou lisez-les simplement. Comment choisir."
 h1: "Les notebooks Jupyter dans le terminal"
-updated: 2026-12-26
+updated: 2026-12-27
 ---
 
 On peut utiliser Jupyter dans le terminal, sans navigateur. Utilisez euporie ou netbook pour modifier des notebooks à la main. Utilisez Zoshyt quand un agent de code écrit et exécute des cellules pendant que vous regardez. Utilisez nbconvert pour transformer un notebook en script ou en Markdown. Les graphiques demandent un terminal capable de dessiner des images.
@@ -49,7 +49,7 @@ EOF
 
 ![Une cellule de notebook dans le volet Zoshyt : du code Python qui crée un tableau avec pandas et, en dessous, le tableau de sept lignes.](/images/jupyter-in-the-terminal/jupyter-notebook-in-the-terminal.webp "Une cellule et sa sortie dans le volet, tirées de l’exemple d’analyse de données.")
 
-Vous et l'agent partagez un kernel Python. Vous pouvez exécuter une cellule avec `r`, mais pas modifier les cellules dans le volet. Il n'exécute que des kernels Python, sous macOS et Linux. Il dessine les graphiques dans les terminaux avec le protocole Kitty graphics. Il n'a ni widgets, ni sortie HTML ou LaTeX.
+Vous et l'agent partagez un kernel Python. Vous pouvez exécuter une cellule avec `r`, et `e` l'ouvre dans votre propre éditeur. Vous ne pouvez pas taper dans le volet lui-même, ni y ajouter de cellules. Il n'exécute que des kernels Python, sous macOS et Linux. Il dessine les graphiques dans les terminaux avec le protocole Kitty graphics. Il n'a ni widgets, ni sortie HTML ou LaTeX.
 
 ![L’agent et le volet Zoshyt pointent vers un même kernel, et le kernel pointe vers le fichier notes.ipynb.](/images/jupyter-in-the-terminal/agent-and-notebook-share-one-python-kernel.svg "L’agent et vous utilisez le même kernel, vous voyez donc les mêmes variables. Les sorties sont enregistrées dans le fichier du notebook.")
 
@@ -80,8 +80,8 @@ Le travail en terminal va souvent avec git. Un fichier `.ipynb` est du JSON et p
 
 ## Avant de choisir
 
-- Devez-vous modifier les cellules à la main ? Choisissez euporie ou netbook.
-- Est-ce un agent qui modifie ? Choisissez Zoshyt.
+- Écrivez-vous surtout les cellules à la main ? Choisissez euporie ou netbook.
+- Un agent fait-il l'essentiel de l'écriture ? Choisissez Zoshyt.
 - Avez-vous besoin de R ou Julia ? Zoshyt n'exécute que Python, prenez un autre outil.
 - Avez-vous besoin de widgets interactifs ? Restez dans JupyterLab, dans le navigateur.
 
@@ -95,7 +95,7 @@ Oui. Ces outils lisent des fichiers notebook standard. Zoshyt conserve le fichie
 
 ### Les graphiques fonctionnent-ils dans tous les terminaux ?
 
-Non. Il faut un terminal qui dessine des images. Pour Zoshyt, cela veut dire le protocole Kitty graphics. Sans lui, un graphique est un simple repère d'une ligne. Voir [quels terminaux affichent des images](/articles/terminals-that-show-images/).
+Non. Il faut un terminal qui dessine des images. Pour Zoshyt, cela veut dire le protocole Kitty graphics. Sans lui, un graphique tient sur une ligne, et `z` ou un clic l'ouvre dans Aperçu, ou sous Linux dans votre visionneuse d'images. Voir [quels terminaux affichent des images](/articles/terminals-that-show-images/).
 
 ### Faut-il quand même installer Jupyter ?
 

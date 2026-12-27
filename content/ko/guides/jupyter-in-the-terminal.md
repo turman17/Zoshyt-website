@@ -2,7 +2,7 @@
 title: "터미널에서 Jupyter 노트북 사용하기"
 description: "euporie, netbook, Zoshyt 등으로 터미널에서 Jupyter 노트북을 실행하거나 읽는 방법을 비교합니다."
 h1: "터미널의 Jupyter 노트북"
-updated: 2026-12-26
+updated: 2026-12-27
 ---
 
 브라우저 없이 터미널에서 Jupyter를 쓸 수 있습니다. 노트북을 손으로 편집할 때는 euporie나 netbook을 사용하세요. 코딩 에이전트가 셀을 작성하고 실행하는 모습을 확인하려면 Zoshyt를 사용하세요. 노트북을 스크립트나 Markdown으로 변환하려면 nbconvert를 사용하세요. 그래프에는 이미지를 표시할 수 있는 터미널이 필요합니다.
@@ -49,7 +49,7 @@ EOF
 
 ![Zoshyt 패널의 노트북 셀에 pandas로 표를 만드는 Python 코드가 있고, 그 아래에 일곱 행으로 된 표가 있다.](/images/jupyter-in-the-terminal/jupyter-notebook-in-the-terminal.webp "데이터 분석 예제의 셀과 출력을 패널에 표시한 모습입니다.")
 
-사용자와 에이전트는 Python 커널 하나를 공유합니다. `r`로 셀을 실행할 수 있지만 패널 안에서는 편집할 수 없습니다. macOS와 Linux에서 Python 커널만 실행합니다. Kitty graphics 프로토콜을 지원하는 터미널에서 그래프를 표시합니다. 위젯과 HTML, LaTeX 출력은 지원하지 않습니다.
+사용자와 에이전트는 Python 커널 하나를 공유합니다. `r`로 셀을 실행할 수 있고, `e`를 누르면 셀이 내 편집기에서 열립니다. 패널 자체에는 글을 입력하거나 셀을 추가할 수 없습니다. macOS와 Linux에서 Python 커널만 실행합니다. Kitty graphics 프로토콜을 지원하는 터미널에서 그래프를 표시합니다. 위젯과 HTML, LaTeX 출력은 지원하지 않습니다.
 
 ![에이전트와 Zoshyt 패널에서 같은 커널로 화살표가 이어지고, 커널에서 notes.ipynb 파일로 화살표가 이어진다.](/images/jupyter-in-the-terminal/agent-and-notebook-share-one-python-kernel.svg "에이전트와 사용자는 같은 커널을 사용하므로 같은 변수를 볼 수 있습니다. 출력은 노트북 파일에 저장됩니다.")
 
@@ -80,8 +80,8 @@ tmux 안에서 이미지를 볼 수 있는지는 도구와 tmux 설정에 따라
 
 ## 도구를 선택하기 전에
 
-- 셀을 직접 편집한다면 euporie나 netbook을 선택하세요.
-- 에이전트가 편집한다면 Zoshyt를 선택하세요.
+- 셀을 주로 직접 작성한다면 euporie나 netbook을 선택하세요.
+- 작성을 주로 에이전트가 한다면 Zoshyt를 선택하세요.
 - R이나 Julia가 필요하다면 다른 도구를 사용하세요. Zoshyt는 Python만 실행합니다.
 - 대화형 위젯이 필요하다면 브라우저의 JupyterLab을 사용하세요.
 
@@ -95,7 +95,7 @@ JupyterLab은 Zoshyt의 파일 잠금을 인식하지 않습니다. 같은 노�
 
 ### 모든 터미널에서 그래프가 보이나요?
 
-이미지를 표시할 수 있는 터미널이 필요합니다. Zoshyt에서는 Kitty graphics 프로토콜을 사용합니다. 프로토콜이 없으면 그래프는 한 줄짜리 자리 표시자로 나옵니다. [이미지를 표시하는 터미널](/articles/terminals-that-show-images/)을 참고하세요.
+이미지를 표시할 수 있는 터미널이 필요합니다. Zoshyt에서는 Kitty graphics 프로토콜을 사용합니다. 프로토콜이 없으면 그래프는 한 줄로 나오고, `z` 키를 누르거나 클릭하면 미리보기에서, Linux에서는 사용하는 이미지 뷰어에서 열립니다. [이미지를 표시하는 터미널](/articles/terminals-that-show-images/)을 참고하세요.
 
 ### Jupyter를 설치해야 하나요?
 

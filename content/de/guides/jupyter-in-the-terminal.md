@@ -2,7 +2,7 @@
 title: "Jupyter im Terminal: Werkzeuge für .ipynb-Dateien"
 description: "Jupyter-Notebooks im Terminal ausführen mit euporie, netbook oder Zoshyt, oder nur lesen. So wählst du."
 h1: "Jupyter-Notebooks im Terminal"
-updated: 2026-12-26
+updated: 2026-12-27
 ---
 
 Jupyter läuft auch im Terminal, ohne Browser. Nimm euporie oder netbook, um Notebooks von Hand zu bearbeiten. Nimm Zoshyt, wenn ein Coding-Agent Zellen schreibt und ausführt, während du zusiehst. Mit nbconvert machst du aus einem Notebook ein Skript oder Markdown. Für Plots braucht es ein Terminal, das Bilder zeichnen kann.
@@ -49,7 +49,7 @@ EOF
 
 ![Eine Notebook-Zelle im Zoshyt-Pane: Python-Code, der mit pandas eine Tabelle erzeugt, und darunter die Tabelle mit sieben Zeilen.](/images/jupyter-in-the-terminal/jupyter-notebook-in-the-terminal.webp "Eine Zelle und ihre Ausgabe im Pane, aus dem Beispiel zur Datenanalyse.")
 
-Du und der Agent teilt euch einen Python-Kernel. Du kannst eine Zelle mit `r` ausführen, aber im Pane keine Zellen bearbeiten. Es führt nur Python-Kernel aus, unter macOS und Linux. Plots zeichnet es in Terminals mit dem Protokoll Kitty graphics. Widgets, HTML- und LaTeX-Ausgaben gibt es nicht.
+Du und der Agent teilt euch einen Python-Kernel. Du kannst eine Zelle mit `r` ausführen, und `e` öffnet sie in deinem eigenen Editor. Im Pane selbst kannst du nicht tippen und dort keine Zellen hinzufügen. Es führt nur Python-Kernel aus, unter macOS und Linux. Plots zeichnet es in Terminals mit dem Protokoll Kitty graphics. Widgets, HTML- und LaTeX-Ausgaben gibt es nicht.
 
 ![Der Agent und das Zoshyt-Pane zeigen beide auf einen Kernel, und der Kernel zeigt auf die Datei notes.ipynb.](/images/jupyter-in-the-terminal/agent-and-notebook-share-one-python-kernel.svg "Du und der Agent nutzt denselben Kernel, also seht ihr dieselben Variablen. Ausgaben werden in der Notebook-Datei gespeichert.")
 
@@ -80,8 +80,8 @@ Arbeit im Terminal geht oft mit git einher. Eine `.ipynb`-Datei ist JSON und kan
 
 ## Bevor du wählst
 
-- Musst du Zellen von Hand bearbeiten? Nimm euporie oder netbook.
-- Bearbeitet ein Agent? Nimm Zoshyt.
+- Schreibst du Zellen überwiegend von Hand? Nimm euporie oder netbook.
+- Schreibt überwiegend ein Agent? Nimm Zoshyt.
 - Brauchst du R oder Julia? Zoshyt führt nur Python aus, nimm ein anderes Werkzeug.
 - Brauchst du interaktive Widgets? Bleib bei JupyterLab im Browser.
 
@@ -95,7 +95,7 @@ Ja. Diese Werkzeuge lesen normale Notebook-Dateien. Zoshyt behält die Datei als
 
 ### Funktionieren Plots in jedem Terminal?
 
-Nein. Du brauchst ein Terminal, das Bilder zeichnet. Für Zoshyt heißt das das Protokoll Kitty graphics. Ohne es ist ein Plot nur ein einzeiliger Platzhalter. Siehe [welche Terminals Bilder anzeigen](/articles/terminals-that-show-images/).
+Nein. Du brauchst ein Terminal, das Bilder zeichnet. Für Zoshyt heißt das das Protokoll Kitty graphics. Ohne es ist ein Plot eine einzelne Zeile, und `z` oder ein Klick öffnet ihn in Vorschau oder unter Linux in deinem Bildbetrachter. Siehe [welche Terminals Bilder anzeigen](/articles/terminals-that-show-images/).
 
 ### Muss Jupyter trotzdem installiert sein?
 

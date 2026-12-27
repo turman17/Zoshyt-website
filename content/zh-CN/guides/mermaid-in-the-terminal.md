@@ -2,7 +2,7 @@
 title: "如何在终端查看 Mermaid 图表"
 description: "无需浏览器即可查看 Mermaid 图表：用 mermaid-ascii 显示文本，用 mermaid-cli 生成 PNG，或用实时窗格显示。"
 h1: "在终端中查看 Mermaid 图表"
-updated: 2026-12-26
+updated: 2026-12-27
 ---
 
 在终端中查看 Mermaid 图表有三种方法。用 mermaid-ascii 把图表变成字符，用 mermaid-cli 生成 PNG 后显示，或打开 `zoshyt watch` 窗格让它显示每张新图表。文本不需要图形支持，查看图片则需要支持图片显示的终端。
@@ -71,7 +71,7 @@ EOF
 
 按 `z` 就能让文字和图表铺满窗格。有错误的图表会保留为代码，并附一行说明原因。
 
-已验证的类型有流程图、时序图、类图、状态图、ER 图、甘特图和思维导图。你需要支持 Kitty graphics 协议的终端，例如 Ghostty、kitty 或 WezTerm。终端无法显示图片时，图表会保留为代码。在 Linux 上还需要 DejaVu Sans 等常用字体，且尚未在终端内检查过图片显示效果。没有 Windows 版。
+已验证的类型有流程图、时序图、类图、状态图、ER 图、甘特图和思维导图。你需要支持 Kitty graphics 协议的终端，例如 Ghostty、kitty 或 WezTerm。终端无法显示图片时，图表会保留为代码，按 `z` 或点击可在“预览”中打开画好的图，Linux 上则用你的图片查看器打开。在 Linux 上还需要 DejaVu Sans 等常用字体；那里的图片显示已在 kitty 中检查过。没有 Windows 版。
 
 ## 图表多大合适
 

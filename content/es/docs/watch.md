@@ -2,7 +2,7 @@
 title: "zoshyt watch: lo que hace tu agente, en vivo"
 description: "zoshyt watch muestra imágenes nuevas, diagramas, notas Markdown y resultados de pruebas en un panel de la terminal."
 h1: "Vigilar un proyecto"
-updated: 2026-12-26
+updated: 2026-12-27
 ---
 
 `zoshyt watch` es un panel de terminal que muestra lo que tu agente de código crea en un proyecto. Ahí aparecen imágenes, diagramas, documentos, notas cortas y resultados de pruebas, con lo más reciente abajo. Lo dejas abierto junto al agente y no necesitas abrir los archivos uno a uno.
@@ -61,8 +61,9 @@ Hay más en la guía sobre [resultados de pruebas junto a tu agente](/guides/tes
 
 | Tecla | Acción |
 |---|---|
-| `j` / `k` | tarjeta siguiente o anterior |
-| `↑` `↓` `PgUp` `PgDn` | desplazar |
+| `↓` / `↑` | tarjeta siguiente o anterior; una tarjeta más alta que el panel se recorre primero |
+| `j` / `k` | tarjeta siguiente o anterior, siempre al instante |
+| `PgUp` `PgDn` | desplazar |
 | `g` / `G` | principio o final |
 | `z` | abrir una imagen, tabla o texto largo en todo el panel |
 | `q` o `Ctrl+C` | salir |

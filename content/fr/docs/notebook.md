@@ -2,7 +2,7 @@
 title: "zoshyt open : un notebook Jupyter dans le terminal"
 description: "Ouvrez un .ipynb dans votre terminal. Vous et votre agent partagez un kernel Python, avec graphiques, touches et commandes."
 h1: "Le notebook en direct"
-updated: 2026-12-26
+updated: 2026-12-27
 ---
 
 `zoshyt open notes.ipynb` affiche un notebook Jupyter en direct dans votre terminal. Votre agent de code ajoute et exécute des cellules avec des commandes shell, et vous les voyez apparaître. Vous partagez un même kernel Python, donc les variables sont conservées d'une cellule à l'autre. Le fichier reste un `.ipynb` standard.
@@ -19,7 +19,7 @@ Ajoutez `ipykernel` à l'environnement de votre projet :
 uv add --dev ipykernel
 ```
 
-Les cellules s'exécutent dans le `.venv` le plus proche, au niveau du notebook ou au-dessus. Sans lui, Zoshyt utilise le kernel Jupyter indiqué dans le notebook. Seuls les kernels Python fonctionnent. Les graphiques demandent un terminal avec le protocole Kitty graphics. Dans les autres terminaux, un graphique est un simple repère d'une ligne. Voir [l'installation](/docs/install/).
+Les cellules s'exécutent dans le `.venv` le plus proche, au niveau du notebook ou au-dessus. Sans lui, Zoshyt utilise le kernel Jupyter indiqué dans le notebook. Seuls les kernels Python fonctionnent. Les graphiques demandent un terminal avec le protocole Kitty graphics. Dans les autres terminaux, comme le Terminal de macOS, un graphique tient sur une ligne, et `z` ou un clic l'ouvre dans Aperçu, ou sous Linux dans votre visionneuse d'images. Voir [l'installation](/docs/install/).
 
 ## Ajouter et exécuter des cellules
 
@@ -48,10 +48,12 @@ Une cellule en échec fait sortir la commande avec le statut 1, une cellule inte
 
 | Touche | Action |
 |---|---|
-| `j` / `k` | cellule suivante ou précédente |
-| `↑` `↓` `PgUp` `PgDn` | faire défiler |
+| `↓` / `↑` | cellule suivante ou précédente ; une cellule plus haute que le volet est d'abord parcourue |
+| `j` / `k` | cellule suivante ou précédente, toujours immédiatement |
+| `PgUp` `PgDn` | faire défiler |
 | `g` / `G` | début ou fin |
 | `r` | exécuter la cellule sélectionnée |
+| `e` | modifier la cellule sélectionnée dans votre propre éditeur |
 | `i` | annuler la première exécution mise en file avec `r` ; si la file est vide, interrompre la cellule en cours |
 | `enter` | afficher l'explication de la cellule sélectionnée, ou de nouveau son code |
 | `c` | afficher les explications à la place de tout le code, et revenir |
@@ -59,6 +61,16 @@ Une cellule en échec fait sortir la commande avec le statut 1, une cellule inte
 | `q` ou `Ctrl+C` | quitter ; le kernel reste |
 
 La page montre les 20 premières lignes d'un tableau. Un long texte montre ses 10 premières et 10 dernières lignes. Les tracebacks sont toujours complets.
+
+Un signe tourne à côté d'une cellule que vous exécutez avec `r`. `*` se trouve à côté des cellules en attente, et `✓` ou `✗` montre comment la dernière s'est terminée.
+
+## Modifier une cellule à la main
+
+Appuyez sur `e` pour ouvrir la cellule sélectionnée dans votre propre éditeur de terminal. Zoshyt utilise `$VISUAL`, puis `$EDITOR`, puis nano ou vi. Enregistrez et fermez : la cellule contient votre texte et plus d'ancienne sortie. Appuyez sur `r` pour l'exécuter.
+
+Votre agent peut continuer pendant que l'éditeur est ouvert. Si la même cellule a changé entre-temps, la nouvelle version reste, votre texte est conservé dans un fichier et la ligne d'état indique où.
+
+Un éditeur qui a sa propre fenêtre doit attendre que vous fermiez le fichier, par exemple `EDITOR="code --wait"`. Sinon votre modification n'est pas enregistrée dans le notebook.
 
 ## Des explications en mots simples
 
@@ -69,7 +81,7 @@ Demander des explications nécessite la commande `claude`, installée et connect
 ## Limites
 
 - JupyterLab ne connaît pas le verrou de fichier de Zoshyt. Si le même notebook est ouvert dans les deux, l'un peut écraser les modifications de l'autre.
-- Pas d'édition dans le volet, pas de widgets, pas de sortie HTML ni LaTeX.
+- Vous ne pouvez pas taper dans le volet lui-même, et il n'y a ni widgets ni sortie HTML ou LaTeX.
 - Une exécution à la fois. Une cellule lancée pendant une autre exécution attend.
 - Le kernel vit jusqu'à `zoshyt stop`, ou jusqu'à ce que son code le termine.
 

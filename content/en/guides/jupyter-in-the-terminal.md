@@ -95,7 +95,7 @@ Yes. These tools read standard notebook files. Zoshyt keeps the file as a normal
 
 ### Do plots work in every terminal?
 
-No. You need a terminal that draws images. For Zoshyt that means the Kitty graphics protocol. Without it, a plot is a one-line placeholder. See [which terminals show images](/articles/terminals-that-show-images/).
+No. You need a terminal that draws images. For Zoshyt that means the Kitty graphics protocol. Without it, a plot is one line, and `z` or a click opens it in Preview, or on Linux in your image viewer. See [which terminals show images](/articles/terminals-that-show-images/).
 
 ### Do I still need Jupyter installed?
 

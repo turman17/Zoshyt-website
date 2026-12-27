@@ -2,7 +2,7 @@
 title: "哪些终端能显示图片：Kitty、Sixel、iTerm2"
 description: "查看哪些终端能显示图片，以及各终端支持 Kitty graphics、Sixel 或 iTerm2 内嵌图片中的哪些协议。"
 h1: "能显示图片的终端"
-updated: 2026-12-26
+updated: 2026-12-27
 ---
 
 终端显示图片主要使用三种协议：Kitty graphics、Sixel 和 iTerm2 内嵌图片。Ghostty 和 kitty 使用 Kitty 协议，iTerm2 和 WezTerm 支持多种协议，Windows Terminal 支持 Sixel。程序必须使用你的终端能识别的协议。
@@ -67,7 +67,7 @@ tmux 处在程序和终端之间。kitty 的文档指出，tmux 或 screen 如�
 
 根据 Claude Code 的[更新日志](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md)，它已在 Ghostty、kitty 和 iTerm2 的全屏模式中加入图片缩略图。相关限制见[在 Claude Code 中查看图片](/guides/images-in-claude-code/)。
 
-面向智能体的侧边窗格 [Zoshyt](/docs/install/) 需要 Kitty graphics 协议来显示绘图。文档列出了 Ghostty、kitty 和 WezTerm。表中 Kitty 一列的其他终端也可能可用，但还未验证。缺少这一协议时，绘图会变成一行占位文字。Zoshyt 支持 macOS 和 Linux，其中 Linux 尚未在终端中检查过图片显示效果。
+面向智能体的侧边窗格 [Zoshyt](/docs/install/) 需要 Kitty graphics 协议来显示绘图。文档列出了 Ghostty、kitty 和 WezTerm。表中 Kitty 一列的其他终端也可能可用，但还未验证。缺少这一协议时，绘图只显示为一行，按 `z` 或点击即可打开：macOS 上用“预览”，Linux 上用你的图片查看器。Zoshyt 支持 macOS 和 Linux；Linux 上的图片显示已在 kitty 中检查过。
 
 ## 如何选择终端
 

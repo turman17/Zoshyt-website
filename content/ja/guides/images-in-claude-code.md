@@ -2,7 +2,7 @@
 title: "Claude Code で画像を見る方法"
 description: "対応ターミナルでは Claude Code のサムネイルを使えます。ほかの環境でグラフを見るには別ペインや画像ビューアーを使います。"
 h1: "Claude Code で画像を見る"
-updated: 2026-12-26
+updated: 2026-12-27
 ---
 
 まず使っているターミナルを確認します。最近の Claude Code は Ghostty、kitty、iTerm2 の全画面モードでサムネイルを表示します。ほかの環境で表示したい場合や、新しいグラフを常に見えるようにしたい場合は、別ペインで `zoshyt watch` を使うか、ターミナル用画像ビューアーでファイルを表示します。
@@ -60,7 +60,7 @@ Claude にグラフを作成してファイルに保存するよう頼みます�
 zoshyt post build/plot.png
 ```
 
-Zoshyt には Ghostty、kitty、WezTerm など、Kitty graphics プロトコル対応のターミナルが必要です。macOS と Linux で動作します。Windows 版はありません。Linux のターミナルでの画像表示は未確認です。[プロジェクトを監視する](/docs/watch/) を参照してください。
+Zoshyt は Ghostty、kitty、WezTerm など、Kitty graphics プロトコル対応のターミナルに画像を描画します。ほかのターミナルでは、`z` キーかクリックで画像をプレビュー、Linux ではお使いの画像ビューアーで開けます。macOS と Linux で動作します。Windows 版はありません。Linux での画像表示は kitty で確認済みです。[プロジェクトを監視する](/docs/watch/) を参照してください。
 
 ## 方法 3：ターミナルの外で開く
 

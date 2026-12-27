@@ -2,7 +2,7 @@
 title: "画像を表示できるターミナルと対応プロトコル"
 description: "ターミナルごとの画像表示機能を、Kitty graphics、Sixel、iTerm2 のインライン画像の対応状況から確認できます。"
 h1: "画像を表示できるターミナル"
-updated: 2026-12-26
+updated: 2026-12-27
 ---
 
 ターミナルでの画像表示には、主に Kitty graphics、Sixel、iTerm2 のインライン画像という三つのプロトコルがあります。Ghostty と kitty は Kitty プロトコルを使い、iTerm2 と WezTerm は複数に対応し、Windows Terminal は Sixel に対応します。プログラムが使うプロトコルを、ターミナル側も理解できる必要があります。
@@ -67,7 +67,7 @@ tmux はプログラムとターミナルの間に入ります。kitty のドキ
 
 [変更履歴](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md) によると、Claude Code は Ghostty、kitty、iTerm2 の全画面モードに画像のサムネイルを追加しました。制限は [Claude Code で画像を見る](/guides/images-in-claude-code/) にまとめています。
 
-エージェントの横に開くペイン [Zoshyt](/docs/install/) でグラフを描くには、Kitty graphics プロトコルが必要です。グラフを表示できるターミナルとして Ghostty、kitty、WezTerm を挙げています。Kitty の列にあるほかのターミナルも動作する可能性がありますが未確認です。プロトコルが使えない場合、グラフは一行のプレースホルダーになります。Zoshyt は macOS と Linux で動作しますが、Linux のターミナルで画像表示は未確認です。
+エージェントの横に開くペイン [Zoshyt](/docs/install/) でグラフを描くには、Kitty graphics プロトコルが必要です。グラフを表示できるターミナルとして Ghostty、kitty、WezTerm を挙げています。Kitty の列にあるほかのターミナルも動作する可能性がありますが未確認です。プロトコルが使えない場合、グラフは一行の表示になり、`z` キーかクリックで、macOS ではプレビュー、Linux ではお使いの画像ビューアーで開けます。Zoshyt は macOS と Linux で動作し、Linux での画像表示は kitty で確認済みです。
 
 ## ターミナルの選び方
 

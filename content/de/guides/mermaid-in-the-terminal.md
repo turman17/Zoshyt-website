@@ -2,7 +2,7 @@
 title: "Mermaid-Diagramme im Terminal anzeigen"
 description: "Mermaid-Diagramme ohne Browser ansehen: als Text mit mermaid-ascii, als PNG mit mermaid-cli oder in einem Live-Pane."
 h1: "Mermaid-Diagramme im Terminal"
-updated: 2026-12-26
+updated: 2026-12-27
 ---
 
 Um ein Mermaid-Diagramm im Terminal zu sehen, gibt es drei Wege. Wandle es mit mermaid-ascii in Textzeichen um, erzeuge mit mermaid-cli ein PNG und zeige es an, oder lass ein Pane mit `zoshyt watch` offen, das jedes neue Diagramm zeichnet. Text braucht keine Grafik; Bilder brauchen ein Terminal mit Bildunterstützung.
@@ -71,7 +71,7 @@ EOF
 
 Drücke `z`, um den Text mit seinem Diagramm über das ganze Pane zu sehen. Ein fehlerhaftes Diagramm bleibt Code, mit einer Zeile, die den Grund nennt.
 
-Geprüft sind Flussdiagramm, Sequenz-, Klassen-, Zustands-, ER-, Gantt-Diagramm und Mindmap. Du brauchst ein Terminal mit dem Protokoll Kitty graphics, etwa Ghostty, kitty oder WezTerm. Ohne Bilder bleiben Diagramme Code. Unter Linux brauchst du außerdem eine gängige Schrift wie DejaVu Sans, und wie die Bilder dort in einem Terminal aussehen, wurde noch nicht geprüft. Eine Windows-Version gibt es nicht.
+Geprüft sind Flussdiagramm, Sequenz-, Klassen-, Zustands-, ER-, Gantt-Diagramm und Mindmap. Du brauchst ein Terminal mit dem Protokoll Kitty graphics, etwa Ghostty, kitty oder WezTerm. Ohne Bilder bleiben Diagramme Code, und `z` oder ein Klick öffnet die Zeichnung in Vorschau oder unter Linux in deinem Bildbetrachter. Unter Linux brauchst du außerdem eine gängige Schrift wie DejaVu Sans; die Bilder wurden dort in kitty geprüft. Eine Windows-Version gibt es nicht.
 
 ## Welche Diagrammgröße funktioniert
 

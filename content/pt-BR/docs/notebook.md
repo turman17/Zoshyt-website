@@ -2,7 +2,7 @@
 title: "zoshyt open: notebook Jupyter ao vivo no terminal"
 description: "Abra um .ipynb no terminal. Você e seu agente de código compartilham um kernel Python, com gráficos, teclas e comandos."
 h1: "O notebook ao vivo"
-updated: 2026-12-26
+updated: 2026-12-27
 ---
 
 `zoshyt open notes.ipynb` mostra um notebook Jupyter ao vivo no seu terminal. Seu agente de código adiciona e executa células com comandos de shell, e você as vê aparecer. Vocês compartilham um kernel Python, então as variáveis permanecem entre as células. O arquivo continua sendo um `.ipynb` padrão.
@@ -19,7 +19,7 @@ Adicione `ipykernel` ao ambiente do seu projeto:
 uv add --dev ipykernel
 ```
 
-As células rodam no `.venv` mais próximo, na pasta do notebook ou acima. Sem nenhum, o Zoshyt usa o kernel Jupyter indicado no notebook. Só kernels Python funcionam. Gráficos precisam de um terminal com o protocolo Kitty graphics. Em outros terminais, um gráfico vira um marcador de uma linha. Veja a [instalação](/docs/install/).
+As células rodam no `.venv` mais próximo, na pasta do notebook ou acima. Sem nenhum, o Zoshyt usa o kernel Jupyter indicado no notebook. Só kernels Python funcionam. Gráficos precisam de um terminal com o protocolo Kitty graphics. Em outros terminais, como o Terminal do macOS, um gráfico vira uma única linha, e `z` ou um clique o abre no Pré-Visualização, ou no Linux no seu visualizador de imagens. Veja a [instalação](/docs/install/).
 
 ## Adicionar e executar células
 
@@ -48,10 +48,12 @@ Uma célula com erro faz o comando sair com status 1; uma interrompida, com 130.
 
 | Tecla | Ação |
 |---|---|
-| `j` / `k` | próxima célula ou anterior |
-| `↑` `↓` `PgUp` `PgDn` | rolar |
+| `↓` / `↑` | próxima célula ou anterior; uma célula mais alta que o painel é percorrida primeiro |
+| `j` / `k` | próxima célula ou anterior, sempre na hora |
+| `PgUp` `PgDn` | rolar |
 | `g` / `G` | topo ou fim |
 | `r` | executar a célula selecionada |
+| `e` | editar a célula selecionada no seu próprio editor |
 | `i` | cancelar a primeira execução enfileirada com `r`; se a fila estiver vazia, interromper a célula em execução |
 | `enter` | mostrar a explicação da célula selecionada, ou o código de novo |
 | `c` | mostrar explicações no lugar de todo o código, e voltar |
@@ -59,6 +61,16 @@ Uma célula com erro faz o comando sair com status 1; uma interrompida, com 130.
 | `q` ou `Ctrl+C` | sair; o kernel continua |
 
 A página mostra as primeiras 20 linhas de uma tabela. Um texto longo mostra as 10 primeiras e as 10 últimas linhas. Os tracebacks aparecem sempre inteiros.
+
+Uma marca gira ao lado de uma célula que você executa com `r`. `*` fica ao lado das células que esperam, e `✓` ou `✗` mostra como a última terminou.
+
+## Editar uma célula à mão
+
+Aperte `e` para abrir a célula selecionada no seu próprio editor de terminal. O Zoshyt usa `$VISUAL`, depois `$EDITOR`, depois nano ou vi. Salve e feche, e a célula fica com o seu texto e sem a saída antiga. Aperte `r` para executá-la.
+
+Seu agente pode continuar enquanto o editor está aberto. Se a mesma célula mudou nesse meio-tempo, a nova versão fica, o seu texto é guardado em um arquivo e a linha de status diz onde.
+
+Um editor com janela própria precisa esperar até você fechar o arquivo, por exemplo `EDITOR="code --wait"`. Caso contrário, sua mudança não é salva no notebook.
 
 ## Explicações em palavras simples
 
@@ -69,7 +81,7 @@ Pedir explicações exige o comando `claude`, instalado e com login feito. Ele u
 ## Limites
 
 - O JupyterLab não conhece o bloqueio de arquivo do Zoshyt. Se o mesmo notebook estiver aberto nos dois, um pode sobrescrever as mudanças do outro.
-- Não há edição dentro do painel, nem widgets, nem saída HTML ou LaTeX.
+- Não dá para digitar no próprio painel, e não há widgets nem saída HTML ou LaTeX.
 - Uma execução por vez. Uma célula iniciada durante outra execução espera.
 - O kernel vive até `zoshyt stop`, ou até o próprio código encerrá-lo.
 

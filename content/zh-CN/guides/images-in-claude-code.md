@@ -2,7 +2,7 @@
 title: "如何在 Claude Code 终端中查看图片"
 description: "Claude Code 在部分终端中支持图片缩略图。在其他终端中，可以用侧边窗格或终端图片查看器查看绘图。"
 h1: "在 Claude Code 中查看图片"
-updated: 2026-12-26
+updated: 2026-12-27
 ---
 
 先看看你用的是什么终端。较新的 Claude Code 会在 Ghostty、kitty 和 iTerm2 的全屏模式里显示缩略图。要在其他终端看图片，或让新绘图一直可见，可以在第二个窗格运行 `zoshyt watch`，也可以用终端图片查看器显示文件。
@@ -60,7 +60,7 @@ zoshyt watch                   # 在项目的第二个窗格中运行
 zoshyt post build/plot.png
 ```
 
-Zoshyt 需要 Ghostty、kitty 或 WezTerm 等支持 Kitty graphics 协议的终端。它支持 macOS 和 Linux，没有 Windows 版本。Linux 上还未在终端中检查过图片显示效果。请参阅[监视项目](/docs/watch/)。
+Zoshyt 在 Ghostty、kitty 或 WezTerm 等支持 Kitty graphics 协议的终端里绘制图片。在其他终端中，按 `z` 或点击可在“预览”中打开图片，Linux 上则用你的图片查看器打开。它支持 macOS 和 Linux，没有 Windows 版本。Linux 上的图片显示已在 kitty 中检查过。请参阅[监视项目](/docs/watch/)。
 
 ## 方法三：在终端外打开文件
 

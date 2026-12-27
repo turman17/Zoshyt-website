@@ -152,11 +152,11 @@
         },
         {
           "q": "支持哪些终端？",
-          "a": "显示图片需要支持 Kitty graphics 协议的终端，例如 Ghostty、kitty 或 WezTerm。在其他终端中，绘图会显示为一行占位文字，图表会保留为代码，笔记和测试结果则照常显示。[能显示图片的终端](/articles/terminals-that-show-images/)"
+          "a": "显示图片需要支持 Kitty graphics 协议的终端，例如 Ghostty、kitty 或 WezTerm。在其他终端中，绘图只显示为一行，图表会保留为代码，按 `z` 或点击可在“预览”中打开图片，Linux 上则用你的图片查看器打开。通过 SSH 连接时无法这样做。笔记和测试结果照常显示。[能显示图片的终端](/articles/terminals-that-show-images/)"
         },
         {
           "q": "能替代 Jupyter 吗？",
-          "a": "可以用于部分场景。Zoshyt 能打开标准的 `.ipynb` 文件，在你与智能体共用的运行中内核里执行 Python 单元格。窗格里无法编辑，也不支持交互式控件或 HTML 输出。有这些需要时，继续用 JupyterLab。[工具对比](/guides/jupyter-in-the-terminal/)"
+          "a": "可以用于部分场景。Zoshyt 能打开标准的 `.ipynb` 文件，在你与智能体共用的运行中内核里执行 Python 单元格。按 `e` 可以在你自己的编辑器中打开单元格，但不能直接在窗格里输入文字或添加单元格，交互式控件和 HTML 输出也无法使用。有这些需要时，继续用 JupyterLab。[工具对比](/guides/jupyter-in-the-terminal/)"
         },
         {
           "q": "能配合 Codex 或其他智能体使用吗？",
