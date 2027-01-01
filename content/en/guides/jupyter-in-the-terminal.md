@@ -2,7 +2,7 @@
 title: "Jupyter in the terminal: tools for .ipynb files"
 description: "Run Jupyter notebooks in a terminal with euporie, netbook or Zoshyt, or just read them. How to pick."
 h1: "Jupyter notebooks in the terminal"
-updated: 2026-12-27
+updated: 2027-01-02
 ---
 
 You can run Jupyter in the terminal without a browser. Use euporie or netbook to edit notebooks by hand. Use Zoshyt when a coding agent writes and runs cells while you watch. Use nbconvert to turn a notebook into a script or Markdown. Plots need a terminal that can draw images.
@@ -49,7 +49,7 @@ EOF
 
 ![A notebook cell in the Zoshyt pane: Python code that makes a table with pandas, and the table with seven rows below it.](/images/jupyter-in-the-terminal/jupyter-notebook-in-the-terminal.webp "A cell and its output in the pane, from the data analysis example.")
 
-You and the agent share one Python kernel. You can run a cell with `r`, and `e` opens it in your own editor. You cannot type in the pane itself, or add cells there. It runs Python kernels only, on macOS and Linux. It draws plots in terminals with the Kitty graphics protocol. It has no widgets, HTML or LaTeX output.
+You and the agent share one Python kernel. You can run a cell with `r`, `e` opens it in your own editor, and `b` adds a code cell below it. You cannot type in the pane itself, or delete or move cells there. It runs Python kernels only, on macOS and Linux. It draws plots in terminals with the Kitty graphics protocol. It has no widgets, HTML or LaTeX output.
 
 ![The agent and the Zoshyt pane both point to one kernel, and the kernel points to the file notes.ipynb.](/images/jupyter-in-the-terminal/agent-and-notebook-share-one-python-kernel.svg "The agent and you use the same kernel, so you see the same variables. Outputs are saved in the notebook file.")
 

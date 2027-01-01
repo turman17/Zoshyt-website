@@ -2,7 +2,7 @@
 title: "ターミナルで Jupyter を使うツール"
 description: "ターミナルで Jupyter ノートブックを実行・閲覧するための euporie、netbook、Zoshyt などの選び方を紹介します。"
 h1: "ターミナルで Jupyter ノートブックを使う"
-updated: 2026-12-27
+updated: 2027-01-02
 ---
 
 Jupyter はブラウザーなしでターミナルでも使えます。手作業でノートブックを編集するなら euporie や netbook を使います。コーディングエージェントによるセルの作成や実行を確認するには Zoshyt が使えます。スクリプトや Markdown に変換するには nbconvert を使います。グラフの表示には画像対応のターミナルが必要です。
@@ -49,7 +49,7 @@ EOF
 
 ![Zoshyt のペインにあるノートブックのセル。pandas で表を作る Python コードと、その下に 7 行の表が表示されている。](/images/jupyter-in-the-terminal/jupyter-notebook-in-the-terminal.webp "データ分析の例から、ペインに表示されたセルとその出力です。")
 
-一つの Python カーネルをエージェントと共有します。`r` でセルを実行でき、`e` で自分のエディターに開けます。ペイン内で文字を入力したり、セルを追加したりはできません。macOS と Linux で動作し、対応するのは Python カーネルのみです。Kitty graphics プロトコル対応のターミナルでグラフを描画します。ウィジェットや HTML、LaTeX の出力には対応しません。
+一つの Python カーネルをエージェントと共有します。`r` でセルを実行でき、`e` で自分のエディターに開け、`b` でその下にコードセルを追加できます。ペイン内で文字を入力したり、セルを削除・移動したりはできません。macOS と Linux で動作し、対応するのは Python カーネルのみです。Kitty graphics プロトコル対応のターミナルでグラフを描画します。ウィジェットや HTML、LaTeX の出力には対応しません。
 
 ![エージェントと Zoshyt のペインから同じカーネルへ、カーネルから notes.ipynb ファイルへ矢印が伸びている。](/images/jupyter-in-the-terminal/agent-and-notebook-share-one-python-kernel.svg "エージェントと自分が同じカーネルを使うので、同じ変数を参照できます。出力はノートブックファイルに保存されます。")
 

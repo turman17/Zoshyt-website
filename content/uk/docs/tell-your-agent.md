@@ -2,7 +2,7 @@
 title: "Інструкції Zoshyt для агента в AGENTS.md"
 description: "Встановіть плагін для Claude Code або скопіюйте текст до AGENTS.md, щоб агент показував у Zoshyt нотатки й тести."
 h1: "Розкажіть агенту про Zoshyt"
-updated: 2026-12-26
+updated: 2027-01-02
 ---
 
 У Claude Code встановіть плагін Zoshyt. Для будь-якого іншого агента один раз вставте короткий текст у свій проєкт.
@@ -50,9 +50,9 @@ I watch this project in a zoshyt pane. New images, Markdown files and Mermaid fi
 - Where a picture explains better than words, such as a flow, a design or a plan, put a `mermaid`
   code block in the note.
 - Show an image, a diagram or a Markdown file that git ignores: `zoshyt post build/plot.png`.
-- Put `zoshyt test` in front of every command that runs tests, a linter or a build, such as
-  `zoshyt test pytest -q`. Its output and exit code stay the same, and I see the result. With `&&`
-  or a pipe: `zoshyt test bash -c '…'`.
+- Put `zoshyt test` in front of commands that run tests, a linter or a build, such as
+  `zoshyt test pytest -q`. It passes on the output and the exit code, and I see the result. With
+  `&&`, a pipe or a variable in front (`CI=1 …`): `zoshyt test bash -c '…'`.
 - When I say "this image", "this card", "this note" or "this failure", run
   `zoshyt show --selected .` first: it prints the text of the note, the path of the file to open, or
   the result of the run with its failures and the path of the whole output.
@@ -71,13 +71,18 @@ I watch `notes.ipynb` in a zoshyt pane. Use these commands and do not edit the f
   ```
 - Add text: `zoshyt add notes.ipynb --markdown`, with the text on stdin. Where a picture explains
   better, such as a flow or a design, put a `mermaid` code block in it.
-- Fix cell 3: `zoshyt edit notes.ipynb 3` with the new source on stdin, then
-  `zoshyt run notes.ipynb 3`.
+- Fix cell 3: numbers shift when I add a cell, so get its id with
+  `zoshyt show notes.ipynb 3 --with-id` and check that it is the cell you mean. Then
+  `zoshyt edit notes.ipynb 3 --if-id=ID` with the new source on stdin, and
+  `zoshyt run notes.ipynb 3 --if-id=ID`. An error that the cell does not have the id means that
+  nothing was changed or run: it names the number to use now. Editing keeps the id. Leave
+  `--if-id` out only for a cell with `no saved id`.
 - Whenever you add or edit a code cell, pass `--about` with 1-3 plain sentences, without code, that
   say what it does.
 - See cell 3 with its plots: `zoshyt show notes.ipynb 3` prints the paths of PNG files; open them.
 - When I say "this cell", "this chart" or "this table", I mean the cell selected in my pane. Run
-  `zoshyt show notes.ipynb --selected` first: it prints that cell with its number and plots.
+  `zoshyt show notes.ipynb --selected` first: it prints that cell with its number and plots. If I
+  opened one plot over the pane, its line starts with `[selected plot:`, and I mean that one.
 - Variables persist between cells. `zoshyt run notes.ipynb --all` starts afresh.
 ````
 
@@ -91,7 +96,9 @@ I watch `notes.ipynb` in a zoshyt pane. Use these commands and do not edit the f
 
 ## Навіщо ці інструкції
 
-Прапорець `--about` зберігає просте пояснення для кожної клітинки. Натисніть `c`, щоб прочитати, що робить код, без окремого запиту до ШІ. Команда `zoshyt test` зберігає вивід і код завершення команди, тож агент читає той самий результат, що й раніше. Прапорець `--selected` дає змогу вказати на потрібне на екрані без опису.
+Прапорець `--about` зберігає просте пояснення для кожної клітинки. Натисніть `c`, щоб прочитати, що робить код, без окремого запиту до ШІ. Команда `zoshyt test` зберігає вивід і код завершення команди, тож агент читає той самий результат, що й раніше. Прапорець `--selected` дає змогу вказати на потрібне на екрані без опису. Прапорець `--if-id` не дає агенту змінити не ту клітинку після того, як ви додали нову клавішею `b`.
+
+Ви вставили текст для блокнота до версії 0.2.0? Замініть його наведеним вище, бо старіший текст не використовує id. Старі команди й далі працюють.
 
 Пристосуйте текст до свого проєкту. Наприклад, укажіть власну команду тестування або вилучіть правило про формули, якщо вони вам ніколи не потрібні. Агент може іноді забути правило, бо інструкції лише скеровують його. Нагадайте про них, якщо немає нотатки або картки тесту.
 

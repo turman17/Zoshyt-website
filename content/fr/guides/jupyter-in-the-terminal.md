@@ -2,7 +2,7 @@
 title: "Jupyter dans le terminal : outils pour les .ipynb"
 description: "Exécutez des notebooks Jupyter dans un terminal avec euporie, netbook ou Zoshyt, ou lisez-les simplement. Comment choisir."
 h1: "Les notebooks Jupyter dans le terminal"
-updated: 2026-12-27
+updated: 2027-01-02
 ---
 
 On peut utiliser Jupyter dans le terminal, sans navigateur. Utilisez euporie ou netbook pour modifier des notebooks à la main. Utilisez Zoshyt quand un agent de code écrit et exécute des cellules pendant que vous regardez. Utilisez nbconvert pour transformer un notebook en script ou en Markdown. Les graphiques demandent un terminal capable de dessiner des images.
@@ -49,7 +49,7 @@ EOF
 
 ![Une cellule de notebook dans le volet Zoshyt : du code Python qui crée un tableau avec pandas et, en dessous, le tableau de sept lignes.](/images/jupyter-in-the-terminal/jupyter-notebook-in-the-terminal.webp "Une cellule et sa sortie dans le volet, tirées de l’exemple d’analyse de données.")
 
-Vous et l'agent partagez un kernel Python. Vous pouvez exécuter une cellule avec `r`, et `e` l'ouvre dans votre propre éditeur. Vous ne pouvez pas taper dans le volet lui-même, ni y ajouter de cellules. Il n'exécute que des kernels Python, sous macOS et Linux. Il dessine les graphiques dans les terminaux avec le protocole Kitty graphics. Il n'a ni widgets, ni sortie HTML ou LaTeX.
+Vous et l'agent partagez un kernel Python. Vous pouvez exécuter une cellule avec `r`, `e` l'ouvre dans votre propre éditeur, et `b` ajoute une cellule de code en dessous. Vous ne pouvez pas taper dans le volet lui-même, ni y supprimer ou déplacer des cellules. Il n'exécute que des kernels Python, sous macOS et Linux. Il dessine les graphiques dans les terminaux avec le protocole Kitty graphics. Il n'a ni widgets, ni sortie HTML ou LaTeX.
 
 ![L’agent et le volet Zoshyt pointent vers un même kernel, et le kernel pointe vers le fichier notes.ipynb.](/images/jupyter-in-the-terminal/agent-and-notebook-share-one-python-kernel.svg "L’agent et vous utilisez le même kernel, vous voyez donc les mêmes variables. Les sorties sont enregistrées dans le fichier du notebook.")
 

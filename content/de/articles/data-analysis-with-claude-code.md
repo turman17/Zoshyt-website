@@ -2,7 +2,7 @@
 title: "Datenanalyse mit Claude Code: ein Beispiel"
 description: "Daten mit Claude Code in einem Live-Notebook analysieren: ein kleines Beispiel mit Tabelle, Korrelation und Plot."
 h1: "Datenanalyse mit Claude Code"
-updated: 2026-12-27
+updated: 2027-01-02
 ---
 
 Für Datenanalyse mit Claude Code gib dem Agenten ein gemeinsames Notebook. Er fügt Zellen hinzu, führt sie aus und behält die Variablen, während du Tabellen und Plots prüfst, sobald sie erscheinen. Das Beispiel nutzt erfundene Verkaufsdaten und Zoshyt, aber dieselben Gewohnheiten funktionieren mit jedem Notebook-Werkzeug.
@@ -90,15 +90,16 @@ Der Befehl gibt Quelltext, Ausgabe und den Pfad einer PNG-Datei aus. Claude kann
 ## Die Arbeit prüfen
 
 - Lies den Code hinter einer überraschenden Zahl. Drücke `c` für Erklärungen in einfachen Worten, aber prüfe den Code, denn sie können falsch sein.
-- Wähle eine Zelle aus und sag „Warum diese Zeile?“. Der Agent führt `zoshyt show shop.ipynb --selected` aus, um sie zu lesen.
+- Wähle eine Zelle aus und sag „Warum diese Zeile?“. Der Agent führt `zoshyt show shop.ipynb --selected` aus, um sie zu lesen. Hast du einen Plot mit `z` geöffnet, ist dieser Plot in der Ausgabe markiert.
+- Vergleiche zwei Versionen eines Plots: Öffne die erste mit `z`, hefte sie mit `p` an, führe die geänderte Zelle aus und wechsle mit `space` zwischen beiden.
 - Korrigiere eine Zelle mit `zoshyt edit` und führe sie mit `zoshyt run shop.ipynb 3` erneut aus.
-- Bevor du einem Ergebnis traust, führe `zoshyt run shop.ipynb --all` aus. Das startet einen frischen Kernel, sodass übrig gebliebene Variablen nicht helfen können.
+- Bevor du einem Ergebnis traust, führe `zoshyt run shop.ipynb --all` aus. Das startet einen frischen Kernel, sodass übrig gebliebene Variablen nicht helfen können. Schlägt eine Zelle fehl, werden die Ergebnisse danach mit `Earlier output` markiert.
 
 Sieben Tage eines Cafés beweisen wenig. Eine Korrelation zeigt auch nicht, dass Wärme die Verkäufe verursacht. Frag den Agenten, was es sonst erklären könnte.
 
 ## Datenschutz
 
-Das Notebook läuft auf deinem Computer. Claude Code selbst ist ein KI-Dienst, also geht alles, was der Agent liest, auch Zellenausgaben, an den Anbieter, den du nutzt. Die Erklärungen, die du mit `c` einschaltest, senden den Code der Zellen, nie Ausgaben. Starte mit `--no-ai`, um sie abzuschalten. Gib einem Agenten keine Daten, die du nicht weitergeben darfst.
+Das Notebook läuft auf deinem Computer. Claude Code selbst ist ein KI-Dienst, also geht alles, was der Agent liest, auch Zellenausgaben, an den Anbieter, den du nutzt. Die Erklärungen, die du mit `c` einschaltest, senden den Code der Zellen, nie Ausgaben, und erst, nachdem du es mit `y` erlaubt hast. Starte mit `--no-ai`, um sie abzuschalten. Gib einem Agenten keine Daten, die du nicht weitergeben darfst.
 
 ## Andere Wege
 

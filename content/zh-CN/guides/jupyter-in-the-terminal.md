@@ -2,7 +2,7 @@
 title: "在终端运行 Jupyter：.ipynb 工具"
 description: "比较 euporie、netbook、Zoshyt 等工具，看看如何在终端中运行、编辑和阅读 Jupyter 笔记本。"
 h1: "在终端中使用 Jupyter 笔记本"
-updated: 2026-12-27
+updated: 2027-01-02
 ---
 
 你可以直接在终端运行 Jupyter，无需浏览器。手动编辑笔记本可以用 euporie 或 netbook。想看着编程智能体编写和执行单元格，可以用 Zoshyt。需要把笔记本转成脚本或 Markdown 时，可以用 nbconvert。显示绘图需要终端支持图片。
@@ -49,7 +49,7 @@ EOF
 
 ![Zoshyt 窗格里有一个笔记本单元格，上方是用 pandas 创建表格的 Python 代码，下方是七行表格。](/images/jupyter-in-the-terminal/jupyter-notebook-in-the-terminal.webp "数据分析示例中的一个单元格及其输出显示在窗格里。")
 
-你和智能体共用一个 Python 内核。你可以用 `r` 执行单元格，按 `e` 则在你自己的编辑器中打开它。不能直接在窗格里输入文字，也不能在那里添加单元格。Zoshyt 在 macOS 和 Linux 上仅支持 Python 内核。在支持 Kitty graphics 协议的终端里，它能显示绘图。不支持交互式控件、HTML 或 LaTeX 输出。
+你和智能体共用一个 Python 内核。你可以用 `r` 执行单元格，按 `e` 则在你自己的编辑器中打开它，按 `b` 在它下方添加代码单元格。不能直接在窗格里输入文字，也不能在那里删除或移动单元格。Zoshyt 在 macOS 和 Linux 上仅支持 Python 内核。在支持 Kitty graphics 协议的终端里，它能显示绘图。不支持交互式控件、HTML 或 LaTeX 输出。
 
 ![智能体和 Zoshyt 窗格都指向同一个内核，内核又指向 notes.ipynb 文件。](/images/jupyter-in-the-terminal/agent-and-notebook-share-one-python-kernel.svg "你和智能体使用同一个内核，因此看到的是同一组变量。输出保存在笔记本文件中。")
 

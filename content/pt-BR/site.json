@@ -135,7 +135,7 @@
         },
         {
           "name": "Explicações",
-          "text": "Desligadas até você apertar c. Enquanto estão ligadas, o código das células do notebook vai para o Claude, inclusive o das novas e alteradas. Abra com --no-ai para mantê-las desligadas."
+          "text": "Desligadas até você apertar c e permitir. Enquanto estão ligadas, o código das células do notebook vai para o Claude, inclusive o das novas e alteradas. Abra com --no-ai para mantê-las desligadas."
         },
         {
           "name": "Código-fonte",
@@ -156,7 +156,7 @@
         },
         {
           "q": "Ele substitui o Jupyter?",
-          "a": "Não em tudo. O Zoshyt abre arquivos `.ipynb` padrão e executa células Python em um kernel ativo que você compartilha com o agente. `e` abre uma célula no seu próprio editor, mas não dá para digitar no próprio painel nem adicionar células ali, e widgets e saída HTML não funcionam, então mantenha o JupyterLab para isso. [Compare as ferramentas](/guides/jupyter-in-the-terminal/)"
+          "a": "Não em tudo. O Zoshyt abre arquivos `.ipynb` padrão e executa células Python em um kernel ativo que você compartilha com o agente. `e` abre uma célula no seu próprio editor e `b` adiciona uma célula de código, mas não dá para digitar no próprio painel nem apagar células ali, e widgets e saída HTML não funcionam, então mantenha o JupyterLab para isso. [Compare as ferramentas](/guides/jupyter-in-the-terminal/)"
         },
         {
           "q": "Funciona com o Codex e outros agentes?",
@@ -164,7 +164,7 @@
         },
         {
           "q": "Algo sai do meu computador?",
-          "a": "A observação não usa IA e não envia nada do seu projeto. Quando um painel abre, ele pergunta ao GitHub qual é o número da versão mais recente, e `ZOSHYT_NO_UPDATE_CHECK=1` desliga isso. Apertar `c` em um notebook liga as explicações: o código das células, e o das células adicionadas ou alteradas enquanto elas estão ligadas, vai para a Anthropic ou para o provedor que você configurou para o `claude`. Ele vai como está, com as senhas ou chaves que estiverem escritas nele. As saídas nunca são enviadas, e `--no-ai` desliga as explicações."
+          "a": "A observação não usa IA e não envia nada do seu projeto. Quando um painel abre, ele pergunta ao GitHub qual é o número da versão mais recente, e `ZOSHYT_NO_UPDATE_CHECK=1` desliga isso. Apertar `c` em um notebook mostra as explicações. Antes do primeiro pedido, o painel pergunta, e só se você apertar `y`, o código das células, e o das células adicionadas ou alteradas enquanto as explicações estão ligadas, vai para a Anthropic ou para o provedor que você configurou para o `claude`. Ele vai como está, com as senhas ou chaves que estiverem escritas nele. As saídas nunca são enviadas, e `--no-ai` desliga as explicações."
         },
         {
           "q": "É grátis?",
