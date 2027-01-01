@@ -2,7 +2,7 @@
 title: "AGENTS.md에 Zoshyt 지침 추가하기"
 description: "Claude Code 플러그인을 설치하거나 AGENTS.md에 지침을 넣어 에이전트가 Zoshyt에 메모와 테스트를 올리게 합니다."
 h1: "에이전트에게 Zoshyt 사용법 알리기"
-updated: 2026-12-26
+updated: 2027-01-02
 ---
 
 Claude Code에서는 Zoshyt 플러그인을 설치하세요. 다른 에이전트라면 프로젝트에 짧은 지침을 한 번 붙여 넣으세요.
@@ -50,9 +50,9 @@ I watch this project in a zoshyt pane. New images, Markdown files and Mermaid fi
 - Where a picture explains better than words, such as a flow, a design or a plan, put a `mermaid`
   code block in the note.
 - Show an image, a diagram or a Markdown file that git ignores: `zoshyt post build/plot.png`.
-- Put `zoshyt test` in front of every command that runs tests, a linter or a build, such as
-  `zoshyt test pytest -q`. Its output and exit code stay the same, and I see the result. With `&&`
-  or a pipe: `zoshyt test bash -c '…'`.
+- Put `zoshyt test` in front of commands that run tests, a linter or a build, such as
+  `zoshyt test pytest -q`. It passes on the output and the exit code, and I see the result. With
+  `&&`, a pipe or a variable in front (`CI=1 …`): `zoshyt test bash -c '…'`.
 - When I say "this image", "this card", "this note" or "this failure", run
   `zoshyt show --selected .` first: it prints the text of the note, the path of the file to open, or
   the result of the run with its failures and the path of the whole output.
@@ -71,13 +71,18 @@ I watch `notes.ipynb` in a zoshyt pane. Use these commands and do not edit the f
   ```
 - Add text: `zoshyt add notes.ipynb --markdown`, with the text on stdin. Where a picture explains
   better, such as a flow or a design, put a `mermaid` code block in it.
-- Fix cell 3: `zoshyt edit notes.ipynb 3` with the new source on stdin, then
-  `zoshyt run notes.ipynb 3`.
+- Fix cell 3: numbers shift when I add a cell, so get its id with
+  `zoshyt show notes.ipynb 3 --with-id` and check that it is the cell you mean. Then
+  `zoshyt edit notes.ipynb 3 --if-id=ID` with the new source on stdin, and
+  `zoshyt run notes.ipynb 3 --if-id=ID`. An error that the cell does not have the id means that
+  nothing was changed or run: it names the number to use now. Editing keeps the id. Leave
+  `--if-id` out only for a cell with `no saved id`.
 - Whenever you add or edit a code cell, pass `--about` with 1-3 plain sentences, without code, that
   say what it does.
 - See cell 3 with its plots: `zoshyt show notes.ipynb 3` prints the paths of PNG files; open them.
 - When I say "this cell", "this chart" or "this table", I mean the cell selected in my pane. Run
-  `zoshyt show notes.ipynb --selected` first: it prints that cell with its number and plots.
+  `zoshyt show notes.ipynb --selected` first: it prints that cell with its number and plots. If I
+  opened one plot over the pane, its line starts with `[selected plot:`, and I mean that one.
 - Variables persist between cells. `zoshyt run notes.ipynb --all` starts afresh.
 ````
 
@@ -91,7 +96,9 @@ I watch `notes.ipynb` in a zoshyt pane. Use these commands and do not edit the f
 
 ## 지침을 이렇게 쓰는 이유
 
-`--about`은 각 셀에 쉬운 설명을 저장합니다. `c`를 누르면 AI에 다시 요청하지 않고도 코드가 하는 일을 읽을 수 있습니다. `zoshyt test`는 명령의 출력과 종료 코드를 유지하므로 에이전트는 이전과 같은 결과를 읽습니다. `--selected`를 쓰면 화면의 항목을 말로 설명할 필요 없이 가리킬 수 있습니다.
+`--about`은 각 셀에 쉬운 설명을 저장합니다. `c`를 누르면 AI에 다시 요청하지 않고도 코드가 하는 일을 읽을 수 있습니다. `zoshyt test`는 명령의 출력과 종료 코드를 유지하므로 에이전트는 이전과 같은 결과를 읽습니다. `--selected`를 쓰면 화면의 항목을 말로 설명할 필요 없이 가리킬 수 있습니다. `--if-id`는 `b`로 셀을 추가한 뒤 에이전트가 잘못된 셀을 변경하지 않도록 막아 줍니다.
+
+0.2.0 이전 버전일 때 노트북 지침을 붙여넣었나요? 이전 지침은 id를 사용하지 않으므로 위의 지침으로 바꾸세요. 이전 명령도 계속 작동합니다.
 
 프로젝트에 맞게 문구를 수정할 수 있습니다. 예를 들어 자체 테스트 명령을 지정하거나 쓸 일이 없는 수식 규칙을 빼도 됩니다. 지침은 강제되지 않으므로 에이전트가 규칙을 잊기도 합니다. 메모나 테스트 카드가 보이지 않으면 지침을 다시 알려 주세요.
 

@@ -2,7 +2,7 @@
 title: "在 AGENTS.md 中添加 Zoshyt 说明"
 description: "安装 Claude Code 插件，或将说明复制到 AGENTS.md，让智能体把笔记和测试结果发布到 Zoshyt。"
 h1: "告诉智能体如何使用 Zoshyt"
-updated: 2026-12-26
+updated: 2027-01-02
 ---
 
 在 Claude Code 中，安装 Zoshyt 插件即可。使用其他智能体时，把一段简短的说明粘贴到项目中，一次即可。
@@ -50,9 +50,9 @@ I watch this project in a zoshyt pane. New images, Markdown files and Mermaid fi
 - Where a picture explains better than words, such as a flow, a design or a plan, put a `mermaid`
   code block in the note.
 - Show an image, a diagram or a Markdown file that git ignores: `zoshyt post build/plot.png`.
-- Put `zoshyt test` in front of every command that runs tests, a linter or a build, such as
-  `zoshyt test pytest -q`. Its output and exit code stay the same, and I see the result. With `&&`
-  or a pipe: `zoshyt test bash -c '…'`.
+- Put `zoshyt test` in front of commands that run tests, a linter or a build, such as
+  `zoshyt test pytest -q`. It passes on the output and the exit code, and I see the result. With
+  `&&`, a pipe or a variable in front (`CI=1 …`): `zoshyt test bash -c '…'`.
 - When I say "this image", "this card", "this note" or "this failure", run
   `zoshyt show --selected .` first: it prints the text of the note, the path of the file to open, or
   the result of the run with its failures and the path of the whole output.
@@ -71,13 +71,18 @@ I watch `notes.ipynb` in a zoshyt pane. Use these commands and do not edit the f
   ```
 - Add text: `zoshyt add notes.ipynb --markdown`, with the text on stdin. Where a picture explains
   better, such as a flow or a design, put a `mermaid` code block in it.
-- Fix cell 3: `zoshyt edit notes.ipynb 3` with the new source on stdin, then
-  `zoshyt run notes.ipynb 3`.
+- Fix cell 3: numbers shift when I add a cell, so get its id with
+  `zoshyt show notes.ipynb 3 --with-id` and check that it is the cell you mean. Then
+  `zoshyt edit notes.ipynb 3 --if-id=ID` with the new source on stdin, and
+  `zoshyt run notes.ipynb 3 --if-id=ID`. An error that the cell does not have the id means that
+  nothing was changed or run: it names the number to use now. Editing keeps the id. Leave
+  `--if-id` out only for a cell with `no saved id`.
 - Whenever you add or edit a code cell, pass `--about` with 1-3 plain sentences, without code, that
   say what it does.
 - See cell 3 with its plots: `zoshyt show notes.ipynb 3` prints the paths of PNG files; open them.
 - When I say "this cell", "this chart" or "this table", I mean the cell selected in my pane. Run
-  `zoshyt show notes.ipynb --selected` first: it prints that cell with its number and plots.
+  `zoshyt show notes.ipynb --selected` first: it prints that cell with its number and plots. If I
+  opened one plot over the pane, its line starts with `[selected plot:`, and I mean that one.
 - Variables persist between cells. `zoshyt run notes.ipynb --all` starts afresh.
 ````
 
@@ -91,7 +96,9 @@ I watch `notes.ipynb` in a zoshyt pane. Use these commands and do not edit the f
 
 ## 这些说明有什么用
 
-`--about` 会给每个单元格保存一段简明解读。按 `c` 就能了解代码的用途，无需再向 AI 发请求。`zoshyt test` 保留命令的输出和退出码，所以智能体读到的结果与之前一样。`--selected` 让你可以直接指向屏幕上的内容，省去口头描述。
+`--about` 会给每个单元格保存一段简明解读。按 `c` 就能了解代码的用途，无需再向 AI 发请求。`zoshyt test` 保留命令的输出和退出码，所以智能体读到的结果与之前一样。`--selected` 让你可以直接指向屏幕上的内容，省去口头描述。`--if-id` 能避免你用 `b` 添加单元格后，智能体改错单元格。
+
+你是否在 0.2.0 版本之前粘贴过笔记本的说明文字？请换成上面的版本，因为旧文字不使用 id。旧命令仍然可用。
 
 你可以按项目需要调整措辞，例如写上自己的测试命令，或删掉用不到的公式规则。说明只是引导，智能体有时会忘记规则。如果笔记或测试卡片没出现，提醒它。
 

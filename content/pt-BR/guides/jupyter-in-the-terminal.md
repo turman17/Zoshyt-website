@@ -2,7 +2,7 @@
 title: "Jupyter no terminal: ferramentas para arquivos .ipynb"
 description: "Execute notebooks Jupyter em um terminal com euporie, netbook ou Zoshyt, ou apenas leia. Como escolher."
 h1: "Notebooks Jupyter no terminal"
-updated: 2026-12-27
+updated: 2027-01-02
 ---
 
 Dá para usar o Jupyter no terminal, sem navegador. Use o euporie ou o netbook para editar notebooks à mão. Use o Zoshyt quando um agente de código escreve e executa células enquanto você observa. Use o nbconvert para transformar um notebook em script ou Markdown. Gráficos precisam de um terminal que desenhe imagens.
@@ -49,7 +49,7 @@ EOF
 
 ![Uma célula de notebook no painel do Zoshyt: código Python que cria uma tabela com pandas e, abaixo, a tabela com sete linhas.](/images/jupyter-in-the-terminal/jupyter-notebook-in-the-terminal.webp "Uma célula e sua saída no painel, do exemplo de análise de dados.")
 
-Você e o agente compartilham um kernel Python. Dá para executar uma célula com `r`, e `e` a abre no seu próprio editor. Não dá para digitar no próprio painel nem adicionar células ali. Ele só roda kernels Python, no macOS e no Linux. Desenha gráficos em terminais com o protocolo Kitty graphics. Não tem widgets nem saída HTML ou LaTeX.
+Você e o agente compartilham um kernel Python. Dá para executar uma célula com `r`, `e` a abre no seu próprio editor e `b` adiciona uma célula de código abaixo dela. Não dá para digitar no próprio painel, nem apagar ou mover células ali. Ele só roda kernels Python, no macOS e no Linux. Desenha gráficos em terminais com o protocolo Kitty graphics. Não tem widgets nem saída HTML ou LaTeX.
 
 ![O agente e o painel do Zoshyt apontam para o mesmo kernel, e o kernel aponta para o arquivo notes.ipynb.](/images/jupyter-in-the-terminal/agent-and-notebook-share-one-python-kernel.svg "Você e o agente usam o mesmo kernel, então veem as mesmas variáveis. As saídas são salvas no arquivo do notebook.")
 

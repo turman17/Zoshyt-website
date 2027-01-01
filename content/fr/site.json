@@ -135,7 +135,7 @@
         },
         {
           "name": "Explications",
-          "text": "Désactivées tant que vous n'appuyez pas sur c. Quand elles sont actives, le code des cellules du notebook part chez Claude, y compris celui des cellules nouvelles ou modifiées. Ouvrez avec --no-ai pour les laisser désactivées."
+          "text": "Désactivées tant que vous n'appuyez pas sur c et ne les autorisez pas. Quand elles sont actives, le code des cellules du notebook part chez Claude, y compris celui des cellules nouvelles ou modifiées. Ouvrez avec --no-ai pour les laisser désactivées."
         },
         {
           "name": "Code source",
@@ -156,7 +156,7 @@
         },
         {
           "q": "Est-ce que cela remplace Jupyter ?",
-          "a": "Pas pour tout. Zoshyt ouvre des fichiers `.ipynb` standard et exécute des cellules Python sur un kernel actif que vous partagez avec votre agent. `e` ouvre une cellule dans votre propre éditeur, mais vous ne pouvez pas taper dans le volet lui-même ni y ajouter de cellules, et les widgets et la sortie HTML ne fonctionnent pas : gardez JupyterLab pour cela. [Comparer les outils](/guides/jupyter-in-the-terminal/)"
+          "a": "Pas pour tout. Zoshyt ouvre des fichiers `.ipynb` standard et exécute des cellules Python sur un kernel actif que vous partagez avec votre agent. `e` ouvre une cellule dans votre propre éditeur et `b` ajoute une cellule de code, mais vous ne pouvez pas taper dans le volet lui-même ni y supprimer de cellules, et les widgets et la sortie HTML ne fonctionnent pas : gardez JupyterLab pour cela. [Comparer les outils](/guides/jupyter-in-the-terminal/)"
         },
         {
           "q": "Fonctionne-t-il avec Codex et d'autres agents ?",
@@ -164,7 +164,7 @@
         },
         {
           "q": "Est-ce que quelque chose sort de mon ordinateur ?",
-          "a": "La surveillance n'utilise pas d'IA et n'envoie rien de votre projet. À l'ouverture d'un volet, il demande à GitHub le numéro de la dernière version, et `ZOSHYT_NO_UPDATE_CHECK=1` désactive cela. Appuyer sur `c` dans un notebook active les explications : le code de ses cellules, ainsi que celui des cellules ajoutées ou modifiées tant qu'elles sont actives, part chez Anthropic ou chez le fournisseur que vous avez configuré pour `claude`. Il part tel quel, avec les mots de passe ou les clés qui y sont écrits. Les sorties ne sont jamais envoyées, et `--no-ai` désactive les explications."
+          "a": "La surveillance n'utilise pas d'IA et n'envoie rien de votre projet. À l'ouverture d'un volet, il demande à GitHub le numéro de la dernière version, et `ZOSHYT_NO_UPDATE_CHECK=1` désactive cela. Appuyer sur `c` dans un notebook affiche les explications. Avant la première requête, le volet vous le demande, et seulement si vous appuyez sur `y`, le code de ses cellules, ainsi que celui des cellules ajoutées ou modifiées tant que les explications sont actives, part chez Anthropic ou chez le fournisseur que vous avez configuré pour `claude`. Il part tel quel, avec les mots de passe ou les clés qui y sont écrits. Les sorties ne sont jamais envoyées, et `--no-ai` désactive les explications."
         },
         {
           "q": "Est-ce gratuit ?",

@@ -135,7 +135,7 @@
         },
         {
           "name": "Erklärungen",
-          "text": "Aus, bis du c drückst. Solange sie an sind, geht der Code der Notebook-Zellen an Claude, auch der von neuen und geänderten. Öffne mit --no-ai, damit sie aus bleiben."
+          "text": "Aus, bis du c drückst und sie erlaubst. Solange sie an sind, geht der Code der Notebook-Zellen an Claude, auch der von neuen und geänderten. Öffne mit --no-ai, damit sie aus bleiben."
         },
         {
           "name": "Quellcode",
@@ -156,7 +156,7 @@
         },
         {
           "q": "Ersetzt es Jupyter?",
-          "a": "Nicht für alles. Zoshyt öffnet normale `.ipynb`-Dateien und führt Python-Zellen in einem laufenden Kernel aus, den du mit deinem Agenten teilst. `e` öffnet eine Zelle in deinem eigenen Editor, aber im Pane selbst kannst du nicht tippen und dort keine Zellen hinzufügen, und Widgets und HTML-Ausgaben funktionieren nicht. Dafür behältst du besser JupyterLab. [Die Werkzeuge vergleichen](/guides/jupyter-in-the-terminal/)"
+          "a": "Nicht für alles. Zoshyt öffnet normale `.ipynb`-Dateien und führt Python-Zellen in einem laufenden Kernel aus, den du mit deinem Agenten teilst. `e` öffnet eine Zelle in deinem eigenen Editor und `b` fügt eine Codezelle hinzu, aber im Pane selbst kannst du nicht tippen und dort keine Zellen löschen, und Widgets und HTML-Ausgaben funktionieren nicht. Dafür behältst du besser JupyterLab. [Die Werkzeuge vergleichen](/guides/jupyter-in-the-terminal/)"
         },
         {
           "q": "Funktioniert es mit Codex und anderen Agenten?",
@@ -164,7 +164,7 @@
         },
         {
           "q": "Verlässt etwas meinen Computer?",
-          "a": "Das Beobachten nutzt keine KI und sendet nichts aus deinem Projekt. Wenn ein Pane geöffnet wird, fragt es GitHub nach der neuesten Versionsnummer, und `ZOSHYT_NO_UPDATE_CHECK=1` schaltet das ab. Drückst du in einem Notebook `c`, schaltest du Erklärungen ein: Der Code seiner Zellen und der Zellen, die währenddessen hinzukommen oder geändert werden, geht an Anthropic oder an den Anbieter, den du für `claude` eingestellt hast. Er geht so, wie er ist, mit allen Passwörtern oder Schlüsseln, die darin stehen. Ausgaben werden nie gesendet, und `--no-ai` schaltet die Erklärungen ab."
+          "a": "Das Beobachten nutzt keine KI und sendet nichts aus deinem Projekt. Wenn ein Pane geöffnet wird, fragt es GitHub nach der neuesten Versionsnummer, und `ZOSHYT_NO_UPDATE_CHECK=1` schaltet das ab. Drückst du in einem Notebook `c`, werden Erklärungen angezeigt. Vor der ersten Anfrage fragt dich das Pane, und nur wenn du `y` drückst, geht der Code seiner Zellen und der Zellen, die hinzukommen oder geändert werden, während die Erklärungen an sind, an Anthropic oder an den Anbieter, den du für `claude` eingestellt hast. Er geht so, wie er ist, mit allen Passwörtern oder Schlüsseln, die darin stehen. Ausgaben werden nie gesendet, und `--no-ai` schaltet die Erklärungen ab."
         },
         {
           "q": "Ist es kostenlos?",

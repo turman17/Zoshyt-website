@@ -2,7 +2,7 @@
 title: "Análisis de datos con Claude Code: un ejemplo práctico"
 description: "Analiza datos con Claude Code en un notebook en vivo: un pequeño ejemplo con una tabla, una correlación y un gráfico."
 h1: "Análisis de datos con Claude Code"
-updated: 2026-12-27
+updated: 2027-01-02
 ---
 
 Para analizar datos con Claude Code, dale al agente un notebook compartido. Él añade celdas, las ejecuta y conserva las variables, mientras tú revisas las tablas y los gráficos según aparecen. Este ejemplo usa datos de ventas inventados y Zoshyt, pero los mismos hábitos sirven con cualquier herramienta de notebooks.
@@ -90,15 +90,16 @@ Imprime el código, la salida y la ruta de un archivo PNG. Claude puede así mir
 ## Revisa el trabajo
 
 - Lee el código que hay detrás de un número sorprendente. Pulsa `c` para ver explicaciones en palabras sencillas, pero revisa el código, porque pueden estar mal.
-- Selecciona una celda y di «¿por qué esta línea?». El agente ejecuta `zoshyt show shop.ipynb --selected` para leerla.
+- Selecciona una celda y di «¿por qué esta línea?». El agente ejecuta `zoshyt show shop.ipynb --selected` para leerla. Si abriste un gráfico con `z`, la salida marca ese gráfico.
+- Compara dos versiones de un gráfico: abre la primera con `z`, fíjala con `p`, ejecuta la celda modificada y alterna entre ellas con `space`.
 - Corrige una celda con `zoshyt edit` y vuelve a ejecutarla con `zoshyt run shop.ipynb 3`.
-- Antes de fiarte de un resultado, ejecuta `zoshyt run shop.ipynb --all`. Arranca un kernel nuevo, así que las variables sobrantes no pueden ayudar.
+- Antes de fiarte de un resultado, ejecuta `zoshyt run shop.ipynb --all`. Arranca un kernel nuevo, así que las variables sobrantes no pueden ayudar. Si una celda falla, los resultados posteriores se marcan con `Earlier output`.
 
 Siete días de una sola cafetería demuestran poco. Además, una correlación no demuestra que el calor cause las ventas. Pregunta al agente qué otra cosa podría explicarlo.
 
 ## Privacidad
 
-El notebook se ejecuta en tu ordenador. Claude Code es un servicio de IA, así que lo que lee el agente, incluida la salida de las celdas, va al proveedor que uses. Las explicaciones, que se activan con `c`, envían el código de las celdas, nunca las salidas. Arranca con `--no-ai` para desactivarlas. No des a un agente datos que no puedas compartir.
+El notebook se ejecuta en tu ordenador. Claude Code es un servicio de IA, así que lo que lee el agente, incluida la salida de las celdas, va al proveedor que uses. Las explicaciones, que se activan con `c`, envían el código de las celdas, nunca las salidas, y solo después de que pulses `y` para permitirlo. Arranca con `--no-ai` para desactivarlas. No des a un agente datos que no puedas compartir.
 
 ## Otras formas
 

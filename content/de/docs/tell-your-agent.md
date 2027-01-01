@@ -2,7 +2,7 @@
 title: "Deinem Agenten Zoshyt erklären: Text für AGENTS.md"
 description: "Installiere das Plugin für Claude Code oder kopiere einen Text in AGENTS.md, damit dein Agent Notizen und Tests zeigt."
 h1: "Sag es deinem Agenten"
-updated: 2026-12-26
+updated: 2027-01-02
 ---
 
 Installiere in Claude Code das Zoshyt-Plugin. Für jeden anderen Agenten fügst du einmal einen kurzen Text in dein Projekt ein.
@@ -50,9 +50,9 @@ I watch this project in a zoshyt pane. New images, Markdown files and Mermaid fi
 - Where a picture explains better than words, such as a flow, a design or a plan, put a `mermaid`
   code block in the note.
 - Show an image, a diagram or a Markdown file that git ignores: `zoshyt post build/plot.png`.
-- Put `zoshyt test` in front of every command that runs tests, a linter or a build, such as
-  `zoshyt test pytest -q`. Its output and exit code stay the same, and I see the result. With `&&`
-  or a pipe: `zoshyt test bash -c '…'`.
+- Put `zoshyt test` in front of commands that run tests, a linter or a build, such as
+  `zoshyt test pytest -q`. It passes on the output and the exit code, and I see the result. With
+  `&&`, a pipe or a variable in front (`CI=1 …`): `zoshyt test bash -c '…'`.
 - When I say "this image", "this card", "this note" or "this failure", run
   `zoshyt show --selected .` first: it prints the text of the note, the path of the file to open, or
   the result of the run with its failures and the path of the whole output.
@@ -71,13 +71,18 @@ I watch `notes.ipynb` in a zoshyt pane. Use these commands and do not edit the f
   ```
 - Add text: `zoshyt add notes.ipynb --markdown`, with the text on stdin. Where a picture explains
   better, such as a flow or a design, put a `mermaid` code block in it.
-- Fix cell 3: `zoshyt edit notes.ipynb 3` with the new source on stdin, then
-  `zoshyt run notes.ipynb 3`.
+- Fix cell 3: numbers shift when I add a cell, so get its id with
+  `zoshyt show notes.ipynb 3 --with-id` and check that it is the cell you mean. Then
+  `zoshyt edit notes.ipynb 3 --if-id=ID` with the new source on stdin, and
+  `zoshyt run notes.ipynb 3 --if-id=ID`. An error that the cell does not have the id means that
+  nothing was changed or run: it names the number to use now. Editing keeps the id. Leave
+  `--if-id` out only for a cell with `no saved id`.
 - Whenever you add or edit a code cell, pass `--about` with 1-3 plain sentences, without code, that
   say what it does.
 - See cell 3 with its plots: `zoshyt show notes.ipynb 3` prints the paths of PNG files; open them.
 - When I say "this cell", "this chart" or "this table", I mean the cell selected in my pane. Run
-  `zoshyt show notes.ipynb --selected` first: it prints that cell with its number and plots.
+  `zoshyt show notes.ipynb --selected` first: it prints that cell with its number and plots. If I
+  opened one plot over the pane, its line starts with `[selected plot:`, and I mean that one.
 - Variables persist between cells. `zoshyt run notes.ipynb --all` starts afresh.
 ````
 
@@ -91,7 +96,9 @@ Starte deinen Agenten neu, damit er die neuen Anweisungen liest. Bitte ihn dann,
 
 ## Warum der Text diese Dinge verlangt
 
-`--about` speichert zu jeder Zelle eine einfache Erklärung. Dann kannst du `c` drücken und lesen, was der Code tut, ohne eine eigene KI-Anfrage. `zoshyt test` behält Ausgabe und Exit-Code des Befehls, sodass dein Agent dasselbe Ergebnis liest wie vorher. Mit `--selected` kannst du auf etwas am Bildschirm zeigen, statt es zu beschreiben.
+`--about` speichert zu jeder Zelle eine einfache Erklärung. Dann kannst du `c` drücken und lesen, was der Code tut, ohne eine eigene KI-Anfrage. `zoshyt test` behält Ausgabe und Exit-Code des Befehls, sodass dein Agent dasselbe Ergebnis liest wie vorher. Mit `--selected` kannst du auf etwas am Bildschirm zeigen, statt es zu beschreiben. `--if-id` verhindert, dass der Agent die falsche Zelle ändert, nachdem du mit `b` eine hinzugefügt hast.
+
+Hast du den Notebook-Text vor Version 0.2.0 eingefügt? Ersetze ihn durch den obigen, denn der ältere Text nutzt keine ids. Die älteren Befehle funktionieren weiterhin.
 
 Passe die Formulierung an dein Projekt an. Nenne zum Beispiel deinen eigenen Testbefehl, oder streiche die Formelregel, wenn du sie nie brauchst. Anweisungen sind eine Orientierung für den Agenten, kein Zwang, deshalb kann er eine Regel manchmal vergessen. Erinnere ihn, wenn eine Notiz oder eine Testkarte fehlt.
 
