@@ -135,7 +135,7 @@
         },
         {
           "name": "Explanations",
-          "text": "Off until you press c. While they are on, the code of notebook cells goes to Claude, also of new and changed ones. Open with --no-ai to keep them off."
+          "text": "Off until you press c and allow them. While they are on, the code of notebook cells goes to Claude, also of new and changed ones. Open with --no-ai to keep them off."
         },
         {
           "name": "Source",
@@ -156,7 +156,7 @@
         },
         {
           "q": "Is it a replacement for Jupyter?",
-          "a": "Not for everything. Zoshyt opens standard `.ipynb` files and runs Python cells on a live kernel that you share with your agent. `e` opens a cell in your own editor, but you cannot type in the pane itself or add cells there, and widgets and HTML output do not work, so keep JupyterLab for those. [Compare the tools](/guides/jupyter-in-the-terminal/)"
+          "a": "Not for everything. Zoshyt opens standard `.ipynb` files and runs Python cells on a live kernel that you share with your agent. `e` opens a cell in your own editor and `b` adds a code cell, but you cannot type in the pane itself or delete cells there, and widgets and HTML output do not work, so keep JupyterLab for those. [Compare the tools](/guides/jupyter-in-the-terminal/)"
         },
         {
           "q": "Does it work with Codex and other agents?",
@@ -164,7 +164,7 @@
         },
         {
           "q": "Does anything leave my computer?",
-          "a": "Watching uses no AI and sends nothing from your project. When a pane opens, it asks GitHub for the newest version number, and `ZOSHYT_NO_UPDATE_CHECK=1` turns that off. Pressing `c` in a notebook turns on explanations: the code of its cells, and of cells added or changed while they are on, goes to Anthropic or the provider you set for `claude`. It goes as it is, with any passwords or keys written in it. Outputs are never sent, and `--no-ai` turns explanations off."
+          "a": "Watching uses no AI and sends nothing from your project. When a pane opens, it asks GitHub for the newest version number, and `ZOSHYT_NO_UPDATE_CHECK=1` turns that off. Pressing `c` in a notebook shows explanations. Before the first request the pane asks you, and only if you press `y`, the code of its cells, and of cells added or changed while the explanations are on, goes to Anthropic or the provider you set for `claude`. It goes as it is, with any passwords or keys written in it. Outputs are never sent, and `--no-ai` turns explanations off."
         },
         {
           "q": "Is it free?",

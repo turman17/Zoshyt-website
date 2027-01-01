@@ -2,7 +2,7 @@
 title: "zoshyt watch: a live feed of your agent's work"
 description: "zoshyt watch shows new images, diagrams, Markdown notes and test results from your project in a terminal pane."
 h1: "Watch a project"
-updated: 2026-12-27
+updated: 2027-01-02
 ---
 
 `zoshyt watch` is a terminal pane that shows what your coding agent makes in a project. Images, diagrams, documents, short notes and test results appear there, newest at the bottom. You leave it open beside the agent and do not need to open files one by one.
@@ -66,6 +66,8 @@ More in the guide on [test results beside your agent](/guides/test-results-besid
 | `PgUp` `PgDn` | scroll |
 | `g` / `G` | top or bottom |
 | `z` | open a picture, table or long text over the whole pane |
+| `p` | in a zoomed picture: pin it, to compare it with another |
+| `space` | in a zoomed picture: flip between the pinned one and the current one |
 | `q` or `Ctrl+C` | quit |
 
 A click selects a card and the wheel scrolls. Because the pane uses the mouse, selecting text needs your terminal's bypass key, often `Shift`.

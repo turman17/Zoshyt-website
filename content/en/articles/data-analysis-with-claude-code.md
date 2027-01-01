@@ -2,7 +2,7 @@
 title: "Data analysis with Claude Code: a worked example"
 description: "Analyze data with Claude Code in a live notebook: a small example with a table, a correlation and a plot."
 h1: "Data analysis with Claude Code"
-updated: 2026-12-27
+updated: 2027-01-02
 ---
 
 For data analysis with Claude Code, give the agent a shared notebook. It adds cells, runs them and keeps variables, while you check tables and plots as they appear. This example uses made-up sales data and Zoshyt, but the same habits work with any notebook tool.
@@ -90,15 +90,16 @@ It prints the source, the output and the path of a PNG file. Claude can then loo
 ## Check the work
 
 - Read the code behind a surprising number. Press `c` for explanations in plain words, but check the code, since they can be wrong.
-- Select a cell and say "why this line?". The agent runs `zoshyt show shop.ipynb --selected` to read it.
+- Select a cell and say "why this line?". The agent runs `zoshyt show shop.ipynb --selected` to read it. If you opened a plot with `z`, the output marks that plot.
+- Compare two versions of a plot: open the first with `z`, pin it with `p`, run the changed cell, and flip between them with `space`.
 - Fix a cell with `zoshyt edit`, then rerun it with `zoshyt run shop.ipynb 3`.
-- Before you trust a result, run `zoshyt run shop.ipynb --all`. It starts a fresh kernel, so leftover variables cannot help.
+- Before you trust a result, run `zoshyt run shop.ipynb --all`. It starts a fresh kernel, so leftover variables cannot help. If a cell fails, the results after it are marked `Earlier output`.
 
 Seven days of one café prove little. A correlation also does not show that warmth causes the sales. Ask the agent what else could explain it.
 
 ## Privacy
 
-The notebook runs on your computer. Claude Code itself is an AI service, so what the agent reads, including cell output, goes to the provider you use. Explanations, which `c` turns on, send the code of cells, never outputs. Start with `--no-ai` to turn them off. Do not give an agent data that you may not share.
+The notebook runs on your computer. Claude Code itself is an AI service, so what the agent reads, including cell output, goes to the provider you use. Explanations, which `c` turns on, send the code of cells, never outputs, and only after you press `y` to allow it. Start with `--no-ai` to turn them off. Do not give an agent data that you may not share.
 
 ## Other ways
 

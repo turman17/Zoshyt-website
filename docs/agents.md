@@ -9,4 +9,4 @@ herdr: yes
 |---|---|---|
 | top | claude · opus · medium (high for plan/review) | subscription |
 | mid | claude · sonnet · medium (texts) | subscription |
-| cross-review, texts | codex · gpt-6.2-sol · high (medium for texts) | subscription |
+| cross-review | antigravity (`agy`) · gemini-4-hydrogen-high | subscription |
